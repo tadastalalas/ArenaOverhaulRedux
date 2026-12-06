@@ -1,17 +1,13 @@
 ﻿using ArenaOverhaul.Core;
 using ArenaOverhaul.Data;
 using ArenaOverhaul.Managers;
-
 using SandBox.Missions.MissionLogics.Arena;
-
 using System;
 using System.Collections.Generic;
 using System.Linq;
-
 using TaleWorlds.CampaignSystem;
 using TaleWorlds.CampaignSystem.ComponentInterfaces;
 using TaleWorlds.CampaignSystem.Extensions;
-using TaleWorlds.CampaignSystem.GameComponents;
 using TaleWorlds.CampaignSystem.Settlements;
 using TaleWorlds.CampaignSystem.TournamentGames;
 using TaleWorlds.Core;
@@ -228,7 +224,7 @@ public class ArenaOverhaulTournamentModel : TournamentModel
             3 => isForMinValue ? 1400 : 2000,
             4 => isForMinValue ? 2400 : 3000,
             5 => isForMinValue ? 2400 : 4000,
-            _ => isForMinValue ? 3400 : 5000 + Math.Max(playerRenown - (Campaign.Current.Models.ClanTierModel is DefaultClanTierModel clanTierModel ? FieldAccessHelper.DCTMTierLowerRenownLimitsByRef()[6] : 6000), 0) * 10
+            _ => isForMinValue ? 3400 : 5000 + Math.Max(playerRenown - Campaign.Current.Models.ClanTierModel.GetRequiredRenownForTier(6), 0) * 10
         };
     }
 
