@@ -190,7 +190,7 @@ Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日�
 [color=#ffff00][size=4]Compatibility[/size][/color]
 Can be added [color=#93c47d]anytime[/color]. Grand and Kingdom Tournaments [color=#e06666]add data[/color] to save game files, so if you want to remove the mod, wait until there is no ongoing Grand or Kingdom Tournament and dismiss their map popups first.
 Uses Harmony patches on the arena practice and tournament code. Mods that change the same parts of the game may conflict.
-[color=#e06666]Important[/color]: If using together with [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/791]Realistic Battle Mod[/url] then [color=#e06666]disable[/color] [color=#ffd966]RBM Tournament Module[/color] in RBM Configuration settings.
+[color=#e06666]Important[/color]: If using together with [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/791]Realistic Battle Mod[/url] then [color=#e06666]disable [/color][color=#ffd966]RBM Tournament Module[/color] in RBM Configuration settings.
 Works with [color=#ffd966]Tournaments XPanded[/color] - its prize re-roll and prize selection options are hidden for Grand and Kingdom Tournaments, since their prizes are fixed.
 
 [color=#ffff00][size=4]Requirements[/size][/color]
@@ -218,8 +218,8 @@ eg3r - team tournaments and the port to version 1.3.15.
 [url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
 Mount & Blade Modding community [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].
 
-[color=#a4c2f4]Source On GitHub:[/color] [url=https://github.com/tadastalalas/ArenaOverhaulRedux]https://github.com/tadastalalas/ArenaOverhaulRedux[/url]
-[color=#a4c2f4]Issues, Suggestions & Other Miscellaneous:[/color] [url=https://discord.gg/NwS7yQgxvu]https://discord.gg/NwS7yQgxvu[/url]
-[color=#a4c2f4]Comprehensive Bannerlord Modding Guide:[/color] [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11354]Vanilla Plus Proper Modding Notes[/url]
-[color=#a4c2f4]Other Mods:[/color] [url=https://www.nexusmods.com/profile/TadasTheLithuanian/mods]TadasTheLithuanian Nexus Profile[/url]
-[color=#a4c2f4]Support Me On:[/color] [url=https://ko-fi.com/tadasthelithuanian]https://ko-fi.com/tadasthelithuanian[/url] [color=#a4c2f4]or[/color] [url=https://paypal.me/tadastalalas]https://paypal.me/tadastalalas[/url]
+[color=#a4c2f4]Source On GitHub: [/color][url=https://github.com/tadastalalas/ArenaOverhaulRedux]https://github.com/tadastalalas/ArenaOverhaulRedux[/url]
+[color=#a4c2f4]Issues, Suggestions & Other Miscellaneous: [/color][url=https://discord.gg/NwS7yQgxvu]https://discord.gg/NwS7yQgxvu[/url]
+[color=#a4c2f4]Comprehensive Bannerlord Modding Guide: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11354]Vanilla Plus Proper Modding Notes[/url]
+[color=#a4c2f4]Other Mods: [/color][url=https://www.nexusmods.com/profile/TadasTheLithuanian/mods]TadasTheLithuanian Nexus Profile[/url]
+[color=#a4c2f4]Support Me On: [/color][url=https://ko-fi.com/tadasthelithuanian]https://ko-fi.com/tadasthelithuanian[/url][color=#a4c2f4] or [/color][url=https://paypal.me/tadastalalas]https://paypal.me/tadastalalas[/url]

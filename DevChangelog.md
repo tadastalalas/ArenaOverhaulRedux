@@ -1,5 +1,13 @@
-## AOR v1.5.7.1
+## AOR v1.5.7.2
 
+- Tournament prize scaling now works with mods that wrap `ClanTierModel` (Skill Mastery Redux, Nobles and Wanderers in AI Parties).
+    - `Models\ArenaOverhaulTournamentModel.cs` `GetRenownRegularRewardItemValueIncrease`: the tier 6 renown limit now comes from `Campaign.Current.Models.ClanTierModel.GetRequiredRenownForTier(6)` (public abstract in 1.4.8 and 1.5.7). It was `is DefaultClanTierModel` plus a private field read, which fell back to 6000 instead of 6150 whenever a wrapper sat on top.
+    - Removed `FieldAccessHelper.DCTMTierLowerRenownLimitsByRef` and `fiTierLowerRenownLimits`.
+    - Checked and kept on Harmony: `Patches\DefaultCombatXpModelPatch.cs`. All perk bonuses after the multiplier (and the `NavalDLCCombatXpModel` ones) are `AddFactor`, but a `CombatXpModel` wrapper would have to divide out vanilla's private 0.33 / 0.0625 and would also rescale other mods' wrappers.
+    - Kept on Harmony: `Patches\DefaultTournamentModelPatch.cs` (transpiler in the middle of `GetRenownReward`).
+    - Save-compat: none. Test: a tier 6 clan's tournament prize values with and without Skill Mastery Redux or Nobles and Wanderers in AI Parties.
+
+## AOR v1.5.7.1
 - Merged a new Russian translation into `_Module\ModuleData\Languages\RU\std_module_strings_xml_rus.xml` (329 strings changed, ids not in the English file skipped: `miUO4w1hn`, `5KIeqRJJX`, `LRhyA9mqB`, `awGzg6S1d`, `FOtSSoEAh`, `37S9xfodK`).
   - Fixed in the supplied text: lost `[ib:]`/`[if:]` tags (9 dialog lines), missing `{VALOR_PRIZES_DESCRIPTION}{CHAMPION_PRIZE_DESCRIPTION}` in `gaJDVkvHa`, invalid `{.%}` in `AOgtMenuG1`/`AOgtMenuK1`, missing spaces in `8k8br8lfq`/`LTfWl2OPC`.
   - Restored female forms (`{?COMPANION.GENDER}`) in the companion result lines; setting hints now use the dropdown names ("Суммарный", "Множительный", reroll options).
