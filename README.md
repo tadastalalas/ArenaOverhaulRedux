@@ -15,6 +15,21 @@
 
 A variety of tweaks and gameplay changes to make arena and tournament experience more enjoyable and rewarding on all stages of the game.
 
+- **Download:** [Nexus Mods](https://www.nexusmods.com/mountandblade2bannerlord/mods/11459) (Arena Overhaul Redux, the version in this repository)
+- **Game version:** 1.5.7 (last version for 1.4.8: tag `last-1.4.8`)
+- **Required:** [Harmony](https://www.nexusmods.com/mountandblade2bannerlord/mods/2006), [ButterLib](https://www.nexusmods.com/mountandblade2bannerlord/mods/2018), [UIExtenderEx](https://www.nexusmods.com/mountandblade2bannerlord/mods/2102)
+- **Optional:** [Mod Configuration Menu](https://www.nexusmods.com/mountandblade2bannerlord/mods/612), for changing the settings in game
+
+### Features
+All features, with their settings and source files, are listed in [FEATURES.md](FEATURES.md).
+
+### Building
+Create a file named `supported-game-versions.txt` one folder above this one, with a single line: `v1.5.7`. Then run:
+
+```
+dotnet build ArenaOverhaulRedux.csproj -c Release
+```
+
 ### License
 This work is licensed under a
 [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License][cc-by-nc-sa].

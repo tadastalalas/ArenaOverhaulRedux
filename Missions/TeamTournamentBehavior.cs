@@ -180,10 +180,8 @@ public class TeamTournamentBehavior : MissionLogic, ICameraModeLogic
         TournamentRewardManager.InitiateTournament(TournamentGame.Town);
     }
 
-#if !LOWER_THAN_1_5
-    // 1.5.7 only: vanilla TournamentBehavior (replaced by this class in team tournaments) reports the initial spawn here.
+    // Vanilla TournamentBehavior (replaced by this class in team tournaments) reports the initial spawn here.
     public override void OnAfterMissionLoadingFinished() => Mission.OnInitialSpawnCompleted();
-#endif
 
     public override void OnMissionTick(float dt)
     {

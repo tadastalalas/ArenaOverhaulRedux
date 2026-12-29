@@ -1,4 +1,5 @@
 ﻿using ArenaOverhaul.Core;
+using ArenaOverhaul.Data;
 
 using HarmonyLib.BUTR.Extensions;
 
@@ -17,9 +18,9 @@ using System.Linq;
 
 using TaleWorlds.CampaignSystem;
 
-namespace ArenaOverhaul.Data;
+namespace ArenaOverhaul.Mcm;
 
-// Used only when MCM is loaded. The only file that may use MCM types.
+// Compiled into ArenaOverhaulRedux.MCM.dll (Mcm.targets), which is loaded only when MCM is active. MCM types belong only in this folder.
 // Property names and types are released (MCM saves values by them): never rename or retype.
 internal class MCMSettings : AttributeGlobalSettings<MCMSettings>
 {

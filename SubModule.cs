@@ -5,6 +5,7 @@ using ArenaOverhaul.Diagnostics;
 using ArenaOverhaul.Managers;
 using ArenaOverhaul.Missions;
 using ArenaOverhaul.Models;
+using ArenaOverhaul.UI;
 
 using Bannerlord.ButterLib.HotKeys;
 using Bannerlord.UIExtenderEx;
@@ -33,9 +34,17 @@ public class SubModule : MBSubModuleBase
     protected override void OnSubModuleLoad()
     {
         base.OnSubModuleLoad();
+        McmBridge.Load();
+        MapNotificationRegistration.Enable();
 
         Extender.Register(typeof(SubModule).Assembly);
         Extender.Enable();
+    }
+
+    protected override void OnSubModuleUnloaded()
+    {
+        base.OnSubModuleUnloaded();
+        MapNotificationRegistration.Disable();
     }
 
     // PatchAll runs here, once, when the main menu is about to open: the patches are inactive before it.

@@ -358,3 +358,6 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Made by the game, not needed next to the asset pack
+/_Module/RuntimeDataCache/
