@@ -27,10 +27,13 @@ Original [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/3477]Arena
 [color=#6fa8dc]   Does it work without other mods or War Sails? [/color][color=#93c47d]Yes.[/color] It only needs Harmony, ButterLib and UIExtenderEx.
 [color=#6fa8dc]   Will it work with that other mod? [/color][color=#93c47d]Most likely yes.[/color] Only a mod that also [color=#e06666]changes arena practice or tournaments[/color] can get in its way. If you see something strange with another mod, tell me.
 
-[color=#ffff00][size=4]What's new in v1.5.8.0 (since v1.5.7.3)[/size][/color]
-[color=#ffd966]   Updated for game version 1.5.8 (War Sails 1.3.8).[/color]
-[color=#93c47d]   Harmony 2.4.3 or newer is now required.[/color]
-[color=#ffd966]   Improved the Traditional and Simplified Chinese translations: they now use the game's own words. Thanks to Cartoonist57.[/color]
+[color=#ffff00][size=4]What's new in v1.5.8.1 (since v1.5.8.0)[/size][/color]
+[color=#ffd966]   Fixed the Grand Tournament and the kingdom tournaments opening in the wrong season in fast mode, or never with some settings.[/color]
+[color=#93c47d]   In fast mode every kingdom now holds its tournament once a year, half a year apart from the Grand Tournament. Normal campaigns stay as they were.[/color]
+[color=#ffd966]   In fast mode the messages and menus now speak of the yearly tournament of a kingdom.[/color]
+[color=#ffd966]   Fixed the kingdom tournaments never taking place with an interval of 4 or 8 seasons. They are now held once a year or every second year.[/color]
+[color=#93c47d]   Fixed one lord winning the tournaments of two kingdoms on the same day. When too few lords of a kingdom are free, its own noble troops fill the empty places.[/color]
+[color=#ffd966]   Fixed wrong words, grammar and facts in most of the translations. They now use the game's own words for renown, tiers, lords and more.[/color]
 
 [color=#ffff00][size=4]Features[/size][/color]
    Parry Practice, Team Practice, team tournaments, injuries, hosting, the Grand Tournament and the Kingdom Tournaments each have their own switch, and all of them are [color=#6aa84f]on[/color] by default.
@@ -41,7 +44,7 @@ Original [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/3477]Arena
 [color=#ffd966]   The winner gets a legendary quality item, 100000 denars, 50 renown and 300 influence. You can change all of it.[/color]
 
 [color=#6fa8dc][size=3]Kingdom Tournaments[/size][/color]
-[color=#ffd966]   Every few seasons, each kingdom holds a 1v1 tournament for its own lords in its capital.[/color]
+[color=#ffd966]   Every few seasons, in fast mode once a year, each kingdom holds a 1v1 tournament for its own lords in its capital.[/color]
 [color=#93c47d]   You can compete in the one of your own kingdom.[/color]
 [color=#ffd966]   The rewards are a part of those of the Grand Tournament, 40% by default.[/color]
 
@@ -211,8 +214,8 @@ Want to translate or fix a translation? [color=#93c47d]You have the permission[/
 [color=#ffd966]   Enable the yearly Grand Tournament[/color] - default [color=#6aa84f]on[/color]
 [color=#ffd966]   Enable seasonal kingdom tournaments[/color] - default [color=#6aa84f]on[/color]
 [color=#ffd966]   Grand Tournament season[/color] - Spring / Summer / Autumn / Winter, default [color=#93c47d]Spring[/color]
-[color=#ffd966]   Grand Tournament day of the season[/color] - 1 to 21, default [color=#93c47d]11[/color]
-[color=#ffd966]   Kingdom tournaments day of the season[/color] - 1 to 21, default [color=#93c47d]11[/color]
+[color=#ffd966]   Grand Tournament day of the season[/color] - 1 to 21, default [color=#93c47d]11[/color] (fitted to the shorter season in fast mode)
+[color=#ffd966]   Kingdom tournaments day of the season[/color] - 1 to 21, default [color=#93c47d]11[/color] (fitted to the shorter season in fast mode)
 [color=#ffd966]   Announcement lead time in days[/color] - 0 to 20, default [color=#93c47d]7[/color]
 [color=#ffd966]   Duration in days[/color] - 1 to 7, default [color=#93c47d]2[/color]
 [color=#ffd966]   Legendary quality prize item[/color] - default [color=#6aa84f]on[/color]
@@ -224,7 +227,7 @@ Want to translate or fix a translation? [color=#93c47d]You have the permission[/
 [color=#ffd966]   Kingdom tournament rewards, % of Grand[/color] - 0 to 100, default [color=#93c47d]40[/color]
 [color=#ffd966]   Map popup on announcement[/color] - default [color=#6aa84f]on[/color]
 [color=#ffd966]   Map popup on results[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]   Kingdom tournament interval in seasons[/color] - 1 to 8, default [color=#93c47d]3[/color]
+[color=#ffd966]   Kingdom tournament interval in seasons[/color] - 1 to 8, default [color=#93c47d]3[/color] (4 is once a year, 8 every second year; in fast mode once a year, above 4 every second year)
 [color=#6fa8dc]Tournament settings / Team Tournaments[/color]
 [color=#ffd966]   Enable Team Tournaments[/color] - default [color=#6aa84f]on[/color]
 [color=#ffd966]   Minimum team size[/color] - 2 to 16, default [color=#93c47d]2[/color]

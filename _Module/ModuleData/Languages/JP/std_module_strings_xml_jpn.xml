@@ -17,7 +17,7 @@
 		<string id="fpPMPCNp5" text="私よりも部下のほうに鍛錬が必要だ。私はここに残って、代わりに誰かを送ろう。" />
 		<string id="7ONiAo9q0" text="いいだろう。で、その幸運な奴は誰だ？[ib:closed][if:convo_bared_teeth]" />
 		<string id="cB4QnrtWM" text="他に何かあるか？[ib:normal]" />
-		<string id="y9zNkuGg0" text="コンパニオンの装備を選びたい。" />
+		<string id="y9zNkuGg0" text="仲間の装備を選びたい。" />
 		<string id="0uFoXskRW" text="いや、さっそく始めよう。" />
 		<string id="BbpYVQSc6" text="気が変わった。やはり自分で戦う。" />
 		<string id="VVjb1EG4d" text="待ってくれ、少し考え直したい。" />
@@ -55,7 +55,7 @@
 		<string id="9REfw5FN6" text="{EXPENSES_BREAKDOWN}{NEW_LINE}{NEW_LINE}現在の所持金では、この料金で練習試合を{AFFORDABLE_ROUNDS}{?AFFORDABLE_ROUNDS.PLURAL_FORM}回{?}回{\?}行えます。" />
 		<string id="OXad58sEV" text="{?PRACTICE_CHOICE_HAS_PRICE}{NEW_LINE} - 特別な形式の練習の手配料: {PRACTICE_CHOICE_PRICE}{GOLD_ICON}。{?}{\?}" />
 		<string id="bO70zCDVt" text="{?WEAPON_CHOICE_HAS_PRICE}{NEW_LINE} - 自分で選んだ武器セットの使用料: {WEAPON_CHOICE_PRICE}{GOLD_ICON}。{?}{\?}" />
-		<string id="M8fIDW2lQ" text="{?COMPANION_WEAPON_CHOICES_HAVE_PRICE}{NEW_LINE} - コンパニオンが選んだ武器セットの使用料（全員分）: {COMPANION_WEAPON_CHOICES_PRICE}{GOLD_ICON}。{?}{\?}" />
+		<string id="M8fIDW2lQ" text="{?COMPANION_WEAPON_CHOICES_HAVE_PRICE}{NEW_LINE} - 仲間が選んだ武器セットの使用料（全員分）: {COMPANION_WEAPON_CHOICES_PRICE}{GOLD_ICON}。{?}{\?}" />
 		<string id="Oz5qSUyk9" text="ご希望のルールと設定で練習試合を手配するには、合計{TOTAL_EXPENSES}{GOLD_ICON}かかります。{NEW_LINE}{NEW_LINE}内訳:{ARRANGEMENT_EXPENSES}{PLAYER_LOADOUT_EXPENSES}{COMPANION_LOADOUT_EXPENSES}" />
 		<string id="YxVkSN8sn" text="あなたは倒されましたが、チームはまだ戦っています。希望すれば別の英雄に切り替えられます。" />
 		<string id="xRdn4pEme" text="選択可能なキャラクター" />
@@ -196,7 +196,7 @@
 		<string id="MnVVPRkao" text="英雄の武器セットオプションの初期値として使われるデフォルト値です。有効にすると、対象の英雄は闘技場の練習試合で武器を選べるようになり、あなたはそのための通常の料金を支払うことになります。無効の場合は、他の参加者と同じくランダムな武器を使います。デフォルト: 有効。" />
 		<string id="XQY35WleC" text="英雄の武器セットオプションの初期値として使われるデフォルト値です。有効にすると、対象の英雄は、武器の優先設定があり、かつ条件に合う武器セットが闘技場に1つ以上ある場合にのみ練習用武器を選びます。それ以外の場合は、他の参加者と同じくランダムな武器を使います。デフォルト: 有効。" />
 		<string id="UO3idcKCw" text="英雄の武器セットオプションの初期値として使われるデフォルト値です。有効にすると、対象の英雄は闘技場の練習試合で、より良く高価な装備を優先して武器を選びます。無効の場合は、指定した優先設定を満たす最も安価な武器セットが選ばれます。デフォルト: 無効。" />
-		<string id="NvKLJBxsf" text="コンパニオンとしてのプレイを有効にする" />
+		<string id="NvKLJBxsf" text="仲間としてのプレイを有効にする" />
 		<string id="wtKB2udZJ" text="総参加者数" />
 		<string id="gaGpV2GcX" text="同時に戦う参加者数" />
 		<string id="0IOg4Ureb" text="同時に戦う参加者数の下限" />
@@ -214,7 +214,7 @@
 		<string id="oTOFfuU2c" text="チャンピオン賞金" />
 		<string id="zDfS2JtnA" text="観戦者の経験値獲得を有効にする" />
 		<string id="9dP3VJpOG" text="経験値獲得率" />
-		<string id="wFPnd1BNA" text="このオプションを有効にすると、自分の代わりにコンパニオンを闘技場練習に参加させ、闘技場内でそのコンパニオンを操作できます。バニラ: 無効。デフォルト: 有効。" />
+		<string id="wFPnd1BNA" text="このオプションを有効にすると、自分の代わりに仲間を闘技場練習に参加させ、闘技場内でその仲間を操作できます。バニラ: 無効。デフォルト: 有効。" />
 		<string id="89f5zrS7i" text="闘技場練習の総参加者数。3の倍数を推奨します。デフォルト = 30。" />
 		<string id="oqpocFdUs" text="闘技場練習で同時に戦う参加者数の目安。3の倍数を推奨します。デフォルト = 6。" />
 		<string id="iFjrzKw9e" text="闘技場練習で同時に戦う参加者数の下限。2の倍数を推奨します。デフォルト = 2。" />
@@ -231,7 +231,7 @@
 		<string id="8mGYZd0fL" text="闘技場練習で最後まで立っていた者への報酬方法を指定します。標準 - 特別賞金のみ。加算 - 特別賞金に加えて、獲得した武勇報酬。乗算 - クラスIを超えて獲得した武勇クラスごとに特別賞金。バニラ: [標準]。デフォルト: [加算]。" />
 		<string id="2ovQejh10" text="闘技場練習で最後まで立っていた者への基本賞金。デフォルト = 250。" />
 		<string id="gGEXaGsKV" text="闘技場練習の戦闘での経験値獲得率。バニラ = 6%。デフォルト = 16.5%。" />
-		<string id="3xV72YIYo" text="このオプションを有効にすると、自分の代わりにコンパニオンを大規模闘技場練習に参加させ、闘技場内でそのコンパニオンを操作できます。バニラ: 無効。デフォルト: 有効。" />
+		<string id="3xV72YIYo" text="このオプションを有効にすると、自分の代わりに仲間を大規模闘技場練習に参加させ、闘技場内でその仲間を操作できます。バニラ: 無効。デフォルト: 有効。" />
 		<string id="65Ny4vNEE" text="大規模闘技場練習の総参加者数。3の倍数を推奨します。デフォルト = 90。" />
 		<string id="sIQdRBwg9" text="大規模闘技場練習で同時に戦う参加者数の目安。3の倍数を推奨します。デフォルト = 9。" />
 		<string id="ZaLfvG7eX" text="大規模闘技場練習で同時に戦う参加者数の下限。2の倍数を推奨します。デフォルト = 4。" />
@@ -253,7 +253,7 @@
 		<string id="a7I7iKCIg" text="このオプションを有効にすると、闘技場で受け流し練習モードが利用できます。バニラ: 無効。デフォルト: 有効。" />
 		<string id="W1eYm1Lse" text="受け流し練習の手配料" />
 		<string id="Igd6YZwx4" text="受け流し練習試合の手配に対して闘技場の主が請求する料金。デフォルト = 200。" />
-		<string id="b1rJAny0j" text="このオプションを有効にすると、自分の代わりにコンパニオンを受け流し練習に参加させ、闘技場内でそのコンパニオンを操作できます。バニラ: 無効。デフォルト: 有効。" />
+		<string id="b1rJAny0j" text="このオプションを有効にすると、自分の代わりに仲間を受け流し練習に参加させ、闘技場内でその仲間を操作できます。バニラ: 無効。デフォルト: 有効。" />
 		<string id="ZTusmPG2b" text="受け流し練習の総参加者数。デフォルト = 15。" />
 		<string id="vSxY7fMyJ" text="受け流し練習で同時に戦う参加者数の目安。デフォルト = 1。" />
 		<string id="7O4BbgHHd" text="受け流し練習で同時に戦う参加者数の下限。デフォルト = 1。" />
@@ -267,7 +267,7 @@
 		<string id="LHCCk34mQ" text="このオプションを有効にすると、闘技場でチーム練習モードが利用できます。バニラ: 無効。デフォルト: 有効。" />
 		<string id="6DKIRQm5C" text="チーム練習の手配料" />
 		<string id="qt2gEppSr" text="チーム練習試合の手配に対して闘技場の主が請求する料金。デフォルト = 200。" />
-		<string id="S0i7VyEO8" text="このオプションを有効にすると、自分の代わりにコンパニオンをチーム闘技場練習に参加させ、闘技場内でそのコンパニオンを操作できます。バニラ: 無効。デフォルト: 有効。" />
+		<string id="S0i7VyEO8" text="このオプションを有効にすると、自分の代わりに仲間をチーム闘技場練習に参加させ、闘技場内でその仲間を操作できます。バニラ: 無効。デフォルト: 有効。" />
 		<string id="L6plpq9tN" text="チーム闘技場練習の総参加者数。3の倍数かつAIチーム数の倍数を推奨します。デフォルト = 300。" />
 		<string id="F5ltwpjLD" text="チーム闘技場練習で同時に戦う参加者数の目安。AIチーム数の倍数を推奨します。デフォルト = 20。" />
 		<string id="rLeEchCEv" text="チーム闘技場練習で同時に戦う参加者数の下限。2の倍数かつAIチーム数の倍数を推奨します。デフォルト = 12。" />
@@ -304,7 +304,7 @@
 		<string id="fH4Ev0UoC" text="賞品のスケーリングを有効にする" />
 		<string id="1THMacQwa" text="このオプションを有効にすると、トーナメントの賞品がプレイヤーの名声に応じて良くなります。やや型破りですが、中盤以降もトーナメントを有益に保つのに役立ちます。バニラ: 無効。デフォルト: 有効。" />
 		<string id="lu9G6m85v" text="高品質の賞品を有効にする" />
-		<string id="EQs8Z1eOO" text="このオプションを有効にすると、高品質版のアイテム（傑作、領主級など）がトーナメントの賞品になることがあります。バニラ: 無効。デフォルト: 有効。" />
+		<string id="EQs8Z1eOO" text="このオプションを有効にすると、高品質版のアイテム（傑作、威厳あるなど）がトーナメントの賞品になることがあります。バニラ: 無効。デフォルト: 有効。" />
 		<string id="ZFv8WXbGE" text="上級賞品の文化制限" />
 		<string id="ffwi4bAIs" text="トーナメントの上級賞品を、通常の賞品と同じように開催地の集落の文化に合うものへ制限するかどうか、またその条件を指定します。バニラ: [しない]。デフォルト: [常に（ユニークな騎乗動物を除く）]。" />
 		<string id="DyNe9qH4v" text="ラウンド勝利報酬" />
@@ -314,7 +314,7 @@
 		<string id="1AR1Jq493" text="英雄撃破の名声報酬" />
 		<string id="Fbt8Iewl4" text="トーナメントの参加者が、自分と同等以上の名声、またはより多いトーナメント通算優勝数を持つ英雄を倒すたびに、指定した量の名声を得ます。1回のトーナメントを通じて、優勝者への名声報酬の2倍を超えることはありません。バニラ = 0。デフォルト = 1。" />
 		<string id="eLKi8Ptgm" text="優勝者への影響力報酬" />
-		<string id="uYmFPwO8z" text="トーナメントの優勝者がいずれかの王国の諸侯である場合に受け取る影響力の量。バニラ = 1。デフォルト = 10。" />
+		<string id="uYmFPwO8z" text="トーナメントの優勝者がいずれかの王国の領主である場合に受け取る影響力の量。バニラ = 1。デフォルト = 10。" />
 		<string id="C5fcetmfG" text="トーナメントの戦闘での経験値獲得率。バニラ = 33%。デフォルト = 66.6%。" />
 		<string id="PSnYupZhT" text="チームトーナメントを有効にする" />
 		<string id="qHyqXp9tK" text="チームとしてトーナメントに参加する選択肢を追加します。" />
@@ -355,17 +355,17 @@
 		<string id="AOthConf02" text="トーナメントを開催する" />
 		<string id="AOtiHead01" text="負傷" />
 		<string id="AOtiEnabl1" text="トーナメントでの負傷を有効にする" />
-		<string id="AOtiEnabl2" text="このオプションを有効にすると、トーナメントの試合で倒された英雄は、プレイヤー、コンパニオン、諸侯を問わずHPを失い、その負傷をキャンペーンマップに持ち越します。バニラ: 無効。デフォルト: 有効。" />
-		<string id="AOtiLoss01" text="倒されるたびに失うHP" />
-		<string id="AOtiLoss02" text="トーナメントの試合で倒されたとき、英雄が失うHPの最大HPに対する割合。HPが1を下回ることはありません。デフォルト = 30%。" />
-		<string id="AOtiMsg001" text="あなたは倒され、HPを{HP_LOSS}失いました。" />
+		<string id="AOtiEnabl2" text="このオプションを有効にすると、トーナメントの試合で倒された英雄は、プレイヤー、仲間、領主を問わずヒットポイントを失い、その負傷をキャンペーンマップに持ち越します。バニラ: 無効。デフォルト: 有効。" />
+		<string id="AOtiLoss01" text="倒されるたびに失うヒットポイント" />
+		<string id="AOtiLoss02" text="トーナメントの試合で倒されたとき、英雄が失うヒットポイントの最大ヒットポイントに対する割合。ヒットポイントが1を下回ることはありません。デフォルト = 30%。" />
+		<string id="AOtiMsg001" text="あなたは倒され、ヒットポイントを{HP_LOSS}失いました。" />
 		<string id="Ndc21b2NO" text="練習用武器セットの段階数" />
 		<string id="9SY3aAtv1" text="ObjectManagerで検索する練習用武器セットの段階数。闘技場練習の段階を変更し、対応するキャラクターモデルを追加するMODを使っていないかぎり、この設定は変更しないでください。バニラ = 3。デフォルト = 3。" />
 		<string id="DXiVYMIUL" text="別の英雄に切り替える" />
 		<string id="morP28atv" text="闘技場のチーム練習試合で、戦闘中の別の英雄を選んで切り替えます。" />
 		<string id="NcXn6Ow7O" text="1. クランリーダー" />
 		<string id="NowOsng0A" text="2. 家族" />
-		<string id="vTyduFjuF" text="3. コンパニオン" />
+		<string id="vTyduFjuF" text="3. 仲間" />
 		<string id="fFlUJjUl0" text="AO 英雄の練習設定" />
 		<string id="fL485YX24" text="武器セットの選択を有効にする" />
 		<string id="QLQYQTctQ" text="このオプションを有効にすると、対象の英雄は闘技場の練習試合で武器を選べるようになり、あなたはそのための通常の料金を支払うことになります。無効の場合は、他の参加者と同じくランダムな武器を使います。デフォルト値はMODの全体設定で指定します。" />
@@ -399,15 +399,15 @@
 		<string id="AOgtAutm01" text="秋" />
 		<string id="AOgtWntr01" text="冬" />
 		<string id="AOgtEnab01" text="年1回の大トーナメントを有効にする" />
-		<string id="AOgtEnab02" text="年に一度、カルラディア全土から闘技場ランキングの最強の諸侯たちが、1対1の大トーナメントに召集されます。開催地は、ランキング首位の諸侯が属する王国の首都です。諸侯はマップ上のどこにいても参加します。デフォルト: 有効。" />
+		<string id="AOgtEnab02" text="年に一度、カルラディア全土から闘技場ランキングの最強の領主たちが、1対1の大トーナメントに召集されます。開催地は、ランキング首位の領主が属する王国の首都です。領主はマップ上のどこにいても参加します。デフォルト: 有効。" />
 		<string id="AOgtKEna01" text="季節ごとの王国トーナメントを有効にする" />
-		<string id="AOgtKEna02" text="季節ごとに、各王国が自国に忠誠を誓った諸侯のための1対1のトーナメントを首都で開催します。すべての王国が同じ日に開催し、プレイヤーは自分の王国のトーナメントにのみ出場できます。大トーナメントが開かれる季節は、王国トーナメントの代わりに大トーナメントが行われます。デフォルト: 有効。" />
+		<string id="AOgtKEna02" text="数季節ごとに、各王国が自国に忠誠を誓った領主のための1対1のトーナメントを首都で開催します。すべての王国が同じ日に開催し、プレイヤーは自分の王国のトーナメントにのみ出場できます。大トーナメントが開かれる季節は、王国トーナメントの代わりに大トーナメントが行われます。デフォルト: 有効。" />
 		<string id="AOgtSeas01" text="大トーナメントの季節" />
 		<string id="AOgtSeas02" text="大トーナメントが開催される季節。デフォルト: 春。" />
 		<string id="AOgtGDay01" text="大トーナメントの開催日（季節内）" />
-		<string id="AOgtGDay02" text="大トーナメントが開幕するのが季節の何日目か。デフォルト = 11。" />
+		<string id="AOgtGDay02" text="大トーナメントが開幕するのが季節の何日目か。ファストモードでは季節が短くなるため、日にちもそれに合わせて調整され、11日目は6日中の3日目になります。デフォルト = 11。" />
 		<string id="AOgtKDay01" text="王国トーナメントの開催日（季節内）" />
-		<string id="AOgtKDay02" text="王国トーナメントが開幕するのが季節の何日目か。デフォルト = 11。" />
+		<string id="AOgtKDay02" text="王国トーナメントが開幕するのが季節の何日目か。ファストモードでは季節が短くなるため、日にちもそれに合わせて調整され、11日目は6日中の3日目になります。デフォルト = 11。" />
 		<string id="AOgtAnnD01" text="事前告知の日数" />
 		<string id="AOgtAnnD02" text="開幕の何日前にトーナメントが告知され、開催地の街に現れるか。開幕までは参加も観戦もできません。デフォルト = 7。" />
 		<string id="AOgtDura01" text="開催期間（日数）" />
@@ -428,19 +428,22 @@
 		<string id="AOgtKPct02" text="王国トーナメントのゴールド、名声、影響力を、大トーナメントの値に対する割合（%）で指定します。デフォルト = 40。" />
 		<string id="AOgtMenuG1" text="カルラディア全土から、闘技場ランキングの猛者たちが大トーナメントのために{TOWN}へ集いました。優勝者には「{TOURNAMENT_PRIZE}」に加え、この大舞台にふさわしいゴールド、名声、影響力が与えられます。" />
 		<string id="AOgtMenuK1" text="{KINGDOM}の精鋭たちが、王国の季節トーナメントのために{TOWN}へ集いました。優勝者には「{TOURNAMENT_PRIZE}」に加え、この大舞台にふさわしいゴールド、名声、影響力が与えられます。" />
+		<string id="AOR_q7TzM3k" text="{KINGDOM}の精鋭たちが、王国の年次トーナメントのために{TOWN}へ集いました。優勝者には「{TOURNAMENT_PRIZE}」に加え、この大舞台にふさわしいゴールド、名声、影響力が与えられます。" />
 		<string id="AOgtAnn001" text="カルラディア大トーナメントが{TOWN}で開催されます{?DAYS}（{DAYS}{?DAYS.PLURAL_FORM}日{?}日{\?}後に開幕）{?}{\?}。闘技場ランキングの精鋭たちが召集されました。" />
 		<string id="AOgtAnn002" text="{KINGDOM}が{TOWN}で季節トーナメントを開催します{?DAYS}（{DAYS}{?DAYS.PLURAL_FORM}日{?}日{\?}後に開幕）{?}{\?}。" />
+		<string id="AOR_Vb2xR9f" text="{KINGDOM}が{TOWN}で年次トーナメントを開催します{?DAYS}（{DAYS}{?DAYS.PLURAL_FORM}日{?}日{\?}後に開幕）{?}{\?}。" />
 		<string id="AOgtLock01" text="大トーナメントは{DAYS}{?DAYS.PLURAL_FORM}日{?}日{\?}後に始まります。猛者たちはまだ到着している最中です。" />
 		<string id="AOgtLock02" text="王国トーナメントは{DAYS}{?DAYS.PLURAL_FORM}日{?}日{\?}後に始まります。出場者たちはまだ到着している最中です。" />
-		<string id="AOgtLock03" text="このトーナメントに出場できるのは、{KINGDOM}に忠誠を誓った諸侯のみです。" />
+		<string id="AOgtLock03" text="このトーナメントに出場できるのは、{KINGDOM}に忠誠を誓った領主のみです。" />
 		<string id="AOgtWin001" text="{WINNER}が{TOWN}で開かれた{KINGDOM}の季節トーナメントで優勝しました。" />
+		<string id="AOR_h5LdW8c" text="{WINNER}が{TOWN}で開かれた{KINGDOM}の年次トーナメントで優勝しました。" />
 		<string id="AOgtWin002" text="{WINNER}が{TOWN}で開かれたカルラディア大トーナメントで優勝しました！" />
 		<string id="AOgtPopA01" text="告知時のマップ通知" />
 		<string id="AOgtPopA02" text="大トーナメント、またはプレイヤーが出場できる王国トーナメントが告知されたときに、マップ通知を表示します。クリックすると詳細を確認でき、開催地の街へ画面を移動できます。デフォルト: 有効。" />
 		<string id="AOgtPopR01" text="結果のマップ通知" />
 		<string id="AOgtPopR02" text="大トーナメント、またはプレイヤーが出場できる王国トーナメントが終了したときに、優勝者を知らせるマップ通知を表示します。デフォルト: 有効。" />
 		<string id="AOgtKInt01" text="王国トーナメントの間隔（季節数）" />
-		<string id="AOgtKInt02" text="王国トーナメントを何季節ごとに開催するか。4を割り切れない値にすると、開催される季節が順に移り変わります。王国トーナメントが大トーナメントの季節と重なった場合は、大トーナメントが代わりに開催されます。デフォルト = 3。" />
+		<string id="AOgtKInt02" text="王国トーナメントを何季節ごとに開催するか。4なら年に1回、8なら2年に1回、大トーナメントから半年ずらして開催されます。3、5、6、7の場合は、開催される季節が毎回変わります。王国トーナメントが大トーナメントの季節と重なった場合は、大トーナメントが代わりに開催されます。1年が24日しかないファストモードでは、代わりに各王国が年に1回、大トーナメントから半年ずらしてトーナメントを開催します。値が4を超える場合は2年に1回だけになります。デフォルト = 3。" />
 		<string id="sotK7sewA" text="すぐ近く" />
 		<string id="J5jTiUvt8" text="ここから比較的近い" />
 		<string id="ULKHRKsSV" text="ここからやや遠い" />
@@ -450,18 +453,23 @@
 		<string id="AOgtNtf002" text="{KINGDOM}のトーナメント" />
 		<string id="AOgtNtf001" text="カルラディア大トーナメント" />
 		<string id="AOgtNtf013" text="{CLAN}の{WINNER}が、{TOWN}で開かれた{KINGDOM}の季節トーナメントで優勝し、「{PRIZE}」とともに{GOLD}{GOLD_ICON}、名声{RENOWN}、影響力{INFLUENCE}を手にしました。" />
+		<string id="AOR_Y4nPj6s" text="{CLAN}の{WINNER}が、{TOWN}で開かれた{KINGDOM}の年次トーナメントで優勝し、「{PRIZE}」とともに{GOLD}{GOLD_ICON}、名声{RENOWN}、影響力{INFLUENCE}を手にしました。" />
 		<string id="AOgtNtf012" text="{CLAN}の{WINNER}が、カルラディアの精鋭たちを打ち破って{TOWN}で開かれた大トーナメントで優勝し、「{PRIZE}」とともに{GOLD}{GOLD_ICON}、名声{RENOWN}、影響力{INFLUENCE}を手にしました。" />
-		<string id="AOgtNtf009" text="{KINGDOM}に忠誠を誓った諸侯たちが、王国の季節トーナメントのために{TOWN}へ召集されました。{DAYS}{?DAYS.PLURAL_FORM}日{?}日{\?}後に開幕し、{DURATION}{?DURATION.PLURAL_FORM}日{?}日{\?}間開催されます。優勝者には「{PRIZE}」が与えられます。" />
+		<string id="AOgtNtf009" text="{KINGDOM}に忠誠を誓った領主たちが、王国の季節トーナメントのために{TOWN}へ召集されました。{DAYS}{?DAYS.PLURAL_FORM}日{?}日{\?}後に開幕し、{DURATION}{?DURATION.PLURAL_FORM}日{?}日{\?}間開催されます。優勝者には「{PRIZE}」が与えられます。" />
+		<string id="AOR_c9GkX2t" text="{KINGDOM}に忠誠を誓った領主たちが、王国の年次トーナメントのために{TOWN}へ召集されました。{DAYS}{?DAYS.PLURAL_FORM}日{?}日{\?}後に開幕し、{DURATION}{?DURATION.PLURAL_FORM}日{?}日{\?}間開催されます。優勝者には「{PRIZE}」が与えられます。" />
 		<string id="AOgtNtf007" text="カルラディア全土から、闘技場ランキングの猛者たちが{TOWN}へ召集されました。大トーナメントは{DAYS}{?DAYS.PLURAL_FORM}日{?}日{\?}後に開幕し、{DURATION}{?DURATION.PLURAL_FORM}日{?}日{\?}間開催されます。優勝者には「{PRIZE}」が与えられます。" />
 		<string id="AOgtNtf010" text="{KINGDOM}の季節トーナメントが{TOWN}で開催中で、あと{DAYS}{?DAYS.PLURAL_FORM}日{?}日{\?}間続きます。優勝者には「{PRIZE}」が与えられます。" />
+		<string id="AOR_m3QwB7z" text="{KINGDOM}の年次トーナメントが{TOWN}で開催中で、あと{DAYS}{?DAYS.PLURAL_FORM}日{?}日{\?}間続きます。優勝者には「{PRIZE}」が与えられます。" />
 		<string id="AOgtNtf008" text="大トーナメントが{TOWN}で開催中で、あと{DAYS}{?DAYS.PLURAL_FORM}日{?}日{\?}間続きます。優勝者には「{PRIZE}」が与えられます。" />
 		<string id="AOgtNtf011" text="{TOWN}で開かれたトーナメントが終了しました。" />
 		<string id="AOgtNtf005" text="{TOWN}で告知" />
 		<string id="AOgtNtf006" text="{WINNER}が{TOWN}で優勝" />
 		<string id="AOR_m3XpR8d" text="この英雄はまだ戦闘に参加しておらず、闘技場への入場待ちの{QUEUE_NUMBER}番目です。" />
 		<string id="AOgtWon002" text="決勝で{TOURNAMENT_FINAL_OPPONENT}を破り、{KINGDOM}の季節トーナメントで優勝しました。" />
+		<string id="AOR_T8vHs4n" text="決勝で{TOURNAMENT_FINAL_OPPONENT}を破り、{KINGDOM}の年次トーナメントで優勝しました。" />
 		<string id="AOgtWon001" text="決勝で{TOURNAMENT_FINAL_OPPONENT}を破り、カルラディア大トーナメントで優勝しました。" />
 		<string id="AOgtTitle002" text="{KINGDOM}の季節トーナメント" />
+		<string id="AOR_J6rCe5y" text="{KINGDOM}の年次トーナメント" />
 		<string id="AOgtTitle001" text="カルラディア大トーナメント" />
 		<string id="AOgtNtf015" text="閉じる" />
 		<string id="AOgtNtf014" text="マップで表示" />

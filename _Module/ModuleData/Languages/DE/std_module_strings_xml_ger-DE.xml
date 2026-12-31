@@ -43,7 +43,7 @@
 		<string id="WRO1rFtQm" text="Ich mache das mit der Standardausrüstung." />
 		<string id="uLNYivCXl" text="Sicher. Allerdings möchte ich ein neues Waffenset nehmen." />
 		<string id="zvb5PZ5OA" text="Derzeit {?TOURNAMENTS.PLURAL_FORM}finden in {TOURNAMENTS} Städten Turniere{?}findet in {TOURNAMENTS} Stadt ein Turnier{\?} statt.{?SHOW_PAGES} Seite {PAGE} von {PAGES}.{?}{\?}{NEW_LINE}{NEW_LINE}{TORNAMENT_LIST.START}{?TORNAMENT_LIST.IS_PLURAL}{NEW_LINE}{NEW_LINE}{?}{\?}{TORNAMENT_LIST.END}" />
-		<string id="UOpsoG57t" text="{NAME}{NEW_LINE}    [{TYPE} der Stufe {TIER}, Wert: {GOLD} {GOLD_ICON}]" />
+		<string id="UOpsoG57t" text="{NAME}{NEW_LINE}    [{TYPE}, Rang {TIER}, Wert: {GOLD} {GOLD_ICON}]" />
 		<string id="AOtlEntry1" text="{INDEX}. {TOWN_LINK} [{DISTANCE_ESTIMATE}, {TAG}]{NEW_LINE}    Begann vor {TOURNAMENT_AGE} {?TOURNAMENT_AGE.PLURAL_FORM}Tagen{?}Tag{\?}.{NEW_LINE}    Preis: {ITEM_PRIZE}{?GOLD_PRIZES_ENABLED}{NEW_LINE}    Gold: {GOLD_PRIZE}{GOLD_ICON}{?}{\?}" />
 		<string id="AOtlTag000" text="frisch begonnen" />
 		<string id="AOtlTag001" text="noch erreichbar" />
@@ -247,7 +247,7 @@
 		<string id="aPjrww0Yz" text="Preis für das Besiegen von mindestens 35 Kämpfern im ausgedehnten Übungskampf. Standard = 300." />
 		<string id="aUEgf6bh5" text="Legt fest, wie der letzte verbliebene Kämpfer im ausgedehnten Übungskampf belohnt wird. Normal - mit einem Sonderpreis. Additiv - mit einem Sonderpreis und jeder verdienten Tapferkeitsprämie. Multiplikativ - mit einem Sonderpreis für jede verdiente Tapferkeitsklasse oberhalb von Klasse I. Standard: [Additiv]." />
 		<string id="FP34ZZ1b0" text="Grundpreis für den letzten verbliebenen Kämpfer im ausgedehnten Übungskampf. Standard = 500." />
-		<string id="YyniNTgz5" text="Nur Helden und Truppen ab Stufe 3 dürfen am ausgedehnten Übungskampf teilnehmen. Wenn diese Option aktiviert ist, erhalten Truppen niedrigerer Stufe etwas Erfahrung, wenn ihre Kameraden in der Arena Treffer landen und Gegner niederstrecken." />
+		<string id="YyniNTgz5" text="Nur Helden und Truppen ab Rang 3 dürfen am ausgedehnten Übungskampf teilnehmen. Wenn diese Option aktiviert ist, erhalten Truppen niedrigeren Rangs etwas Erfahrung, wenn ihre Kameraden in der Arena Treffer landen und Gegner niederstrecken." />
 		<string id="hTHzr3Q9U" text="Erfahrungsgewinnrate in ausgedehnten Übungskämpfen. Originalspiel = 6%. Standard = 33.3%." />
 		<string id="8wUeKx5yg" text="Parier-Übungskampf aktivieren" />
 		<string id="a7I7iKCIg" text="Wenn diese Option aktiviert ist, steht in der Arena der Modus Parier-Übungskampf zur Verfügung. Originalspiel: deaktiviert. Standard: aktiviert." />
@@ -283,7 +283,7 @@
 		<string id="Nhslz7s3n" text="Preis dafür, dass Euer Team im Team-Übungskampf mindestens 135 Kämpfer besiegt. Standard = 800." />
 		<string id="Hmb8Ldjuq" text="Legt fest, wie das letzte verbliebene Team im Team-Übungskampf belohnt wird. Normal - mit einem Sonderpreis. Additiv - mit einem Sonderpreis und jeder verdienten Tapferkeitsprämie. Multiplikativ - mit einem Sonderpreis für jede verdiente Tapferkeitsklasse oberhalb von Klasse I. Standard: [Additiv]." />
 		<string id="QItzcF4LK" text="Grundpreis für das letzte verbliebene Team im Team-Übungskampf. Standard = 1000." />
-		<string id="Qcap6qw2T" text="Nur Helden und Truppen ab Stufe 3 dürfen am Team-Übungskampf teilnehmen. Wenn diese Option aktiviert ist, erhalten Truppen niedrigerer Stufe etwas Erfahrung, wenn ihre Kameraden in der Arena Treffer landen und Gegner niederstrecken." />
+		<string id="Qcap6qw2T" text="Nur Helden und Truppen ab Rang 3 dürfen am Team-Übungskampf teilnehmen. Wenn diese Option aktiviert ist, erhalten Truppen niedrigeren Rangs etwas Erfahrung, wenn ihre Kameraden in der Arena Treffer landen und Gegner niederstrecken." />
 		<string id="J0Okfl8Ey" text="Erfahrungsgewinnrate in Team-Übungskämpfen. Originalspiel = 6%. Standard = 33.3%." />
 		<string id="qLyrVIJoy" text="Farbindex von KI-Team 1" />
 		<string id="KSjkzF8uD" text="Farbindex von KI-Team 2" />
@@ -295,8 +295,8 @@
 		<string id="gQvJ8Vvsk" text="Der Höchstbetrag an Gold, der üblicherweise in jeder Turnierrunde gewettet werden darf. Originalspiel = 150. Standard = 500." />
 		<string id="qPAga7DLd" text="Zufällige Wettquoten aktivieren" />
 		<string id="kGyR7NsKh" text="Wenn diese Option aktiviert ist, schwanken die Wettquoten leicht zufällig, beruhen aber weiterhin größtenteils auf der Erfolgsprognose für den Spieler. Originalspiel: deaktiviert. Standard: aktiviert." />
-		<string id="hARcKe6Jt" text="Teilnahme von Würdenträgern erlauben" />
-		<string id="YqIOYTV0P" text="Erlaubt den Würdenträgern der Siedlungen die Teilnahme an Turnieren. Empfohlen in Verbindung mit Mods für Turnierrüstungen. Originalspiel: deaktiviert. Standard: aktiviert." />
+		<string id="hARcKe6Jt" text="Teilnahme von Honoratioren erlauben" />
+		<string id="YqIOYTV0P" text="Erlaubt den Honoratioren der Siedlungen die Teilnahme an Turnieren. Empfohlen in Verbindung mit Mods für Turnierrüstungen. Originalspiel: deaktiviert. Standard: aktiviert." />
 		<string id="cCAOeRdmt" text="Bedingung für das Neuauswürfeln des Preises" />
 		<string id="CDGmDeYii" text="Legt fest, ob und wann Turnierpreise neu ausgewürfelt werden. Normalerweise werden Preise neu ausgewürfelt, wenn der Spieler dem Turnier beitritt - sofern sich die Zahl der teilnehmenden Adligen seit der Erstellung des Turniers geändert hat (beeinflusst die Qualität des Preises). Originalspiel: [Wenn sich die Lage geändert hat]. Standard: [Nie]." />
 		<string id="IfsaDqygk" text="Goldpreise aktivieren" />
@@ -304,7 +304,7 @@
 		<string id="fH4Ev0UoC" text="Preisskalierung aktivieren" />
 		<string id="1THMacQwa" text="Wenn diese Option aktiviert ist, skalieren die Turnierpreise mit dem Ansehen des Spielers. Etwas unkonventionell, sorgt aber dafür, dass Turniere auch im mittleren und späten Spiel lohnend bleiben. Originalspiel: deaktiviert. Standard: aktiviert." />
 		<string id="lu9G6m85v" text="Hochwertige Preise aktivieren" />
-		<string id="EQs8Z1eOO" text="Wenn diese Option aktiviert ist, können hochwertige Ausführungen von Gegenständen (Meisterwerk, fürstlich usw.) als Turnierpreise vergeben werden. Originalspiel: deaktiviert. Standard: aktiviert." />
+		<string id="EQs8Z1eOO" text="Wenn diese Option aktiviert ist, können hochwertige Ausführungen von Gegenständen (meisterlich, herrschaftlich usw.) als Turnierpreise vergeben werden. Originalspiel: deaktiviert. Standard: aktiviert." />
 		<string id="ZFv8WXbGE" text="Elitepreise auf Kultur beschränken" />
 		<string id="ffwi4bAIs" text="Legt fest, ob und wann Elite-Turnierpreise - wie die einfachen Preise auch - auf die Kultur der ausrichtenden Siedlung beschränkt werden. Originalspiel: [Nie]. Standard: [Immer, außer bei einzigartigen Reittieren]." />
 		<string id="DyNe9qH4v" text="Belohnung für eine gewonnene Runde" />
@@ -314,7 +314,7 @@
 		<string id="1AR1Jq493" text="Ansehensbelohnung für besiegte Helden" />
 		<string id="Fbt8Iewl4" text="Immer wenn ein Turnierteilnehmer einen Helden niederstreckt, der ein vergleichbares oder höheres Ansehen oder insgesamt mehr Turniersiege hat, erhält er die angegebene Menge an Ansehen. Im Verlauf eines Turniers kann dies das Doppelte der Ansehensbelohnung für den Turniersieger nicht übersteigen. Originalspiel = 0. Standard = 1." />
 		<string id="eLKi8Ptgm" text="Einflussbelohnung für den Turniersieger" />
-		<string id="uYmFPwO8z" text="Der Einfluss, den der Turniersieger erhält, sofern er ein adliger Lord eines Königreichs ist. Originalspiel = 1. Standard = 10." />
+		<string id="uYmFPwO8z" text="Der Einfluss, den der Turniersieger erhält, sofern er ein adliger Fürst eines Königreichs ist. Originalspiel = 1. Standard = 10." />
 		<string id="C5fcetmfG" text="Erfahrungsgewinnrate in Turnierkämpfen. Originalspiel = 33%. Standard = 66.6%." />
 		<string id="PSnYupZhT" text="Team-Turniere aktivieren" />
 		<string id="qHyqXp9tK" text="Fügt die Möglichkeit hinzu, Turnieren als Team beizutreten und daran teilzunehmen." />
@@ -335,11 +335,11 @@
 		<string id="xRkr497KP" text="Als Team beitreten" />
 		<string id="AOthHead01" text="Turnierausrichtung" />
 		<string id="AOthEnabl1" text="Ausrichten von Turnieren aktivieren" />
-		<string id="AOthEnabl2" text="Fügt dem Arenamenü eine Option hinzu, um in einer Stadt, in der gerade kein Turnier stattfindet, eines auszurichten. Kostet Gold und Einfluss, skaliert mit dem Wohlstand der Stadt sowie der Clanstufe und dem Ansehen des Spielers. Standard: aktiviert." />
+		<string id="AOthEnabl2" text="Fügt dem Arenamenü eine Option hinzu, um in einer Stadt, in der gerade kein Turnier stattfindet, eines auszurichten. Kostet Gold und Einfluss, skaliert mit dem Wohlstand der Stadt sowie dem Clanrang und dem Ansehen des Spielers. Standard: aktiviert." />
 		<string id="AOthGold01" text="Grundkosten in Gold" />
 		<string id="AOthGold02" text="Grundbetrag an Gold, der für das Ausrichten eines Turniers nötig ist, vor der Skalierung. Standard = 2000." />
 		<string id="AOthInfl01" text="Grundkosten in Einfluss" />
-		<string id="AOthInfl02" text="Grundbetrag an Einfluss, der für das Ausrichten eines Turniers nötig ist, vor der Skalierung mit der Clanstufe. Standard = 20." />
+		<string id="AOthInfl02" text="Grundbetrag an Einfluss, der für das Ausrichten eines Turniers nötig ist, vor der Skalierung mit dem Clanrang. Standard = 20." />
 		<string id="AOthCool01" text="Wartezeit in Tagen" />
 		<string id="AOthCool02" text="Anzahl der Tage, die vergehen müssen, bevor der Spieler in derselben Stadt ein weiteres Turnier ausrichten kann. Standard = 7." />
 		<string id="AOthAffi01" text="Zugehörigkeit zur Stadt erforderlich" />
@@ -355,7 +355,7 @@
 		<string id="AOthConf02" text="Ein Turnier ausrichten" />
 		<string id="AOtiHead01" text="Verletzungen" />
 		<string id="AOtiEnabl1" text="Turnierverletzungen aktivieren" />
-		<string id="AOtiEnabl2" text="Wenn diese Option aktiviert ist, verliert jeder Held, der in einem Turnierkampf niedergeschlagen wird - ob Spieler, Gefährte oder Lord -, Trefferpunkte und nimmt diese Verletzung mit zurück auf die Kampagnenkarte. Originalspiel: deaktiviert. Standard: aktiviert." />
+		<string id="AOtiEnabl2" text="Wenn diese Option aktiviert ist, verliert jeder Held, der in einem Turnierkampf niedergeschlagen wird - ob Spieler, Gefährte oder Fürst -, Trefferpunkte und nimmt diese Verletzung mit zurück auf die Kampagnenkarte. Originalspiel: deaktiviert. Standard: aktiviert." />
 		<string id="AOtiLoss01" text="Trefferpunktverlust pro Niederschlag" />
 		<string id="AOtiLoss02" text="Prozentsatz der maximalen Trefferpunkte, den ein Held verliert, wenn er in einem Turnierkampf niedergeschlagen wird. Die Trefferpunkte fallen nie unter 1. Standard = 30%." />
 		<string id="AOtiMsg001" text="Ihr wurdet niedergeschlagen und habt {HP_LOSS} Trefferpunkte verloren." />
@@ -363,7 +363,7 @@
 		<string id="9SY3aAtv1" text="Die Anzahl der Stufen von Übungs-Waffensets, nach denen im ObjectManager gesucht wird. Ändert diese Einstellung nur, wenn Ihr Mods nutzt, die die Stufen der Arena-Übungskämpfe ändern und entsprechende Charaktervorlagen hinzufügen. Originalspiel = 3. Standard = 3." />
 		<string id="DXiVYMIUL" text="Zu anderem Helden wechseln" />
 		<string id="morP28atv" text="Wechselt in einem Team-Übungskampf in der Arena zu einem anderen aktiven Helden Eurer Wahl." />
-		<string id="NcXn6Ow7O" text="1. Clananführer" />
+		<string id="NcXn6Ow7O" text="1. Clanführer" />
 		<string id="NowOsng0A" text="2. Familienmitglieder" />
 		<string id="vTyduFjuF" text="3. Gefährten" />
 		<string id="fFlUJjUl0" text="AO-Übungseinstellungen der Helden" />
@@ -399,15 +399,15 @@
 		<string id="AOgtAutm01" text="Herbst" />
 		<string id="AOgtWntr01" text="Winter" />
 		<string id="AOgtEnab01" text="Jährliches Großes Turnier aktivieren" />
-		<string id="AOgtEnab02" text="Einmal im Jahr werden die stärksten Lords der Arena-Rangliste aus ganz Calradia zu einem Großen Turnier im 1-gegen-1 gerufen, das in der Hauptstadt des Königreichs des Ranglistenersten stattfindet. Die Lords nehmen unabhängig von ihrem Aufenthaltsort auf der Karte teil. Standard: aktiviert." />
+		<string id="AOgtEnab02" text="Einmal im Jahr werden die stärksten Fürsten der Arena-Rangliste aus ganz Calradia zu einem Großen Turnier im 1-gegen-1 gerufen, das in der Hauptstadt des Königreichs des Ranglistenersten stattfindet. Die Fürsten nehmen unabhängig von ihrem Aufenthaltsort auf der Karte teil. Standard: aktiviert." />
 		<string id="AOgtKEna01" text="Saisonale Königreichsturniere aktivieren" />
-		<string id="AOgtKEna02" text="In jeder Jahreszeit richtet jedes Königreich in seiner Hauptstadt ein 1-gegen-1-Turnier für seine eigenen vereidigten Lords aus. Alle Königreiche halten es am selben Tag ab; der Spieler darf nur am Turnier seines eigenen Königreichs teilnehmen. Das Große Turnier ersetzt die Königreichsturniere seiner Jahreszeit. Standard: aktiviert." />
+		<string id="AOgtKEna02" text="Alle paar Jahreszeiten richtet jedes Königreich in seiner Hauptstadt ein 1-gegen-1-Turnier für seine eigenen vereidigten Fürsten aus. Alle Königreiche halten es am selben Tag ab; der Spieler darf nur am Turnier seines eigenen Königreichs teilnehmen. Das Große Turnier ersetzt die Königreichsturniere seiner Jahreszeit. Standard: aktiviert." />
 		<string id="AOgtSeas01" text="Jahreszeit des Großen Turniers" />
 		<string id="AOgtSeas02" text="Jahreszeit, in der das Große Turnier stattfindet. Standard: Frühling." />
 		<string id="AOgtGDay01" text="Tag der Jahreszeit für das Große Turnier" />
-		<string id="AOgtGDay02" text="Tag der Jahreszeit, an dem das Große Turnier beginnt. Standard = 11." />
+		<string id="AOgtGDay02" text="Tag der Jahreszeit, an dem das Große Turnier beginnt. Im Schnellmodus ist eine Jahreszeit kürzer, und der Tag wird daran angepasst: Aus Tag 11 wird Tag 3 von 6. Standard = 11." />
 		<string id="AOgtKDay01" text="Tag der Jahreszeit für die Königreichsturniere" />
-		<string id="AOgtKDay02" text="Tag der Jahreszeit, an dem die Königreichsturniere beginnen. Standard = 11." />
+		<string id="AOgtKDay02" text="Tag der Jahreszeit, an dem die Königreichsturniere beginnen. Im Schnellmodus ist eine Jahreszeit kürzer, und der Tag wird daran angepasst: Aus Tag 11 wird Tag 3 von 6. Standard = 11." />
 		<string id="AOgtAnnD01" text="Vorlaufzeit der Ankündigung in Tagen" />
 		<string id="AOgtAnnD02" text="Wie viele Tage vor der Eröffnung das Turnier angekündigt wird und in seiner Gastgeberstadt erscheint. Teilnahme und Zuschauen sind bis zur Eröffnung gesperrt. Standard = 7." />
 		<string id="AOgtDura01" text="Dauer in Tagen" />
@@ -428,19 +428,22 @@
 		<string id="AOgtKPct02" text="Gold, Ansehen und Einfluss eines Königreichsturniers als Prozentsatz der Werte des Großen Turniers. Standard = 40." />
 		<string id="AOgtMenuG1" text="Die Champions der Arena-Rangliste aus ganz Calradia haben sich in {TOWN} zum Großen Turnier versammelt. Der Sieger erhält &quot;{TOURNAMENT_PRIZE}&quot; sowie Gold, Ansehen und Einfluss, wie es dem Anlass gebührt." />
 		<string id="AOgtMenuK1" text="Die besten Kämpfer des Königreichs {KINGDOM} haben sich in {TOWN} zum Saisonturnier des Königreichs versammelt. Der Sieger erhält &quot;{TOURNAMENT_PRIZE}&quot; sowie Gold, Ansehen und Einfluss, wie es dem Anlass gebührt." />
+		<string id="AOR_q7TzM3k" text="Die besten Kämpfer des Königreichs {KINGDOM} haben sich in {TOWN} zum Jahresturnier des Königreichs versammelt. Der Sieger erhält &quot;{TOURNAMENT_PRIZE}&quot; sowie Gold, Ansehen und Einfluss, wie es dem Anlass gebührt." />
 		<string id="AOgtAnn001" text="Das Große Turnier von Calradia wird in {TOWN} ausgetragen{?DAYS} und beginnt in {DAYS} {?DAYS.PLURAL_FORM}Tagen{?}Tag{\?}{?}{\?}. Die besten Kämpfer der Arena-Rangliste wurden einberufen." />
 		<string id="AOgtAnn002" text="Das Königreich {KINGDOM} richtet sein Saisonturnier in {TOWN} aus{?DAYS}, Beginn in {DAYS} {?DAYS.PLURAL_FORM}Tagen{?}Tag{\?}{?}{\?}." />
+		<string id="AOR_Vb2xR9f" text="Das Königreich {KINGDOM} richtet sein Jahresturnier in {TOWN} aus{?DAYS}, Beginn in {DAYS} {?DAYS.PLURAL_FORM}Tagen{?}Tag{\?}{?}{\?}." />
 		<string id="AOgtLock01" text="Das Große Turnier beginnt in {DAYS} {?DAYS.PLURAL_FORM}Tagen{?}Tag{\?}. Die Champions treffen noch ein." />
 		<string id="AOgtLock02" text="Das Königreichsturnier beginnt in {DAYS} {?DAYS.PLURAL_FORM}Tagen{?}Tag{\?}. Die Teilnehmer treffen noch ein." />
-		<string id="AOgtLock03" text="Nur vereidigte Lords des Königreichs {KINGDOM} dürfen an diesem Turnier teilnehmen." />
+		<string id="AOgtLock03" text="Nur vereidigte Fürsten des Königreichs {KINGDOM} dürfen an diesem Turnier teilnehmen." />
 		<string id="AOgtWin001" text="{WINNER} hat das Saisonturnier des Königreichs {KINGDOM} in {TOWN} gewonnen." />
+		<string id="AOR_h5LdW8c" text="{WINNER} hat das Jahresturnier des Königreichs {KINGDOM} in {TOWN} gewonnen." />
 		<string id="AOgtWin002" text="{WINNER} hat das Große Turnier von Calradia in {TOWN} gewonnen!" />
 		<string id="AOgtPopA01" text="Kartenmeldung bei Ankündigung" />
 		<string id="AOgtPopA02" text="Zeigt eine Kartenbenachrichtigung an, wenn das Große Turnier oder ein Königreichsturnier, an dem der Spieler teilnehmen darf, angekündigt wird. Ein Klick darauf zeigt Einzelheiten und springt zur Gastgeberstadt. Standard: aktiviert." />
 		<string id="AOgtPopR01" text="Kartenmeldung bei Ergebnissen" />
 		<string id="AOgtPopR02" text="Zeigt eine Kartenbenachrichtigung mit dem Namen des Siegers an, wenn das Große Turnier oder ein Königreichsturnier, an dem der Spieler teilnehmen darf, endet. Standard: aktiviert." />
 		<string id="AOgtKInt01" text="Abstand der Königreichsturniere in Jahreszeiten" />
-		<string id="AOgtKInt02" text="Wie viele Jahreszeiten zwischen den Königreichsturnieren vergehen. Bei Werten, die kein Teiler von 4 sind, wandern die Turniere durch die Jahreszeiten. Fällt ein Königreichsturnier in die Jahreszeit des Großen Turniers, wird es durch das Große Turnier ersetzt. Standard = 3." />
+		<string id="AOgtKInt02" text="Wie viele Jahreszeiten zwischen den Königreichsturnieren vergehen. Bei 4 oder 8 finden sie einmal im Jahr oder jedes zweite Jahr statt, ein halbes Jahr vom Großen Turnier entfernt. Bei 3, 5, 6 oder 7 wechselt die Jahreszeit von einem Turnier zum nächsten. Fällt ein Königreichsturnier in die Jahreszeit des Großen Turniers, wird es durch das Große Turnier ersetzt. Im Schnellmodus, in dem ein Jahr nur 24 Tage hat, richtet stattdessen jedes Königreich ein Turnier pro Jahr aus, ein halbes Jahr vom Großen Turnier entfernt; bei einem Wert über 4 nur jedes zweite Jahr. Standard = 3." />
 		<string id="sotK7sewA" text="in der Nähe" />
 		<string id="J5jTiUvt8" text="recht nah von hier" />
 		<string id="ULKHRKsSV" text="recht weit von hier" />
@@ -450,18 +453,23 @@
 		<string id="AOgtNtf002" text="Turnier des Königreichs {KINGDOM}" />
 		<string id="AOgtNtf001" text="Das Große Turnier von Calradia" />
 		<string id="AOgtNtf013" text="{WINNER} vom Clan {CLAN} hat das in {TOWN} ausgetragene Saisonturnier des Königreichs {KINGDOM} gewonnen und dafür &quot;{PRIZE}&quot; sowie {GOLD}{GOLD_ICON}, {RENOWN} Ansehen und {INFLUENCE} Einfluss erhalten." />
+		<string id="AOR_Y4nPj6s" text="{WINNER} vom Clan {CLAN} hat das in {TOWN} ausgetragene Jahresturnier des Königreichs {KINGDOM} gewonnen und dafür &quot;{PRIZE}&quot; sowie {GOLD}{GOLD_ICON}, {RENOWN} Ansehen und {INFLUENCE} Einfluss erhalten." />
 		<string id="AOgtNtf012" text="{WINNER} vom Clan {CLAN} hat über die besten Kämpfer Calradias triumphiert, das in {TOWN} ausgetragene Große Turnier gewonnen und dafür &quot;{PRIZE}&quot; sowie {GOLD}{GOLD_ICON}, {RENOWN} Ansehen und {INFLUENCE} Einfluss erhalten." />
-		<string id="AOgtNtf009" text="Die vereidigten Lords des Königreichs {KINGDOM} wurden zum Saisonturnier des Königreichs nach {TOWN} gerufen. Es beginnt in {DAYS} {?DAYS.PLURAL_FORM}Tagen{?}Tag{\?} und bleibt {DURATION} {?DURATION.PLURAL_FORM}Tage{?}Tag{\?} lang geöffnet. Der Sieger erhält &quot;{PRIZE}&quot;." />
+		<string id="AOgtNtf009" text="Die vereidigten Fürsten des Königreichs {KINGDOM} wurden zum Saisonturnier des Königreichs nach {TOWN} gerufen. Es beginnt in {DAYS} {?DAYS.PLURAL_FORM}Tagen{?}Tag{\?} und bleibt {DURATION} {?DURATION.PLURAL_FORM}Tage{?}Tag{\?} lang geöffnet. Der Sieger erhält &quot;{PRIZE}&quot;." />
+		<string id="AOR_c9GkX2t" text="Die vereidigten Fürsten des Königreichs {KINGDOM} wurden zum Jahresturnier des Königreichs nach {TOWN} gerufen. Es beginnt in {DAYS} {?DAYS.PLURAL_FORM}Tagen{?}Tag{\?} und bleibt {DURATION} {?DURATION.PLURAL_FORM}Tage{?}Tag{\?} lang geöffnet. Der Sieger erhält &quot;{PRIZE}&quot;." />
 		<string id="AOgtNtf007" text="Die Champions der Arena-Rangliste aus ganz Calradia wurden nach {TOWN} gerufen. Das Große Turnier beginnt in {DAYS} {?DAYS.PLURAL_FORM}Tagen{?}Tag{\?} und bleibt {DURATION} {?DURATION.PLURAL_FORM}Tage{?}Tag{\?} lang geöffnet. Der Sieger erhält &quot;{PRIZE}&quot;." />
 		<string id="AOgtNtf010" text="Das Saisonturnier des Königreichs {KINGDOM} ist in {TOWN} im Gange und bleibt noch {DAYS} {?DAYS.PLURAL_FORM}Tage{?}Tag{\?} geöffnet. Der Sieger erhält &quot;{PRIZE}&quot;." />
+		<string id="AOR_m3QwB7z" text="Das Jahresturnier des Königreichs {KINGDOM} ist in {TOWN} im Gange und bleibt noch {DAYS} {?DAYS.PLURAL_FORM}Tage{?}Tag{\?} geöffnet. Der Sieger erhält &quot;{PRIZE}&quot;." />
 		<string id="AOgtNtf008" text="Das Große Turnier ist in {TOWN} im Gange und bleibt noch {DAYS} {?DAYS.PLURAL_FORM}Tage{?}Tag{\?} geöffnet. Der Sieger erhält &quot;{PRIZE}&quot;." />
 		<string id="AOgtNtf011" text="Das in {TOWN} ausgetragene Turnier ist beendet." />
 		<string id="AOgtNtf005" text="Angekündigt in {TOWN}" />
 		<string id="AOgtNtf006" text="{WINNER} triumphierte in {TOWN}" />
 		<string id="AOR_m3XpR8d" text="Dieser Held ist noch nicht im Kampf und steht an Position {QUEUE_NUMBER} der Warteschlange für die Arena." />
 		<string id="AOgtWon002" text="Ihr gewinnt das Saisonturnier des Königreichs {KINGDOM}, indem Ihr {TOURNAMENT_FINAL_OPPONENT} in der Finalrunde besiegt." />
+		<string id="AOR_T8vHs4n" text="Ihr gewinnt das Jahresturnier des Königreichs {KINGDOM}, indem Ihr {TOURNAMENT_FINAL_OPPONENT} in der Finalrunde besiegt." />
 		<string id="AOgtWon001" text="Ihr gewinnt das Große Turnier von Calradia, indem Ihr {TOURNAMENT_FINAL_OPPONENT} in der Finalrunde besiegt." />
 		<string id="AOgtTitle002" text="Saisonturnier des Königreichs {KINGDOM}" />
+		<string id="AOR_J6rCe5y" text="Jahresturnier des Königreichs {KINGDOM}" />
 		<string id="AOgtTitle001" text="Großes Turnier von Calradia" />
 		<string id="AOgtNtf015" text="Schließen" />
 		<string id="AOgtNtf014" text="Auf der Karte zeigen" />

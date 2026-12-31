@@ -201,9 +201,9 @@
         <KingdomTournamentsEnabled>true</KingdomTournamentsEnabled>
         <!-- Spring, Summer, Autumn or Winter -->
         <GrandTournamentSeason>Spring</GrandTournamentSeason>
-        <!-- 1 to 21 -->
+        <!-- 1 to 21, fitted to the shorter season in fast mode -->
         <GrandTournamentDayOfSeason>11</GrandTournamentDayOfSeason>
-        <!-- 1 to 21 -->
+        <!-- 1 to 21, fitted to the shorter season in fast mode -->
         <KingdomTournamentDayOfSeason>11</KingdomTournamentDayOfSeason>
         <!-- 0 to 20 -->
         <GrandTournamentAnnounceDays>7</GrandTournamentAnnounceDays>
@@ -224,7 +224,7 @@
         <KingdomTournamentRewardPercent>40</KingdomTournamentRewardPercent>
         <GrandTournamentAnnouncePopup>true</GrandTournamentAnnouncePopup>
         <GrandTournamentResultPopup>true</GrandTournamentResultPopup>
-        <!-- 1 to 8 -->
+        <!-- 1 to 8. 4 = once a year, 8 = every second year. In fast mode once a year, above 4 every second year -->
         <KingdomTournamentIntervalSeasons>3</KingdomTournamentIntervalSeasons>
         <!-- == Team Tournaments == -->
         <TeamTournamentEnabled>true</TeamTournamentEnabled>

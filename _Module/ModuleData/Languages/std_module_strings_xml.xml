@@ -401,13 +401,13 @@
 		<string id="AOgtEnab01" text="Enable the yearly Grand Tournament" />
 		<string id="AOgtEnab02" text="Once a year the strongest lords of the arena leaderboard from all over Calradia are summoned to a 1v1 Grand Tournament, held in the capital of the kingdom of the leaderboard's top lord. Lords attend regardless of their location on the map. Default is True." />
 		<string id="AOgtKEna01" text="Enable seasonal kingdom tournaments" />
-		<string id="AOgtKEna02" text="Every season each kingdom holds a 1v1 tournament for its own sworn lords in its capital. All kingdoms hold them on the same day; the player may only compete in their own kingdom's. The Grand Tournament replaces the kingdom tournaments of its season. Default is True." />
+		<string id="AOgtKEna02" text="Every few seasons each kingdom holds a 1v1 tournament for its own sworn lords in its capital. All kingdoms hold them on the same day; the player may only compete in their own kingdom's. The Grand Tournament replaces the kingdom tournaments of its season. Default is True." />
 		<string id="AOgtSeas01" text="Grand Tournament season" />
 		<string id="AOgtSeas02" text="Season of the year in which the Grand Tournament is held. Default is Spring." />
 		<string id="AOgtGDay01" text="Grand Tournament day of the season" />
-		<string id="AOgtGDay02" text="Day of the season on which the Grand Tournament opens. Default = 11." />
+		<string id="AOgtGDay02" text="Day of the season on which the Grand Tournament opens. In fast mode a season is shorter and the day is fitted to it: day 11 becomes day 3 of 6. Default = 11." />
 		<string id="AOgtKDay01" text="Kingdom tournaments day of the season" />
-		<string id="AOgtKDay02" text="Day of the season on which the kingdom tournaments open. Default = 11." />
+		<string id="AOgtKDay02" text="Day of the season on which the kingdom tournaments open. In fast mode a season is shorter and the day is fitted to it: day 11 becomes day 3 of 6. Default = 11." />
 		<string id="AOgtAnnD01" text="Announcement lead time in days" />
 		<string id="AOgtAnnD02" text="How many days before opening the tournament is announced and appears in its host town. Joining and watching are locked until it opens. Default = 7." />
 		<string id="AOgtDura01" text="Duration in days" />
@@ -428,19 +428,22 @@
 		<string id="AOgtKPct02" text="Gold, renown and influence of a kingdom tournament as a percentage of the Grand Tournament values. Default = 40." />
 		<string id="AOgtMenuG1" text="The champions of the arena leaderboard from all over Calradia have gathered in {TOWN} for the Grand Tournament. The victor will be awarded {.a} &quot;{TOURNAMENT_PRIZE}&quot;, along with gold, renown and influence befitting the occasion." />
 		<string id="AOgtMenuK1" text="The finest fighters of {KINGDOM} have gathered in {TOWN} for the kingdom's seasonal tournament. The victor will be awarded {.a} &quot;{TOURNAMENT_PRIZE}&quot;, along with gold, renown and influence befitting the occasion." />
+		<string id="AOR_q7TzM3k" text="The finest fighters of {KINGDOM} have gathered in {TOWN} for the kingdom's yearly tournament. The victor will be awarded {.a} &quot;{TOURNAMENT_PRIZE}&quot;, along with gold, renown and influence befitting the occasion." />
 		<string id="AOgtAnn001" text="The Grand Tournament of Calradia will be held in {TOWN}{?DAYS}, starting in {DAYS} {?DAYS.PLURAL_FORM}days{?}day{\?}{?}{\?}. The finest fighters of the arena leaderboard have been summoned." />
 		<string id="AOgtAnn002" text="{KINGDOM} will hold its seasonal tournament in {TOWN}{?DAYS}, starting in {DAYS} {?DAYS.PLURAL_FORM}days{?}day{\?}{?}{\?}." />
+		<string id="AOR_Vb2xR9f" text="{KINGDOM} will hold its yearly tournament in {TOWN}{?DAYS}, starting in {DAYS} {?DAYS.PLURAL_FORM}days{?}day{\?}{?}{\?}." />
 		<string id="AOgtLock01" text="The Grand Tournament begins in {DAYS} {?DAYS.PLURAL_FORM}days{?}day{\?}. The champions are still arriving." />
 		<string id="AOgtLock02" text="The kingdom tournament begins in {DAYS} {?DAYS.PLURAL_FORM}days{?}day{\?}. The contestants are still arriving." />
 		<string id="AOgtLock03" text="Only sworn lords of {KINGDOM} may compete in this tournament." />
 		<string id="AOgtWin001" text="{WINNER} has won the seasonal tournament of {KINGDOM} in {TOWN}." />
+		<string id="AOR_h5LdW8c" text="{WINNER} has won the yearly tournament of {KINGDOM} in {TOWN}." />
 		<string id="AOgtWin002" text="{WINNER} has won the Grand Tournament of Calradia in {TOWN}!" />
 		<string id="AOgtPopA01" text="Map popup on announcement" />
 		<string id="AOgtPopA02" text="Show a map notification when the Grand Tournament, or a kingdom tournament the player may compete in, is announced. Click it for details and to jump to the host town. Default is True." />
 		<string id="AOgtPopR01" text="Map popup on results" />
 		<string id="AOgtPopR02" text="Show a map notification naming the winner when the Grand Tournament, or a kingdom tournament the player may compete in, concludes. Default is True." />
 		<string id="AOgtKInt01" text="Kingdom tournament interval in seasons" />
-		<string id="AOgtKInt02" text="How many seasons pass between kingdom tournaments. Values not dividing 4 rotate through the seasons. When a kingdom tournament falls on the Grand Tournament's season, the Grand Tournament replaces it. Default = 3." />
+		<string id="AOgtKInt02" text="How many seasons pass between kingdom tournaments. With 4 or 8 they are held once a year or every second year, half a year apart from the Grand Tournament. With 3, 5, 6 or 7 the season changes from one to the next. When a kingdom tournament falls on the Grand Tournament's season, the Grand Tournament replaces it. In fast mode, where a year has only 24 days, each kingdom holds one tournament a year instead, half a year apart from the Grand Tournament; with a value above 4 only every second year. Default = 3." />
 		<string id="sotK7sewA" text="nearby" />
 		<string id="J5jTiUvt8" text="reasonably close from here" />
 		<string id="ULKHRKsSV" text="reasonably far from here" />
@@ -450,18 +453,23 @@
 		<string id="AOgtNtf002" text="{KINGDOM} Tournament" />
 		<string id="AOgtNtf001" text="The Grand Tournament of Calradia" />
 		<string id="AOgtNtf013" text="{WINNER} of {CLAN} has won the seasonal tournament of {KINGDOM} held in {TOWN}, claiming {.a} &quot;{PRIZE}&quot; along with {GOLD}{GOLD_ICON}, {RENOWN} renown and {INFLUENCE} influence." />
+		<string id="AOR_Y4nPj6s" text="{WINNER} of {CLAN} has won the yearly tournament of {KINGDOM} held in {TOWN}, claiming {.a} &quot;{PRIZE}&quot; along with {GOLD}{GOLD_ICON}, {RENOWN} renown and {INFLUENCE} influence." />
 		<string id="AOgtNtf012" text="{WINNER} of {CLAN} has triumphed over the finest fighters of Calradia and won the Grand Tournament held in {TOWN}, claiming {.a} &quot;{PRIZE}&quot; along with {GOLD}{GOLD_ICON}, {RENOWN} renown and {INFLUENCE} influence." />
 		<string id="AOgtNtf009" text="The sworn lords of {KINGDOM} have been summoned to {TOWN} for the kingdom's seasonal tournament. It opens in {DAYS} {?DAYS.PLURAL_FORM}days{?}day{\?} and will remain open for {DURATION} {?DURATION.PLURAL_FORM}days{?}day{\?}. The victor will be awarded {.a} &quot;{.%}{PRIZE}{.%}&quot;." />
+		<string id="AOR_c9GkX2t" text="The sworn lords of {KINGDOM} have been summoned to {TOWN} for the kingdom's yearly tournament. It opens in {DAYS} {?DAYS.PLURAL_FORM}days{?}day{\?} and will remain open for {DURATION} {?DURATION.PLURAL_FORM}days{?}day{\?}. The victor will be awarded {.a} &quot;{.%}{PRIZE}{.%}&quot;." />
 		<string id="AOgtNtf007" text="The champions of the arena leaderboard from all over Calradia have been summoned to {TOWN}. The Grand Tournament opens in {DAYS} {?DAYS.PLURAL_FORM}days{?}day{\?} and will remain open for {DURATION} {?DURATION.PLURAL_FORM}days{?}day{\?}. The victor will be awarded {.a} &quot;{.%}{PRIZE}{.%}&quot;." />
 		<string id="AOgtNtf010" text="The seasonal tournament of {KINGDOM} is underway in {TOWN} and remains open for {DAYS} {?DAYS.PLURAL_FORM}days{?}day{\?}. The victor will be awarded {.a} &quot;{PRIZE}&quot;." />
+		<string id="AOR_m3QwB7z" text="The yearly tournament of {KINGDOM} is underway in {TOWN} and remains open for {DAYS} {?DAYS.PLURAL_FORM}days{?}day{\?}. The victor will be awarded {.a} &quot;{PRIZE}&quot;." />
 		<string id="AOgtNtf008" text="The Grand Tournament is underway in {TOWN} and remains open for {DAYS} {?DAYS.PLURAL_FORM}days{?}day{\?}. The victor will be awarded {.a} &quot;{PRIZE}&quot;." />
 		<string id="AOgtNtf011" text="The tournament held in {TOWN} has concluded." />
 		<string id="AOgtNtf005" text="Announced in {TOWN}" />
 		<string id="AOgtNtf006" text="{WINNER} triumphed in {TOWN}" />
 		<string id="AOR_m3XpR8d" text="This hero is not yet in the fight and is {QUEUE_NUMBER} in line to enter the arena." />
 		<string id="AOgtWon002" text="You win the seasonal tournament of {KINGDOM} by beating {TOURNAMENT_FINAL_OPPONENT} in the final round." />
+		<string id="AOR_T8vHs4n" text="You win the yearly tournament of {KINGDOM} by beating {TOURNAMENT_FINAL_OPPONENT} in the final round." />
 		<string id="AOgtWon001" text="You win the Grand Tournament of Calradia by beating {TOURNAMENT_FINAL_OPPONENT} in the final round." />
 		<string id="AOgtTitle002" text="Seasonal Tournament of {KINGDOM}" />
+		<string id="AOR_J6rCe5y" text="Yearly Tournament of {KINGDOM}" />
 		<string id="AOgtTitle001" text="Grand Tournament of Calradia" />
 		<string id="AOgtNtf015" text="Close" />
 		<string id="AOgtNtf014" text="Show on map" />

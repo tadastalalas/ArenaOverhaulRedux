@@ -252,7 +252,7 @@
 		<string id="8wUeKx5yg" text="막기 연습 활성화" />
 		<string id="a7I7iKCIg" text="이 옵션을 활성화하면 투기장에서 막기 연습 모드를 이용할 수 있습니다. 바닐라: 비활성화. 기본값: 활성화." />
 		<string id="W1eYm1Lse" text="막기 연습 준비 비용" />
-		<string id="Igd6YZwx4" text="투기장 관리인이 막기 연습 시합을 마련해 주는 대가로 받는 비용입니다. 기본값 = 200." />
+		<string id="Igd6YZwx4" text="투기장 감독관이 막기 연습 시합을 마련해 주는 대가로 받는 비용입니다. 기본값 = 200." />
 		<string id="b1rJAny0j" text="이 옵션을 활성화하면 자신을 대신해 동료를 막기 연습에 내보내고, 투기장에서 그 동료를 직접 조종할 수 있습니다. 바닐라: 비활성화. 기본값: 활성화." />
 		<string id="ZTusmPG2b" text="막기 연습의 전체 참가자 수입니다. 기본값 = 15." />
 		<string id="vSxY7fMyJ" text="막기 연습에서 동시에 싸우는 활성 참가자의 예상 수입니다. 기본값 = 1." />
@@ -266,7 +266,7 @@
 		<string id="DxJKCdxsV" text="팀 연습 활성화" />
 		<string id="LHCCk34mQ" text="이 옵션을 활성화하면 투기장에서 팀 연습 모드를 이용할 수 있습니다. 바닐라: 비활성화. 기본값: 활성화." />
 		<string id="6DKIRQm5C" text="팀 연습 준비 비용" />
-		<string id="qt2gEppSr" text="투기장 관리인이 팀 연습 시합을 마련해 주는 대가로 받는 비용입니다. 기본값 = 200." />
+		<string id="qt2gEppSr" text="투기장 감독관이 팀 연습 시합을 마련해 주는 대가로 받는 비용입니다. 기본값 = 200." />
 		<string id="S0i7VyEO8" text="이 옵션을 활성화하면 자신을 대신해 동료를 팀 투기장 연습에 내보내고, 투기장에서 그 동료를 직접 조종할 수 있습니다. 바닐라: 비활성화. 기본값: 활성화." />
 		<string id="L6plpq9tN" text="팀 투기장 연습의 전체 참가자 수입니다. 3의 배수이면서 AI 팀 수의 배수인 값을 권장합니다. 기본값 = 300." />
 		<string id="F5ltwpjLD" text="팀 투기장 연습에서 동시에 싸우는 활성 참가자의 예상 수입니다. AI 팀 수의 배수를 권장합니다. 기본값 = 20." />
@@ -295,8 +295,8 @@
 		<string id="gQvJ8Vvsk" text="토너먼트의 각 라운드에서 통상적으로 걸 수 있는 최대 데나르입니다. 바닐라 = 150. 기본값 = 500." />
 		<string id="qPAga7DLd" text="무작위 배당률 활성화" />
 		<string id="kGyR7NsKh" text="이 옵션을 활성화하면 내기 배당률이 약간 무작위로 정해지지만, 여전히 플레이어의 승리 가능성 예측에 주로 기반합니다. 바닐라: 비활성화. 기본값: 활성화." />
-		<string id="hARcKe6Jt" text="유력자 참가 허용" />
-		<string id="YqIOYTV0P" text="정착지의 유력자가 토너먼트에 참가할 수 있게 합니다. 토너먼트 갑옷 모드와 함께 사용하는 것을 권장합니다. 바닐라: 비활성화. 기본값: 활성화." />
+		<string id="hARcKe6Jt" text="중요 인물 참가 허용" />
+		<string id="YqIOYTV0P" text="정착지의 중요 인물이 토너먼트에 참가할 수 있게 합니다. 토너먼트 갑옷 모드와 함께 사용하는 것을 권장합니다. 바닐라: 비활성화. 기본값: 활성화." />
 		<string id="cCAOeRdmt" text="상품 재추첨 조건" />
 		<string id="CDGmDeYii" text="토너먼트 상품을 재추첨할지, 한다면 언제 할지를 지정합니다. 원래는 플레이어가 토너먼트에 참가할 때, 토너먼트가 생성된 이후 참가 귀족의 수가 바뀌었다면 상품이 재추첨됩니다(상품의 품질에 영향을 줍니다). 바닐라: [상황이 바뀌었을 때]. 기본값: [안 함]." />
 		<string id="IfsaDqygk" text="데나르 상금 활성화" />
@@ -304,7 +304,7 @@
 		<string id="fH4Ev0UoC" text="상품 수준 조정 활성화" />
 		<string id="1THMacQwa" text="이 옵션을 활성화하면 토너먼트 상품의 수준이 플레이어의 명성에 맞춰 높아집니다. 다소 색다른 방식이지만, 게임 중후반에도 토너먼트가 쓸모 있도록 해 줍니다. 바닐라: 비활성화. 기본값: 활성화." />
 		<string id="lu9G6m85v" text="고품질 상품 활성화" />
-		<string id="EQs8Z1eOO" text="이 옵션을 활성화하면 고품질 아이템(걸작, 영주급 등)이 토너먼트 상품으로 주어질 수 있습니다. 바닐라: 비활성화. 기본값: 활성화." />
+		<string id="EQs8Z1eOO" text="이 옵션을 활성화하면 고품질 아이템(걸작, 품위있는 등)이 토너먼트 상품으로 주어질 수 있습니다. 바닐라: 비활성화. 기본값: 활성화." />
 		<string id="ZFv8WXbGE" text="최상급 상품의 문화 제한" />
 		<string id="ffwi4bAIs" text="최상급 토너먼트 상품을 기본 상품과 마찬가지로 개최 정착지의 문화에 맞는 것으로 제한할지, 한다면 언제 할지를 지정합니다. 바닐라: [안 함]. 기본값: [항상 (고유 탈것 제외)]." />
 		<string id="DyNe9qH4v" text="라운드 승리 보상" />
@@ -335,15 +335,15 @@
 		<string id="xRkr497KP" text="팀으로 참가하기" />
 		<string id="AOthHead01" text="개최" />
 		<string id="AOthEnabl1" text="토너먼트 개최 활성화" />
-		<string id="AOthEnabl2" text="현재 토너먼트가 열리고 있지 않은 도시에서 토너먼트를 개최할 수 있는 선택지를 투기장 메뉴에 추가합니다. 데나르와 영향력이 모두 들며, 비용은 도시의 번영도와 플레이어의 가문 등급 및 명성에 따라 달라집니다. 기본값: 활성화." />
+		<string id="AOthEnabl2" text="현재 토너먼트가 열리고 있지 않은 도시에서 토너먼트를 개최할 수 있는 선택지를 투기장 메뉴에 추가합니다. 데나르와 영향력이 모두 들며, 비용은 도시의 번영도와 플레이어의 클랜 등급 및 명성에 따라 달라집니다. 기본값: 활성화." />
 		<string id="AOthGold01" text="기본 데나르 비용" />
 		<string id="AOthGold02" text="토너먼트 개최에 필요한 기본 데나르입니다(보정 적용 전). 기본값 = 2000." />
 		<string id="AOthInfl01" text="기본 영향력 비용" />
-		<string id="AOthInfl02" text="토너먼트 개최에 필요한 기본 영향력입니다(가문 등급에 따른 보정 적용 전). 기본값 = 20." />
+		<string id="AOthInfl02" text="토너먼트 개최에 필요한 기본 영향력입니다(클랜 등급에 따른 보정 적용 전). 기본값 = 20." />
 		<string id="AOthCool01" text="재개최 대기 일수" />
 		<string id="AOthCool02" text="플레이어가 같은 도시에서 토너먼트를 다시 개최하기까지 지나야 하는 일수입니다. 기본값 = 7." />
 		<string id="AOthAffi01" text="아군 세력의 도시에서만 개최" />
-		<string id="AOthAffi02" text="활성화하면 플레이어는 자신의 가문이나 왕국, 또는 동맹 세력이 소유한 도시에서만 토너먼트를 개최할 수 있습니다. 기본값: 활성화." />
+		<string id="AOthAffi02" text="활성화하면 플레이어는 자신의 클랜이나 왕국, 또는 동맹 세력이 소유한 도시에서만 토너먼트를 개최할 수 있습니다. 기본값: 활성화." />
 		<string id="AOthMenu01" text="토너먼트 개최하기" />
 		<string id="AOthNoWar1" text="이 도시는 지금 축제를 열 형편이 아닙니다." />
 		<string id="AOthNoAff1" text="이 도시는 아군 세력의 도시가 아닙니다." />
@@ -363,7 +363,7 @@
 		<string id="9SY3aAtv1" text="ObjectManager에서 검색하는 연습용 무기 세트 단계의 수입니다. 투기장 연습 단계를 변경하고 그에 맞는 캐릭터 모델을 추가하는 모드를 쓰는 경우가 아니라면 이 설정을 바꾸지 마십시오. 바닐라 = 3. 기본값 = 3." />
 		<string id="DXiVYMIUL" text="다른 영웅으로 전환" />
 		<string id="morP28atv" text="투기장의 팀 연습 시합에서 원하는 다른 활성 영웅으로 전환합니다." />
-		<string id="NcXn6Ow7O" text="1. 가문 지도자" />
+		<string id="NcXn6Ow7O" text="1. 클랜 지도자" />
 		<string id="NowOsng0A" text="2. 가족" />
 		<string id="vTyduFjuF" text="3. 동료" />
 		<string id="fFlUJjUl0" text="AO 영웅 연습 설정" />
@@ -401,13 +401,13 @@
 		<string id="AOgtEnab01" text="연례 대토너먼트 활성화" />
 		<string id="AOgtEnab02" text="1년에 한 번, 칼라디아 전역에서 투기장 순위표의 가장 강한 영주들이 1대1 대토너먼트에 소집됩니다. 대토너먼트는 순위표 1위 영주가 속한 왕국의 수도에서 열립니다. 영주들은 지도상의 위치와 관계없이 참가합니다. 기본값: 활성화." />
 		<string id="AOgtKEna01" text="계절별 왕국 토너먼트 활성화" />
-		<string id="AOgtKEna02" text="계절마다 각 왕국이 자국의 봉신 영주들을 위한 1대1 토너먼트를 수도에서 엽니다. 모든 왕국이 같은 날에 개최하며, 플레이어는 자신이 속한 왕국의 토너먼트에만 출전할 수 있습니다. 대토너먼트가 열리는 계절에는 대토너먼트가 왕국 토너먼트를 대신합니다. 기본값: 활성화." />
+		<string id="AOgtKEna02" text="몇 계절마다 각 왕국이 자국의 봉신 영주들을 위한 1대1 토너먼트를 수도에서 엽니다. 모든 왕국이 같은 날에 개최하며, 플레이어는 자신이 속한 왕국의 토너먼트에만 출전할 수 있습니다. 대토너먼트가 열리는 계절에는 대토너먼트가 왕국 토너먼트를 대신합니다. 기본값: 활성화." />
 		<string id="AOgtSeas01" text="대토너먼트 계절" />
 		<string id="AOgtSeas02" text="대토너먼트가 열리는 계절입니다. 기본값: 봄." />
 		<string id="AOgtGDay01" text="대토너먼트 개막일(계절 기준)" />
-		<string id="AOgtGDay02" text="대토너먼트가 개막하는 날로, 계절의 몇 번째 날인지를 지정합니다. 기본값 = 11." />
+		<string id="AOgtGDay02" text="대토너먼트가 개막하는 날로, 계절의 몇 번째 날인지를 지정합니다. 빠른 모드에서는 계절이 더 짧으며 날짜도 그에 맞춰 조정됩니다. 11일째는 6일 중 3일째가 됩니다. 기본값 = 11." />
 		<string id="AOgtKDay01" text="왕국 토너먼트 개막일(계절 기준)" />
-		<string id="AOgtKDay02" text="왕국 토너먼트가 개막하는 날로, 계절의 몇 번째 날인지를 지정합니다. 기본값 = 11." />
+		<string id="AOgtKDay02" text="왕국 토너먼트가 개막하는 날로, 계절의 몇 번째 날인지를 지정합니다. 빠른 모드에서는 계절이 더 짧으며 날짜도 그에 맞춰 조정됩니다. 11일째는 6일 중 3일째가 됩니다. 기본값 = 11." />
 		<string id="AOgtAnnD01" text="사전 공고 일수" />
 		<string id="AOgtAnnD02" text="개막 며칠 전에 토너먼트가 공고되어 개최 도시에 나타나는지를 지정합니다. 개막 전까지는 참가와 관전이 잠깁니다. 기본값 = 7." />
 		<string id="AOgtDura01" text="진행 일수" />
@@ -428,19 +428,22 @@
 		<string id="AOgtKPct02" text="왕국 토너먼트의 데나르, 명성, 영향력 보상을 대토너먼트 값에 대한 백분율로 지정합니다. 기본값 = 40." />
 		<string id="AOgtMenuG1" text="칼라디아 전역에서 투기장 순위표의 챔피언들이 대토너먼트를 위해 {TOWN}에 모였습니다. 우승자에게는 &quot;{TOURNAMENT_PRIZE}&quot;에 더해 이 행사에 걸맞은 데나르와 명성, 영향력이 주어집니다." />
 		<string id="AOgtMenuK1" text="{KINGDOM}의 가장 뛰어난 투사들이 왕국의 계절 토너먼트를 위해 {TOWN}에 모였습니다. 우승자에게는 &quot;{TOURNAMENT_PRIZE}&quot;에 더해 이 행사에 걸맞은 데나르와 명성, 영향력이 주어집니다." />
+		<string id="AOR_q7TzM3k" text="{KINGDOM}의 가장 뛰어난 투사들이 왕국의 연례 토너먼트를 위해 {TOWN}에 모였습니다. 우승자에게는 &quot;{TOURNAMENT_PRIZE}&quot;에 더해 이 행사에 걸맞은 데나르와 명성, 영향력이 주어집니다." />
 		<string id="AOgtAnn001" text="칼라디아 대토너먼트가 {?DAYS}{DAYS}{?DAYS.PLURAL_FORM}일{?}일{\?} 후 {?}{\?}{TOWN}에서 열립니다. 투기장 순위표의 가장 뛰어난 투사들이 소집되었습니다." />
 		<string id="AOgtAnn002" text="{KINGDOM}의 계절 토너먼트가 {?DAYS}{DAYS}{?DAYS.PLURAL_FORM}일{?}일{\?} 후 {?}{\?}{TOWN}에서 열립니다." />
+		<string id="AOR_Vb2xR9f" text="{KINGDOM}의 연례 토너먼트가 {?DAYS}{DAYS}{?DAYS.PLURAL_FORM}일{?}일{\?} 후 {?}{\?}{TOWN}에서 열립니다." />
 		<string id="AOgtLock01" text="대토너먼트는 {DAYS}{?DAYS.PLURAL_FORM}일{?}일{\?} 후에 시작됩니다. 챔피언들이 아직 도착하는 중입니다." />
 		<string id="AOgtLock02" text="왕국 토너먼트는 {DAYS}{?DAYS.PLURAL_FORM}일{?}일{\?} 후에 시작됩니다. 참가자들이 아직 도착하는 중입니다." />
 		<string id="AOgtLock03" text="{KINGDOM}의 봉신 영주만 이 토너먼트에 출전할 수 있습니다." />
 		<string id="AOgtWin001" text="{WINNER}이(가) {TOWN}에서 열린 {KINGDOM}의 계절 토너먼트에서 우승했습니다." />
+		<string id="AOR_h5LdW8c" text="{WINNER}이(가) {TOWN}에서 열린 {KINGDOM}의 연례 토너먼트에서 우승했습니다." />
 		<string id="AOgtWin002" text="{WINNER}이(가) {TOWN}에서 열린 칼라디아 대토너먼트에서 우승했습니다!" />
 		<string id="AOgtPopA01" text="공고 시 지도 팝업" />
 		<string id="AOgtPopA02" text="대토너먼트 또는 플레이어가 출전할 수 있는 왕국 토너먼트가 공고되면 지도 알림을 표시합니다. 알림을 클릭하면 자세한 내용을 확인하고 개최 도시로 이동할 수 있습니다. 기본값: 활성화." />
 		<string id="AOgtPopR01" text="결과 발표 시 지도 팝업" />
 		<string id="AOgtPopR02" text="대토너먼트 또는 플레이어가 출전할 수 있는 왕국 토너먼트가 끝나면 우승자를 알리는 지도 알림을 표시합니다. 기본값: 활성화." />
 		<string id="AOgtKInt01" text="왕국 토너먼트 간격(계절 수)" />
-		<string id="AOgtKInt02" text="왕국 토너먼트 사이에 몇 계절이 지나는지를 지정합니다. 4의 약수가 아닌 값을 지정하면 개최 계절이 차례로 돌아가며 바뀝니다. 왕국 토너먼트가 대토너먼트의 계절과 겹치면 대토너먼트가 이를 대신합니다. 기본값 = 3." />
+		<string id="AOgtKInt02" text="왕국 토너먼트 사이에 몇 계절이 지나는지를 지정합니다. 4이면 1년에 한 번, 8이면 2년에 한 번, 대토너먼트와 반년 간격을 두고 개최됩니다. 3, 5, 6, 7이면 개최 계절이 매번 바뀝니다. 왕국 토너먼트가 대토너먼트의 계절과 겹치면 대토너먼트가 이를 대신합니다. 1년이 24일뿐인 빠른 모드에서는 그 대신 각 왕국이 대토너먼트와 반년 간격을 두고 1년에 한 번 토너먼트를 개최하며, 값이 4를 넘으면 2년에 한 번만 개최합니다. 기본값 = 3." />
 		<string id="sotK7sewA" text="근처" />
 		<string id="J5jTiUvt8" text="여기서 비교적 가까움" />
 		<string id="ULKHRKsSV" text="여기서 꽤 멂" />
@@ -450,18 +453,23 @@
 		<string id="AOgtNtf002" text="{KINGDOM} 토너먼트" />
 		<string id="AOgtNtf001" text="칼라디아 대토너먼트" />
 		<string id="AOgtNtf013" text="{CLAN}의 {WINNER}이(가) {TOWN}에서 열린 {KINGDOM}의 계절 토너먼트에서 우승하여 &quot;{PRIZE}&quot;에 더해 {GOLD}{GOLD_ICON}, 명성 {RENOWN}, 영향력 {INFLUENCE}의 보상을 차지했습니다." />
+		<string id="AOR_Y4nPj6s" text="{CLAN}의 {WINNER}이(가) {TOWN}에서 열린 {KINGDOM}의 연례 토너먼트에서 우승하여 &quot;{PRIZE}&quot;에 더해 {GOLD}{GOLD_ICON}, 명성 {RENOWN}, 영향력 {INFLUENCE}의 보상을 차지했습니다." />
 		<string id="AOgtNtf012" text="{CLAN}의 {WINNER}이(가) 칼라디아 최고의 투사들을 꺾고 {TOWN}에서 열린 대토너먼트에서 우승하여 &quot;{PRIZE}&quot;에 더해 {GOLD}{GOLD_ICON}, 명성 {RENOWN}, 영향력 {INFLUENCE}의 보상을 차지했습니다." />
 		<string id="AOgtNtf009" text="{KINGDOM}의 봉신 영주들이 왕국의 계절 토너먼트를 위해 {TOWN}에 소집되었습니다. 토너먼트는 {DAYS}{?DAYS.PLURAL_FORM}일{?}일{\?} 후에 개막하여 {DURATION}{?DURATION.PLURAL_FORM}일{?}일{\?} 동안 진행됩니다. 우승 상품은 &quot;{PRIZE}&quot;입니다." />
+		<string id="AOR_c9GkX2t" text="{KINGDOM}의 봉신 영주들이 왕국의 연례 토너먼트를 위해 {TOWN}에 소집되었습니다. 토너먼트는 {DAYS}{?DAYS.PLURAL_FORM}일{?}일{\?} 후에 개막하여 {DURATION}{?DURATION.PLURAL_FORM}일{?}일{\?} 동안 진행됩니다. 우승 상품은 &quot;{PRIZE}&quot;입니다." />
 		<string id="AOgtNtf007" text="칼라디아 전역에서 투기장 순위표의 챔피언들이 {TOWN}에 소집되었습니다. 대토너먼트는 {DAYS}{?DAYS.PLURAL_FORM}일{?}일{\?} 후에 개막하여 {DURATION}{?DURATION.PLURAL_FORM}일{?}일{\?} 동안 진행됩니다. 우승 상품은 &quot;{PRIZE}&quot;입니다." />
 		<string id="AOgtNtf010" text="{KINGDOM}의 계절 토너먼트가 {TOWN}에서 진행 중이며, 앞으로 {DAYS}{?DAYS.PLURAL_FORM}일{?}일{\?} 동안 열려 있습니다. 우승 상품은 &quot;{PRIZE}&quot;입니다." />
+		<string id="AOR_m3QwB7z" text="{KINGDOM}의 연례 토너먼트가 {TOWN}에서 진행 중이며, 앞으로 {DAYS}{?DAYS.PLURAL_FORM}일{?}일{\?} 동안 열려 있습니다. 우승 상품은 &quot;{PRIZE}&quot;입니다." />
 		<string id="AOgtNtf008" text="대토너먼트가 {TOWN}에서 진행 중이며, 앞으로 {DAYS}{?DAYS.PLURAL_FORM}일{?}일{\?} 동안 열려 있습니다. 우승 상품은 &quot;{PRIZE}&quot;입니다." />
 		<string id="AOgtNtf011" text="{TOWN}에서 열린 토너먼트가 끝났습니다." />
 		<string id="AOgtNtf005" text="{TOWN}에서 공고됨" />
 		<string id="AOgtNtf006" text="{WINNER}, {TOWN}에서 우승" />
 		<string id="AOR_m3XpR8d" text="이 영웅은 아직 시합에 나서지 않았으며, 투기장 입장 대기 순서는 {QUEUE_NUMBER}번째입니다." />
 		<string id="AOgtWon002" text="결승전에서 {TOURNAMENT_FINAL_OPPONENT}을(를) 꺾고 {KINGDOM}의 계절 토너먼트에서 우승했습니다." />
+		<string id="AOR_T8vHs4n" text="결승전에서 {TOURNAMENT_FINAL_OPPONENT}을(를) 꺾고 {KINGDOM}의 연례 토너먼트에서 우승했습니다." />
 		<string id="AOgtWon001" text="결승전에서 {TOURNAMENT_FINAL_OPPONENT}을(를) 꺾고 칼라디아 대토너먼트에서 우승했습니다." />
 		<string id="AOgtTitle002" text="{KINGDOM}의 계절 토너먼트" />
+		<string id="AOR_J6rCe5y" text="{KINGDOM}의 연례 토너먼트" />
 		<string id="AOgtTitle001" text="칼라디아 대토너먼트" />
 		<string id="AOgtNtf015" text="닫기" />
 		<string id="AOgtNtf014" text="지도에서 보기" />

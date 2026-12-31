@@ -43,7 +43,7 @@
 		<string id="WRO1rFtQm" text="Zawalczę ze standardowym ekwipunkiem." />
 		<string id="uLNYivCXl" text="Jasne. Chcę jednak wziąć nowy zestaw uzbrojenia." />
 		<string id="zvb5PZ5OA" text="Turnieje odbywają się obecnie w {TOURNAMENTS} {?TOURNAMENTS.PLURAL_FORM}miastach{?}mieście{\?}.{?SHOW_PAGES} Strona {PAGE} z {PAGES}.{?}{\?}{NEW_LINE}{NEW_LINE}{TORNAMENT_LIST.START}{?TORNAMENT_LIST.IS_PLURAL}{NEW_LINE}{NEW_LINE}{?}{\?}{TORNAMENT_LIST.END}" />
-		<string id="UOpsoG57t" text="{NAME}{NEW_LINE}    [{TYPE}, poziom {TIER}, wartość: {GOLD} {GOLD_ICON}]" />
+		<string id="UOpsoG57t" text="{NAME}{NEW_LINE}    [{TYPE}, ranga {TIER}, wartość: {GOLD} {GOLD_ICON}]" />
 		<string id="AOtlEntry1" text="{INDEX}. {TOWN_LINK} [{DISTANCE_ESTIMATE}, {TAG}]{NEW_LINE}    Rozpoczęty {TOURNAMENT_AGE} {?TOURNAMENT_AGE.PLURAL_FORM}dni{?}dzień{\?} temu.{NEW_LINE}    Nagroda: {ITEM_PRIZE}{?GOLD_PRIZES_ENABLED}{NEW_LINE}    Złoto: {GOLD_PRIZE}{GOLD_ICON}{?}{\?}" />
 		<string id="AOtlTag000" text="świeży" />
 		<string id="AOtlTag001" text="jeszcze zdążysz" />
@@ -52,7 +52,7 @@
 		<string id="AOtlTag004" text="pospiesz się" />
 		<string id="AOtlTag005" text="nikła szansa" />
 		<string id="EPjU6L6kg" text="Nie masz dość złota!{NEW_LINE}{NEW_LINE}{EXPENSES_BREAKDOWN}" />
-		<string id="9REfw5FN6" text="{EXPENSES_BREAKDOWN}{NEW_LINE}{NEW_LINE}Obecnie przy tej cenie stać cię na {AFFORDABLE_ROUNDS} {?AFFORDABLE_ROUNDS.PLURAL_FORM}rund treningowych{?}rundę treningową{\?}." />
+		<string id="9REfw5FN6" text="{EXPENSES_BREAKDOWN}{NEW_LINE}{NEW_LINE}Liczba rund treningowych, na które cię obecnie stać przy tej cenie: {AFFORDABLE_ROUNDS}." />
 		<string id="OXad58sEV" text="{?PRACTICE_CHOICE_HAS_PRICE}{NEW_LINE} - Opłata za specjalny rodzaj treningu w wysokości {PRACTICE_CHOICE_PRICE}{GOLD_ICON}.{?}{\?}" />
 		<string id="bO70zCDVt" text="{?WEAPON_CHOICE_HAS_PRICE}{NEW_LINE} - Opłata za użycie wybranego zestawu broni w wysokości {WEAPON_CHOICE_PRICE}{GOLD_ICON}.{?}{\?}" />
 		<string id="M8fIDW2lQ" text="{?COMPANION_WEAPON_CHOICES_HAVE_PRICE}{NEW_LINE} - Opłata za użycie wybranych zestawów broni przez twoich towarzyszy w wysokości {COMPANION_WEAPON_CHOICES_PRICE}{GOLD_ICON} łącznie za wszystkich.{?}{\?}" />
@@ -113,7 +113,7 @@
 		<string id="injn095f0" text="Ładnie, {PLAYER.LINK}, ładnie. Twoja drużyna ma na koncie aż {OPPONENT_COUNT} powalonych przeciwników. Tłum pokochał was za waszą zadziorność. No i oczywiście należy wam się nagroda: {PRIZE}{GOLD_ICON}." />
 		<string id="xe4cfXIBa" text="To była piękna walka, {PLAYER.LINK}. {COMPANION.LINK} – {OPPONENT_COUNT} powalonych przeciwników. Za taki występ oczywiście należy {?COMPANION.GENDER}jej{?}mu{\?} się nagroda: {PRIZE}{GOLD_ICON}. Nieźle, co?" />
 		<string id="luDin5D4D" text="To była piękna walka, {PLAYER.LINK}. Twoja drużyna powaliła {OPPONENT_COUNT} przeciwników. Za taki występ oczywiście należy wam się nagroda: {PRIZE}{GOLD_ICON}. Nieźle, co?" />
-		<string id="ETDxIDLAf" text="Mistrzowski występ, {COMPANION.LINK}. Łup! Trach! {OPPONENT_COUNT} z nich leży na piachu. Tłum był zachwycony. {PLAYER.LINK}, ten twój wschodzący talent sztuk walki właśnie zarobił dla ciebie nagrodę: {PRIZE}{GOLD_ICON}." />
+		<string id="ETDxIDLAf" text="Mistrzowski występ, {COMPANION.LINK}. Łup! Trach! Powalasz {OPPONENT_COUNT} z nich. Tłum był zachwycony. {PLAYER.LINK}, ten twój wschodzący talent sztuk walki właśnie zarobił dla ciebie nagrodę: {PRIZE}{GOLD_ICON}." />
 		<string id="UUuKSdZ7b" text="Mistrzowski występ, {PLAYER.LINK}. Łup! Trach! Twoja drużyna powaliła {OPPONENT_COUNT} z nich. Tłum był zachwycony. A wam należy się nagroda: {PRIZE}{GOLD_ICON}." />
 		<string id="GLYFl5ImO" text="Daj no, niech się lepiej przyjrzę temu twojemu cudownemu dziecku, {PLAYER.LINK}. Żebym kiedyś mógł opowiedzieć swoim dzieciom, jak wygląda prawdziwy arcymistrz... {COMPANION.LINK} – {OPPONENT_COUNT} pokonanych za jednym zamachem! Niewiarygodne! Aha, i oczywiście oznacza to, że jestem ci winien nagrodę: {PRIZE}{GOLD_ICON}." />
 		<string id="aDC8zdCmt" text="Daj no, niech ci się lepiej przyjrzę, {PLAYER.LINK}. Żebym kiedyś mógł opowiedzieć swoim dzieciom, jak wygląda prawdziwy arcymistrz! {OPPONENT_COUNT} pokonanych za jednym zamachem! Niewiarygodne! Aha, i oczywiście należy ci się za to nagroda: {PRIZE}{GOLD_ICON}." />
@@ -150,7 +150,7 @@
 		<string id="rJa1PaPJs" text="Muszę przyznać, że póki trwał, był to bardzo imponujący występ, ale w prawdziwej walce i tak skończyłoby się to dla ciebie śmiercią. Musisz wyrobić w sobie nawyk utrzymywania skupienia przez dłuższy czas.[ib:weary][if:convo_approving]" />
 		<string id="KvdHaGhag" text="{COMPANION.LINK} radzi sobie tam na dole naprawdę dobrze. Ale, jak już mówiłem, za tę walkę nagród nie będzie.[if:convo_approving]" />
 		<string id="rcLuSrtwD" text="Dobrze ci poszło tam na dole. Ale, jak już mówiłem, za tę walkę nagród nie będzie.[if:convo_approving]" />
-		<string id="aGr4Lb6I2" text="Za pokonanie kilku szanowanych rywali zyskujesz renomę: {RENOWN_TAKEDOWN_REWARD}" />
+		<string id="aGr4Lb6I2" text="Za pokonanie kilku szanowanych rywali zyskujesz sławę: {RENOWN_TAKEDOWN_REWARD}" />
 		<string id="3ZgMoK2dU" text="Mimo to dostajesz nagrodę za wygrane rundy: {PER_ROUND_REWARD}" />
 		<string id="83tebCrzc" text="Dostajesz też nagrodę za wygrane rundy: {PER_ROUND_REWARD}" />
 		<string id="aV0PTEzbW" text="Twoja nagroda za wygrane rundy: {PER_ROUND_REWARD}" />
@@ -183,7 +183,7 @@
 		<string id="aBVrVSioz" text="Addytywne" />
 		<string id="TY9SqFLBs" text="Multiplikatywne" />
 		<string id="Hf3fpLNlh" text="Nigdy" />
-		<string id="JHsRs730T" text="Gdy można podnieść poziom nagrody" />
+		<string id="JHsRs730T" text="Gdy można podnieść rangę nagrody" />
 		<string id="oVADnv9sb" text="Gdy rosną szanse na lepszą nagrodę" />
 		<string id="MwOn3n7yC" text="Gdy sytuacja się zmieniła" />
 		<string id="z6lpZ65aK" text="Strój treningowy" />
@@ -221,7 +221,7 @@
 		<string id="UuSkcTQSd" text="Początkowa liczba aktywnych uczestników treningu na arenie. Każda wartość większa niż 7 sprawi, że kilku wojowników pojawi się naraz w tym samym miejscu. Domyślnie: 6." />
 		<string id="aVm0YWzg9" text="Liczba drużyn SI w walce treningowej na arenie. Zero oznacza, że będzie ona równa liczbie aktywnych uczestników, co minimalizuje szansę natrafienia na współpracujących ze sobą zawodników SI. Ustawienie 1 oznacza, że wszyscy będą walczyć z tobą. Domyślnie: 0." />
 		<string id="zGQrZqevv" text="Po włączeniu tej opcji możesz wybierać broń na trening na arenie." />
-		<string id="rZH6qYOrT" text="Tę kwotę zapłacisz za każdy stopień (poziom) broni przy wyborze broni na trening na arenie. Domyślnie: 10." />
+		<string id="rZH6qYOrT" text="Tę kwotę zapłacisz za każdą rangę broni przy wyborze broni na trening na arenie. Domyślnie: 10." />
 		<string id="WW4PZP2LH" text="Określ, jaką zbroję lub strój mają nosić uczestnicy treningu na arenie. Wybór opcji [Zbroja turniejowa] da ten sam efekt co [Ekwipunek bojowy], o ile nie zmienią tego inne modyfikacje. Nie zaleca się zmiany tego ustawienia, chyba że masz konkretny cel. Choć bywa to zabawne, zbroja sprawia, że większość treningowej broni dystansowej staje się nieskuteczna. W podstawowej grze: [Strój treningowy]. Domyślnie: [Strój treningowy]." />
 		<string id="GrjIc6hKr" text="Nagroda za pokonanie co najmniej 3 wojowników podczas treningu na arenie. Domyślnie: 5." />
 		<string id="j86zigBV7" text="Nagroda za pokonanie co najmniej 6 wojowników podczas treningu na arenie. Domyślnie: 10." />
@@ -238,7 +238,7 @@
 		<string id="XwzmSDpAr" text="Początkowa liczba aktywnych uczestników rozszerzonego treningu na arenie. Każda wartość większa niż 7 sprawi, że kilku wojowników pojawi się naraz w tym samym miejscu. Domyślnie: 7." />
 		<string id="VUnyu0h6n" text="Liczba drużyn SI w rozszerzonej walce treningowej na arenie. Zero oznacza, że będzie ona równa liczbie aktywnych uczestników, co minimalizuje szansę natrafienia na współpracujących ze sobą zawodników SI. Ustawienie 1 oznacza, że wszyscy będą walczyć z tobą. Domyślnie: 0." />
 		<string id="9otxYlTUa" text="Po włączeniu tej opcji możesz wybierać broń na rozszerzony trening na arenie." />
-		<string id="B9xXCFneS" text="Tę kwotę zapłacisz za każdy stopień (poziom) broni przy wyborze broni na rozszerzony trening na arenie. Domyślnie: 10." />
+		<string id="B9xXCFneS" text="Tę kwotę zapłacisz za każdą rangę broni przy wyborze broni na rozszerzony trening na arenie. Domyślnie: 10." />
 		<string id="sLGwAxSzA" text="Określ, jaką zbroję lub strój mają nosić uczestnicy rozszerzonego treningu na arenie. Wybór opcji [Zbroja turniejowa] da ten sam efekt co [Ekwipunek bojowy], o ile nie zmienią tego inne modyfikacje. Nie zaleca się zmiany tego ustawienia, chyba że masz konkretny cel. Choć bywa to zabawne, zbroja sprawia, że większość treningowej broni dystansowej staje się nieskuteczna. Domyślnie: [Strój treningowy]." />
 		<string id="M7utBJV6O" text="Nagroda za pokonanie co najmniej 3 wojowników podczas rozszerzonego treningu na arenie. Domyślnie: 10." />
 		<string id="5Zkk4IRnM" text="Nagroda za pokonanie co najmniej 6 wojowników podczas rozszerzonego treningu na arenie. Domyślnie: 20." />
@@ -247,12 +247,12 @@
 		<string id="aPjrww0Yz" text="Nagroda za pokonanie co najmniej 35 wojowników podczas rozszerzonego treningu na arenie. Domyślnie: 300." />
 		<string id="aUEgf6bh5" text="Określ, jak ma być nagradzany ostatni wojownik na placu boju w rozszerzonym treningu na arenie. Standardowe – nagrodą specjalną. Addytywne – nagrodą specjalną oraz każdą zdobytą nagrodą za męstwo. Multiplikatywne – nagrodą specjalną za każdą zdobytą klasę męstwa powyżej klasy I. Domyślnie: [Addytywne]." />
 		<string id="FP34ZZ1b0" text="Podstawowa nagroda dla ostatniego wojownika na placu boju w rozszerzonym treningu na arenie. Domyślnie: 500." />
-		<string id="YyniNTgz5" text="W rozszerzonym treningu na arenie mogą brać udział tylko bohaterowie i żołnierze od poziomu 3 wzwyż. Po włączeniu tej opcji żołnierze niższego poziomu zdobędą nieco doświadczenia, gdy ich towarzysze broni będą celnie trafiać i powalać przeciwników na arenie." />
+		<string id="YyniNTgz5" text="W rozszerzonym treningu na arenie mogą brać udział tylko bohaterowie i żołnierze od rangi 3 wzwyż. Po włączeniu tej opcji żołnierze niższej rangi zdobędą nieco doświadczenia, gdy ich towarzysze broni będą celnie trafiać i powalać przeciwników na arenie." />
 		<string id="hTHzr3Q9U" text="Tempo zdobywania doświadczenia w rozszerzonych walkach treningowych na arenie. W podstawowej grze: 6%. Domyślnie: 33.3%." />
 		<string id="8wUeKx5yg" text="Włącz trening parowania" />
 		<string id="a7I7iKCIg" text="Po włączeniu tej opcji na arenie dostępny jest tryb treningu parowania. W podstawowej grze: wyłączone. Domyślnie: włączone." />
 		<string id="W1eYm1Lse" text="Koszt organizacji treningu parowania" />
-		<string id="Igd6YZwx4" text="Opłata, jaką mistrz areny pobiera za zorganizowanie walki w ramach treningu parowania. Domyślnie: 200." />
+		<string id="Igd6YZwx4" text="Opłata, jaką nadzorca areny pobiera za zorganizowanie walki w ramach treningu parowania. Domyślnie: 200." />
 		<string id="b1rJAny0j" text="Po włączeniu tej opcji możesz wysłać towarzysza, by ćwiczył parowanie zamiast ciebie, i sterować nim na arenie. W podstawowej grze: wyłączone. Domyślnie: włączone." />
 		<string id="ZTusmPG2b" text="Łączna liczba uczestników treningu parowania. Domyślnie: 15." />
 		<string id="vSxY7fMyJ" text="Szacowana liczba aktywnych uczestników treningu parowania. Domyślnie: 1." />
@@ -260,13 +260,13 @@
 		<string id="FLOs28WoN" text="Początkowa liczba aktywnych uczestników treningu parowania. Domyślnie: 1." />
 		<string id="LHppRdTLa" text="Liczba drużyn SI w walce w ramach treningu parowania. Ustawienie 1 oznacza, że wszyscy będą walczyć z tobą. Domyślnie: 1." />
 		<string id="PBdkpnVB9" text="Po włączeniu tej opcji możesz wybierać broń na trening parowania." />
-		<string id="vFzDsKyOM" text="Tę kwotę zapłacisz za każdy stopień (poziom) broni przy wyborze broni na trening parowania. Domyślnie: 10." />
+		<string id="vFzDsKyOM" text="Tę kwotę zapłacisz za każdą rangę broni przy wyborze broni na trening parowania. Domyślnie: 10." />
 		<string id="yEovzkoTi" text="Określ, jaką zbroję lub strój mają nosić uczestnicy treningu parowania. Wybór opcji [Zbroja turniejowa] da ten sam efekt co [Ekwipunek bojowy], o ile nie zmienią tego inne modyfikacje. Domyślnie: [Ekwipunek bojowy]." />
 		<string id="B0LJRZfnh" text="Tempo zdobywania doświadczenia w walkach w ramach treningu parowania. W podstawowej grze: 6%. Domyślnie: 6%." />
 		<string id="DxJKCdxsV" text="Włącz trening drużynowy" />
 		<string id="LHCCk34mQ" text="Po włączeniu tej opcji na arenie dostępny jest tryb treningu drużynowego. W podstawowej grze: wyłączone. Domyślnie: włączone." />
 		<string id="6DKIRQm5C" text="Koszt organizacji treningu drużynowego" />
-		<string id="qt2gEppSr" text="Opłata, jaką mistrz areny pobiera za zorganizowanie walki w ramach treningu drużynowego. Domyślnie: 200." />
+		<string id="qt2gEppSr" text="Opłata, jaką nadzorca areny pobiera za zorganizowanie walki w ramach treningu drużynowego. Domyślnie: 200." />
 		<string id="S0i7VyEO8" text="Po włączeniu tej opcji możesz wysłać towarzysza, by wziął udział w drużynowym treningu na arenie zamiast ciebie, i sterować nim na arenie. W podstawowej grze: wyłączone. Domyślnie: włączone." />
 		<string id="L6plpq9tN" text="Łączna liczba uczestników drużynowego treningu na arenie. Zalecana jest wielokrotność 3 oraz liczby drużyn SI. Domyślnie: 300." />
 		<string id="F5ltwpjLD" text="Szacowana liczba aktywnych uczestników drużynowego treningu na arenie. Zalecana jest wielokrotność liczby drużyn SI. Domyślnie: 20." />
@@ -274,7 +274,7 @@
 		<string id="t7SvV15zK" text="Początkowa liczba aktywnych uczestników drużynowego treningu na arenie. Zalecana jest wielokrotność liczby drużyn SI. Domyślnie: 20." />
 		<string id="34SB5z6kv" text="Liczba drużyn SI w drużynowej walce treningowej na arenie. Ustawienie 1 oznacza, że wszyscy będą walczyć z twoją drużyną. Domyślnie: 4." />
 		<string id="yafmF17l3" text="Po włączeniu tej opcji możesz wybierać broń na drużynowy trening na arenie." />
-		<string id="HzpsY1I9V" text="Tę kwotę zapłacisz za każdy stopień (poziom) broni przy wyborze broni na drużynowy trening na arenie. Domyślnie: 20." />
+		<string id="HzpsY1I9V" text="Tę kwotę zapłacisz za każdą rangę broni przy wyborze broni na drużynowy trening na arenie. Domyślnie: 20." />
 		<string id="cgjoawOu3" text="Określ, jaką zbroję lub strój mają nosić uczestnicy drużynowego treningu na arenie. Wybór opcji [Zbroja turniejowa] da ten sam efekt co [Ekwipunek bojowy], o ile nie zmienią tego inne modyfikacje. Nie zaleca się zmiany tego ustawienia, chyba że masz konkretny cel. Choć bywa to zabawne, zbroja sprawia, że większość treningowej broni dystansowej staje się nieskuteczna. Domyślnie: [Strój treningowy]." />
 		<string id="8LHBbug9w" text="Nagroda za pokonanie przez twoją drużynę co najmniej 30 wojowników podczas drużynowego treningu na arenie. Domyślnie: 30." />
 		<string id="EzSYzJjdR" text="Nagroda za pokonanie przez twoją drużynę co najmniej 50 wojowników podczas drużynowego treningu na arenie. Domyślnie: 60." />
@@ -283,7 +283,7 @@
 		<string id="Nhslz7s3n" text="Nagroda za pokonanie przez twoją drużynę co najmniej 135 wojowników podczas drużynowego treningu na arenie. Domyślnie: 800." />
 		<string id="Hmb8Ldjuq" text="Określ, jak ma być nagradzana ostatnia drużyna na placu boju w drużynowym treningu na arenie. Standardowe – nagrodą specjalną. Addytywne – nagrodą specjalną oraz każdą zdobytą nagrodą za męstwo. Multiplikatywne – nagrodą specjalną za każdą zdobytą klasę męstwa powyżej klasy I. Domyślnie: [Addytywne]." />
 		<string id="QItzcF4LK" text="Podstawowa nagroda dla ostatniej drużyny na placu boju w drużynowym treningu na arenie. Domyślnie: 1000." />
-		<string id="Qcap6qw2T" text="W drużynowym treningu na arenie mogą brać udział tylko bohaterowie i żołnierze od poziomu 3 wzwyż. Po włączeniu tej opcji żołnierze niższego poziomu zdobędą nieco doświadczenia, gdy ich towarzysze broni będą celnie trafiać i powalać przeciwników na arenie." />
+		<string id="Qcap6qw2T" text="W drużynowym treningu na arenie mogą brać udział tylko bohaterowie i żołnierze od rangi 3 wzwyż. Po włączeniu tej opcji żołnierze niższej rangi zdobędą nieco doświadczenia, gdy ich towarzysze broni będą celnie trafiać i powalać przeciwników na arenie." />
 		<string id="J0Okfl8Ey" text="Tempo zdobywania doświadczenia w drużynowych walkach treningowych na arenie. W podstawowej grze: 6%. Domyślnie: 33.3%." />
 		<string id="qLyrVIJoy" text="Indeks koloru drużyny SI 1" />
 		<string id="KSjkzF8uD" text="Indeks koloru drużyny SI 2" />
@@ -295,24 +295,24 @@
 		<string id="gQvJ8Vvsk" text="Maksymalna ilość złota, jaką zwykle można postawić w każdej rundzie turnieju. W podstawowej grze: 150. Domyślnie: 500." />
 		<string id="qPAga7DLd" text="Włącz losowe kursy zakładów" />
 		<string id="kGyR7NsKh" text="Po włączeniu tej opcji kursy zakładów są w niewielkim stopniu losowe, ale nadal opierają się głównie na przewidywanych szansach gracza na sukces. W podstawowej grze: wyłączone. Domyślnie: włączone." />
-		<string id="hARcKe6Jt" text="Zezwól na udział notabli" />
-		<string id="YqIOYTV0P" text="Pozwala notablom z osad brać udział w turniejach. Zalecane z modyfikacjami dodającymi zbroje turniejowe. W podstawowej grze: wyłączone. Domyślnie: włączone." />
+		<string id="hARcKe6Jt" text="Zezwól na udział ważnych postaci" />
+		<string id="YqIOYTV0P" text="Pozwala ważnym postaciom z osad brać udział w turniejach. Zalecane z modyfikacjami dodającymi zbroje turniejowe. W podstawowej grze: wyłączone. Domyślnie: włączone." />
 		<string id="cCAOeRdmt" text="Warunek ponownego losowania nagrody" />
 		<string id="CDGmDeYii" text="Określ, czy i kiedy nagrody turniejowe mają być losowane ponownie. Zwykle nagrody są losowane ponownie, gdy gracz dołącza do turnieju – jeśli od utworzenia turnieju zmieniła się liczba biorących w nim udział szlachciców (wpływa to na jakość nagrody). W podstawowej grze: [Gdy sytuacja się zmieniła]. Domyślnie: [Nigdy]." />
 		<string id="IfsaDqygk" text="Włącz nagrody w złocie" />
 		<string id="yVAG4f83d" text="Po włączeniu tej opcji w turniejach można wygrać także złoto. To dodatek do zwykłych nagród rzeczowych i wygranych z zakładów. W podstawowej grze: wyłączone. Domyślnie: włączone." />
 		<string id="fH4Ev0UoC" text="Włącz skalowanie nagród" />
-		<string id="1THMacQwa" text="Po włączeniu tej opcji nagrody turniejowe skalują się z renomą gracza. Rozwiązanie nieco niekonwencjonalne, ale dzięki niemu turnieje pozostają przydatne w środkowej i późnej fazie gry. W podstawowej grze: wyłączone. Domyślnie: włączone." />
+		<string id="1THMacQwa" text="Po włączeniu tej opcji nagrody turniejowe skalują się ze sławą gracza. Rozwiązanie nieco niekonwencjonalne, ale dzięki niemu turnieje pozostają przydatne w środkowej i późnej fazie gry. W podstawowej grze: wyłączone. Domyślnie: włączone." />
 		<string id="lu9G6m85v" text="Włącz nagrody wysokiej jakości" />
-		<string id="EQs8Z1eOO" text="Po włączeniu tej opcji nagrodami turniejowymi mogą być wersje przedmiotów o wysokiej jakości (mistrzowskie, lordowskie itp.). W podstawowej grze: wyłączone. Domyślnie: włączone." />
+		<string id="EQs8Z1eOO" text="Po włączeniu tej opcji nagrodami turniejowymi mogą być wersje przedmiotów o wysokiej jakości (mistrzowskie, dla władcy itp.). W podstawowej grze: wyłączone. Domyślnie: włączone." />
 		<string id="ZFv8WXbGE" text="Elitarne nagrody ograniczone kulturą" />
 		<string id="ffwi4bAIs" text="Określ, czy i kiedy elitarne nagrody turniejowe mają być ograniczone do kultury osady organizującej turniej, tak samo jak nagrody podstawowe. W podstawowej grze: [Nigdy]. Domyślnie: [Zawsze, z wyjątkiem unikatowych wierzchowców]." />
 		<string id="DyNe9qH4v" text="Nagroda za wygraną rundę" />
 		<string id="aAquVsgYJ" text="Ilość złota, jaką uczestnicy otrzymują za każdą wygraną rundę turnieju. W podstawowej grze: 0. Domyślnie: 0." />
-		<string id="lkgaScPft" text="Nagroda renomy dla mistrza" />
-		<string id="GWmYOkfOs" text="Ilość renomy, jaką otrzymuje mistrz turnieju. W podstawowej grze: 3. Domyślnie: 3." />
-		<string id="1AR1Jq493" text="Nagroda renomy za pokonanych bohaterów" />
-		<string id="Fbt8Iewl4" text="Za każdym razem, gdy uczestnik turnieju powali bohatera o porównywalnej lub wyższej renomie albo z większą łączną liczbą wygranych turniejów, otrzymuje podaną ilość renomy. W trakcie jednego turnieju nie można w ten sposób zdobyć więcej niż dwukrotność nagrody renomy dla mistrza. W podstawowej grze: 0. Domyślnie: 1." />
+		<string id="lkgaScPft" text="Nagroda sławy dla mistrza" />
+		<string id="GWmYOkfOs" text="Ilość sławy, jaką otrzymuje mistrz turnieju. W podstawowej grze: 3. Domyślnie: 3." />
+		<string id="1AR1Jq493" text="Nagroda sławy za pokonanych bohaterów" />
+		<string id="Fbt8Iewl4" text="Za każdym razem, gdy uczestnik turnieju powali bohatera o porównywalnej lub większej sławie albo z większą łączną liczbą wygranych turniejów, otrzymuje podaną ilość sławy. W trakcie jednego turnieju nie można w ten sposób zdobyć więcej niż dwukrotność nagrody sławy dla mistrza. W podstawowej grze: 0. Domyślnie: 1." />
 		<string id="eLKi8Ptgm" text="Nagroda wpływów dla mistrza" />
 		<string id="uYmFPwO8z" text="Ilość wpływów, jaką otrzymuje mistrz turnieju, jeśli jest lordem dowolnego królestwa. W podstawowej grze: 1. Domyślnie: 10." />
 		<string id="C5fcetmfG" text="Tempo zdobywania doświadczenia w walkach turniejowych. W podstawowej grze: 33%. Domyślnie: 66.6%." />
@@ -335,11 +335,11 @@
 		<string id="xRkr497KP" text="Dołącz jako drużyna" />
 		<string id="AOthHead01" text="Organizacja turniejów" />
 		<string id="AOthEnabl1" text="Włącz organizowanie turniejów" />
-		<string id="AOthEnabl2" text="Dodaje w menu areny opcję zorganizowania turnieju w mieście, w którym aktualnie żaden się nie odbywa. Kosztuje zarówno złoto, jak i wpływy, a koszt zależy od dobrobytu miasta oraz poziomu klanu i renomy gracza. Domyślnie: włączone." />
+		<string id="AOthEnabl2" text="Dodaje w menu areny opcję zorganizowania turnieju w mieście, w którym aktualnie żaden się nie odbywa. Kosztuje zarówno złoto, jak i wpływy, a koszt zależy od dobrobytu miasta oraz rangi klanu i sławy gracza. Domyślnie: włączone." />
 		<string id="AOthGold01" text="Podstawowy koszt w złocie" />
 		<string id="AOthGold02" text="Podstawowa ilość złota potrzebna do zorganizowania turnieju, przed skalowaniem. Domyślnie: 2000." />
 		<string id="AOthInfl01" text="Podstawowy koszt we wpływach" />
-		<string id="AOthInfl02" text="Podstawowa ilość wpływów potrzebna do zorganizowania turnieju, przed skalowaniem według poziomu klanu. Domyślnie: 20." />
+		<string id="AOthInfl02" text="Podstawowa ilość wpływów potrzebna do zorganizowania turnieju, przed skalowaniem według rangi klanu. Domyślnie: 20." />
 		<string id="AOthCool01" text="Czas odnowienia w dniach" />
 		<string id="AOthCool02" text="Liczba dni, które muszą upłynąć, zanim gracz będzie mógł zorganizować kolejny turniej w tym samym mieście. Domyślnie: 7." />
 		<string id="AOthAffi01" text="Wymagaj powiązania z miastem" />
@@ -401,23 +401,23 @@
 		<string id="AOgtEnab01" text="Włącz doroczny Wielki Turniej" />
 		<string id="AOgtEnab02" text="Raz w roku najlepsi lordowie z rankingu areny z całej Kalradii są wzywani na Wielki Turniej w formule 1 na 1, rozgrywany w stolicy królestwa lorda zajmującego pierwsze miejsce w rankingu. Lordowie biorą w nim udział niezależnie od tego, gdzie znajdują się na mapie. Domyślnie: włączone." />
 		<string id="AOgtKEna01" text="Włącz sezonowe turnieje królestw" />
-		<string id="AOgtKEna02" text="W każdej porze roku każde królestwo urządza w swojej stolicy turniej 1 na 1 dla własnych zaprzysiężonych lordów. Wszystkie królestwa urządzają je tego samego dnia; gracz może walczyć tylko w turnieju własnego królestwa. Wielki Turniej zastępuje turnieje królestw w porze roku, w której się odbywa. Domyślnie: włączone." />
+		<string id="AOgtKEna02" text="Co kilka pór roku każde królestwo urządza w swojej stolicy turniej 1 na 1 dla własnych zaprzysiężonych lordów. Wszystkie królestwa urządzają je tego samego dnia; gracz może walczyć tylko w turnieju własnego królestwa. Wielki Turniej zastępuje turnieje królestw w porze roku, w której się odbywa. Domyślnie: włączone." />
 		<string id="AOgtSeas01" text="Pora roku Wielkiego Turnieju" />
 		<string id="AOgtSeas02" text="Pora roku, w której odbywa się Wielki Turniej. Domyślnie: Wiosna." />
 		<string id="AOgtGDay01" text="Dzień pory roku Wielkiego Turnieju" />
-		<string id="AOgtGDay02" text="Dzień pory roku, w którym rozpoczyna się Wielki Turniej. Domyślnie: 11." />
+		<string id="AOgtGDay02" text="Dzień pory roku, w którym rozpoczyna się Wielki Turniej. W trybie szybkim pora roku jest krótsza i dzień jest do niej dopasowany: dzień 11 staje się dniem 3 z 6. Domyślnie: 11." />
 		<string id="AOgtKDay01" text="Dzień pory roku turniejów królestw" />
-		<string id="AOgtKDay02" text="Dzień pory roku, w którym rozpoczynają się turnieje królestw. Domyślnie: 11." />
+		<string id="AOgtKDay02" text="Dzień pory roku, w którym rozpoczynają się turnieje królestw. W trybie szybkim pora roku jest krótsza i dzień jest do niej dopasowany: dzień 11 staje się dniem 3 z 6. Domyślnie: 11." />
 		<string id="AOgtAnnD01" text="Wyprzedzenie ogłoszenia w dniach" />
 		<string id="AOgtAnnD02" text="Na ile dni przed rozpoczęciem turniej zostaje ogłoszony i pojawia się w mieście, które go organizuje. Do chwili rozpoczęcia nie można do niego dołączyć ani go oglądać. Domyślnie: 7." />
 		<string id="AOgtDura01" text="Czas trwania w dniach" />
 		<string id="AOgtDura02" text="Przez ile dni od rozpoczęcia turniej pozostaje otwarty. Jeśli gracz do tego czasu nie dołączy, turniej zostanie rozegrany w symulacji. Domyślnie: 2." />
 		<string id="AOgtLege01" text="Nagroda rzeczowa legendarnej jakości" />
-		<string id="AOgtLege02" text="Nagrodą jest broń lub zbroja wysokiego poziomu z kultury zwycięzcy, z najlepszym modyfikatorem dostępnym dla jej typu (w przypadku broni: legendarna). Wierzchowce nigdy nie są nagrodą. Domyślnie: włączone." />
+		<string id="AOgtLege02" text="Nagrodą jest broń lub zbroja wysokiej rangi z kultury zwycięzcy, z najlepszym modyfikatorem dostępnym dla jej typu (w przypadku broni: legendarna). Wierzchowce nigdy nie są nagrodą. Domyślnie: włączone." />
 		<string id="AOgtGold01" text="Nagroda w złocie za Wielki Turniej" />
 		<string id="AOgtGold02" text="Złoto przyznawane zwycięzcy Wielkiego Turnieju oprócz zwykłych nagród turniejowych. Domyślnie: 100000." />
-		<string id="AOgtReno01" text="Nagroda renomy za Wielki Turniej" />
-		<string id="AOgtReno02" text="Renoma przyznawana zwycięzcy Wielkiego Turnieju oprócz zwykłych nagród turniejowych. Domyślnie: 50." />
+		<string id="AOgtReno01" text="Nagroda sławy za Wielki Turniej" />
+		<string id="AOgtReno02" text="Sława przyznawana zwycięzcy Wielkiego Turnieju oprócz zwykłych nagród turniejowych. Domyślnie: 50." />
 		<string id="AOgtInfl01" text="Nagroda wpływów za Wielki Turniej" />
 		<string id="AOgtInfl02" text="Wpływy przyznawane zwycięzcy Wielkiego Turnieju, jeśli należy do królestwa. Domyślnie: 300." />
 		<string id="AOgtGWgt01" text="Waga Wielkiego Turnieju w rankingu" />
@@ -425,22 +425,25 @@
 		<string id="AOgtKWgt01" text="Waga turnieju królestwa w rankingu" />
 		<string id="AOgtKWgt02" text="Za ile zwycięstw w rankingu liczy się wygrana w turnieju królestwa. Domyślnie: 2." />
 		<string id="AOgtKPct01" text="Nagrody turnieju królestwa, % Wielkiego" />
-		<string id="AOgtKPct02" text="Złoto, renoma i wpływy za turniej królestwa jako procent wartości z Wielkiego Turnieju. Domyślnie: 40." />
-		<string id="AOgtMenuG1" text="Mistrzowie rankingu areny z całej Kalradii zjechali do miasta {TOWN} na Wielki Turniej. Zwycięzca otrzyma nagrodę: &quot;{TOURNAMENT_PRIZE}&quot;, a także złoto, renomę i wpływy godne takiej okazji." />
-		<string id="AOgtMenuK1" text="Najlepsi wojownicy królestwa {KINGDOM} zjechali do miasta {TOWN} na sezonowy turniej królestwa. Zwycięzca otrzyma nagrodę: &quot;{TOURNAMENT_PRIZE}&quot;, a także złoto, renomę i wpływy godne takiej okazji." />
+		<string id="AOgtKPct02" text="Złoto, sława i wpływy za turniej królestwa jako procent wartości z Wielkiego Turnieju. Domyślnie: 40." />
+		<string id="AOgtMenuG1" text="Mistrzowie rankingu areny z całej Kalradii zjechali do miasta {TOWN} na Wielki Turniej. Zwycięzca otrzyma nagrodę: &quot;{TOURNAMENT_PRIZE}&quot;, a także złoto, sławę i wpływy godne takiej okazji." />
+		<string id="AOgtMenuK1" text="Najlepsi wojownicy królestwa {KINGDOM} zjechali do miasta {TOWN} na sezonowy turniej królestwa. Zwycięzca otrzyma nagrodę: &quot;{TOURNAMENT_PRIZE}&quot;, a także złoto, sławę i wpływy godne takiej okazji." />
+		<string id="AOR_q7TzM3k" text="Najlepsi wojownicy królestwa {KINGDOM} zjechali do miasta {TOWN} na doroczny turniej królestwa. Zwycięzca otrzyma nagrodę: &quot;{TOURNAMENT_PRIZE}&quot;, a także złoto, sławę i wpływy godne takiej okazji." />
 		<string id="AOgtAnn001" text="Wielki Turniej Kalradii odbędzie się w mieście {TOWN}{?DAYS} i rozpocznie się za {DAYS} {?DAYS.PLURAL_FORM}dni{?}dzień{\?}{?}{\?}. Wezwano najlepszych wojowników z rankingu areny." />
 		<string id="AOgtAnn002" text="Sezonowy turniej królestwa {KINGDOM} odbędzie się w mieście {TOWN}{?DAYS} i rozpocznie się za {DAYS} {?DAYS.PLURAL_FORM}dni{?}dzień{\?}{?}{\?}." />
+		<string id="AOR_Vb2xR9f" text="Doroczny turniej królestwa {KINGDOM} odbędzie się w mieście {TOWN}{?DAYS} i rozpocznie się za {DAYS} {?DAYS.PLURAL_FORM}dni{?}dzień{\?}{?}{\?}." />
 		<string id="AOgtLock01" text="Wielki Turniej rozpocznie się za {DAYS} {?DAYS.PLURAL_FORM}dni{?}dzień{\?}. Mistrzowie wciąż zjeżdżają." />
 		<string id="AOgtLock02" text="Turniej królestwa rozpocznie się za {DAYS} {?DAYS.PLURAL_FORM}dni{?}dzień{\?}. Zawodnicy wciąż zjeżdżają." />
 		<string id="AOgtLock03" text="W tym turnieju mogą walczyć tylko zaprzysiężeni lordowie królestwa {KINGDOM}." />
 		<string id="AOgtWin001" text="{WINNER} wygrywa sezonowy turniej królestwa {KINGDOM} w mieście {TOWN}." />
+		<string id="AOR_h5LdW8c" text="{WINNER} wygrywa doroczny turniej królestwa {KINGDOM} w mieście {TOWN}." />
 		<string id="AOgtWin002" text="{WINNER} wygrywa Wielki Turniej Kalradii w mieście {TOWN}!" />
 		<string id="AOgtPopA01" text="Powiadomienie na mapie o ogłoszeniu" />
 		<string id="AOgtPopA02" text="Pokazuje powiadomienie na mapie, gdy zostaje ogłoszony Wielki Turniej lub turniej królestwa, w którym gracz może wziąć udział. Kliknij je, by zobaczyć szczegóły i przejść do miasta organizującego turniej. Domyślnie: włączone." />
 		<string id="AOgtPopR01" text="Powiadomienie na mapie o wynikach" />
 		<string id="AOgtPopR02" text="Pokazuje powiadomienie na mapie z imieniem zwycięzcy, gdy kończy się Wielki Turniej lub turniej królestwa, w którym gracz może wziąć udział. Domyślnie: włączone." />
 		<string id="AOgtKInt01" text="Odstęp między turniejami królestw w porach roku" />
-		<string id="AOgtKInt02" text="Ile pór roku mija między turniejami królestw. Przy wartościach, które nie są dzielnikami 4, turnieje przypadają kolejno na różne pory roku. Gdy turniej królestwa wypada w porze roku Wielkiego Turnieju, Wielki Turniej go zastępuje. Domyślnie: 3." />
+		<string id="AOgtKInt02" text="Ile pór roku mija między turniejami królestw. Przy wartości 4 lub 8 odbywają się raz w roku lub co drugi rok, w odstępie pół roku od Wielkiego Turnieju. Przy 3, 5, 6 lub 7 pora roku zmienia się z turnieju na turniej. Gdy turniej królestwa wypada w porze roku Wielkiego Turnieju, Wielki Turniej go zastępuje. W trybie szybkim, w którym rok ma tylko 24 dni, każde królestwo organizuje zamiast tego jeden turniej rocznie, w odstępie pół roku od Wielkiego Turnieju; przy wartości powyżej 4 tylko co drugi rok. Domyślnie: 3." />
 		<string id="sotK7sewA" text="w pobliżu" />
 		<string id="J5jTiUvt8" text="dość blisko stąd" />
 		<string id="ULKHRKsSV" text="dość daleko stąd" />
@@ -449,19 +452,24 @@
 		<string id="AOgtNtf003" text="Wielki Turniej zakończony" />
 		<string id="AOgtNtf002" text="Turniej królestwa {KINGDOM}" />
 		<string id="AOgtNtf001" text="Wielki Turniej Kalradii" />
-		<string id="AOgtNtf013" text="{WINNER} z klanu {CLAN} wygrywa sezonowy turniej królestwa {KINGDOM} rozegrany w mieście {TOWN} i zdobywa nagrodę &quot;{PRIZE}&quot;, a także {GOLD}{GOLD_ICON}, {RENOWN} pkt renomy i {INFLUENCE} pkt wpływów." />
-		<string id="AOgtNtf012" text="{WINNER} z klanu {CLAN} triumfuje nad najlepszymi wojownikami Kalradii i wygrywa Wielki Turniej rozegrany w mieście {TOWN}, zdobywając nagrodę &quot;{PRIZE}&quot;, a także {GOLD}{GOLD_ICON}, {RENOWN} pkt renomy i {INFLUENCE} pkt wpływów." />
+		<string id="AOgtNtf013" text="{WINNER} z klanu {CLAN} wygrywa sezonowy turniej królestwa {KINGDOM} rozegrany w mieście {TOWN} i zdobywa nagrodę &quot;{PRIZE}&quot;, a także {GOLD}{GOLD_ICON}, {RENOWN} pkt sławy i {INFLUENCE} pkt wpływów." />
+		<string id="AOR_Y4nPj6s" text="{WINNER} z klanu {CLAN} wygrywa doroczny turniej królestwa {KINGDOM} rozegrany w mieście {TOWN} i zdobywa nagrodę &quot;{PRIZE}&quot;, a także {GOLD}{GOLD_ICON}, {RENOWN} pkt sławy i {INFLUENCE} pkt wpływów." />
+		<string id="AOgtNtf012" text="{WINNER} z klanu {CLAN} triumfuje nad najlepszymi wojownikami Kalradii i wygrywa Wielki Turniej rozegrany w mieście {TOWN}, zdobywając nagrodę &quot;{PRIZE}&quot;, a także {GOLD}{GOLD_ICON}, {RENOWN} pkt sławy i {INFLUENCE} pkt wpływów." />
 		<string id="AOgtNtf009" text="Zaprzysiężonych lordów królestwa {KINGDOM} wezwano do miasta {TOWN} na sezonowy turniej królestwa. Turniej rozpocznie się za {DAYS} {?DAYS.PLURAL_FORM}dni{?}dzień{\?} i potrwa {DURATION} {?DURATION.PLURAL_FORM}dni{?}dzień{\?}. Zwycięzca otrzyma nagrodę: &quot;{PRIZE}&quot;." />
+		<string id="AOR_c9GkX2t" text="Zaprzysiężonych lordów królestwa {KINGDOM} wezwano do miasta {TOWN} na doroczny turniej królestwa. Turniej rozpocznie się za {DAYS} {?DAYS.PLURAL_FORM}dni{?}dzień{\?} i potrwa {DURATION} {?DURATION.PLURAL_FORM}dni{?}dzień{\?}. Zwycięzca otrzyma nagrodę: &quot;{PRIZE}&quot;." />
 		<string id="AOgtNtf007" text="Mistrzów rankingu areny z całej Kalradii wezwano do miasta {TOWN}. Wielki Turniej rozpocznie się za {DAYS} {?DAYS.PLURAL_FORM}dni{?}dzień{\?} i potrwa {DURATION} {?DURATION.PLURAL_FORM}dni{?}dzień{\?}. Zwycięzca otrzyma nagrodę: &quot;{PRIZE}&quot;." />
 		<string id="AOgtNtf010" text="Sezonowy turniej królestwa {KINGDOM} trwa w mieście {TOWN} i będzie otwarty jeszcze przez {DAYS} {?DAYS.PLURAL_FORM}dni{?}dzień{\?}. Zwycięzca otrzyma nagrodę: &quot;{PRIZE}&quot;." />
+		<string id="AOR_m3QwB7z" text="Doroczny turniej królestwa {KINGDOM} trwa w mieście {TOWN} i będzie otwarty jeszcze przez {DAYS} {?DAYS.PLURAL_FORM}dni{?}dzień{\?}. Zwycięzca otrzyma nagrodę: &quot;{PRIZE}&quot;." />
 		<string id="AOgtNtf008" text="Wielki Turniej trwa w mieście {TOWN} i będzie otwarty jeszcze przez {DAYS} {?DAYS.PLURAL_FORM}dni{?}dzień{\?}. Zwycięzca otrzyma nagrodę: &quot;{PRIZE}&quot;." />
 		<string id="AOgtNtf011" text="Turniej rozgrywany w mieście {TOWN} dobiegł końca." />
 		<string id="AOgtNtf005" text="Ogłoszono w mieście {TOWN}" />
 		<string id="AOgtNtf006" text="{WINNER} triumfuje w mieście {TOWN}" />
 		<string id="AOR_m3XpR8d" text="Ten bohater jeszcze nie walczy i czeka w kolejce do wejścia na arenę – pozycja: {QUEUE_NUMBER}." />
 		<string id="AOgtWon002" text="Wygrywasz sezonowy turniej królestwa {KINGDOM}, a w rundzie finałowej ulega ci {TOURNAMENT_FINAL_OPPONENT}." />
+		<string id="AOR_T8vHs4n" text="Wygrywasz doroczny turniej królestwa {KINGDOM}, a w rundzie finałowej ulega ci {TOURNAMENT_FINAL_OPPONENT}." />
 		<string id="AOgtWon001" text="Wygrywasz Wielki Turniej Kalradii, a w rundzie finałowej ulega ci {TOURNAMENT_FINAL_OPPONENT}." />
 		<string id="AOgtTitle002" text="Sezonowy turniej królestwa {KINGDOM}" />
+		<string id="AOR_J6rCe5y" text="Doroczny turniej królestwa {KINGDOM}" />
 		<string id="AOgtTitle001" text="Wielki Turniej Kalradii" />
 		<string id="AOgtNtf015" text="Zamknij" />
 		<string id="AOgtNtf014" text="Pokaż na mapie" />

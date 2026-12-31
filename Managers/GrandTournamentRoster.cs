@@ -4,6 +4,7 @@ using System.Collections.Generic;
 
 using TaleWorlds.CampaignSystem;
 using TaleWorlds.CampaignSystem.ComponentInterfaces;
+using TaleWorlds.CampaignSystem.TournamentGames;
 using TaleWorlds.Library;
 
 namespace ArenaOverhaul.Managers;
@@ -39,12 +40,14 @@ internal static class GrandTournamentRoster
         {
             FillWithStrongestLords(result, max, hostKingdom, hostFaction);
         }
-        //Fallbacks for a captured host town / destroyed host kingdom: vanilla ResolveTournament dereferences the
-        //simulated winner and CreateTournamentTree expects a full bracket, so the roster must never be short.
+        //Lords at war, captured or wounded leave places free. The kingdom's own noble troops take them, never lords of other kingdoms:
+        //one champion would fight in several kingdoms on the same day.
         if (result.Count < max && hostKingdom != null)
         {
-            FillWithStrongestLords(result, max, null, hostFaction);
+            FillWithNobleTroops(result, max, hostKingdom.Culture);
         }
+        //Last fallback: vanilla ResolveTournament dereferences the simulated winner and CreateTournamentTree expects
+        //a full bracket, so the roster must never be short.
         if (result.Count < max)
         {
             FillWithStrongestLords(result, max, null, null);
@@ -85,6 +88,36 @@ internal static class GrandTournamentRoster
         for (int i = 0; i < candidates.Count && result.Count < max; i++)
         {
             result.Add(candidates[i].Hero.CharacterObject);
+        }
+    }
+
+    //Like vanilla, which fills its tournaments with troops of the culture; best tier first, the same troop more than once when needed.
+    private static void FillWithNobleTroops(MBList<CharacterObject> result, int max, CultureObject culture)
+    {
+        List<CharacterObject> troops = new();
+        CollectTournamentTroops(culture.EliteBasicTroop ?? culture.BasicTroop, troops);
+        if (troops.Count == 0)
+            return;
+
+        troops.Sort((x, y) => y.Tier.CompareTo(x.Tier));
+        for (int i = 0; result.Count < max; i++)
+        {
+            result.Add(troops[i % troops.Count]);
+        }
+    }
+
+    private static void CollectTournamentTroops(CharacterObject? troop, List<CharacterObject> troops)
+    {
+        if (troop is null || troops.Contains(troop))
+            return;
+
+        if (troop.Tier >= FightTournamentGame.ParticipantTroopMinimumTierLimit)
+            troops.Add(troop);
+
+        CharacterObject[] upgrades = troop.UpgradeTargets;
+        for (int i = 0; i < upgrades.Length; i++)
+        {
+            CollectTournamentTroops(upgrades[i], troops);
         }
     }
 

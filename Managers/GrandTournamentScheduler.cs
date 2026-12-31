@@ -18,8 +18,15 @@ namespace ArenaOverhaul.Managers;
 internal static class GrandTournamentScheduler
 {
     private const int RequiredLords = 16;
+    //The day settings count on a season of the normal game length.
+    private const int NormalDaysInSeason = ModConfiguration.GrandTournamentDayOfSeasonMax;
     private static AOArenaBehaviorManager Manager => AOArenaBehaviorManager.Instance!;
     private static ITournamentManager Tournaments => Campaign.Current.TournamentManager;
+
+    //Fast mode (season of 6 days, year of 24): every season would mean a tournament every few days, so kingdoms hold theirs once a year.
+    //An interval of whole years: always the same season, which could be the Grand Tournament's, then no kingdom would ever hold one.
+    internal static bool IsKingdomTournamentYearly =>
+        CampaignTime.DaysInSeason < NormalDaysInSeason || ModSettings.KingdomTournamentIntervalSeasons % CampaignTime.SeasonsInYear == 0;
 
     internal static void OnDailyTick()
     {
@@ -28,8 +35,9 @@ internal static class GrandTournamentScheduler
         if (!ModSettings.GrandTournamentEnabled && !ModSettings.KingdomTournamentsEnabled)
             return;
 
-        //Current season and the next one, so an announcement window can spill over a season boundary.
-        for (int seasonOffset = 0; seasonOffset <= 1; seasonOffset++)
+        //Current season and as many of the next ones as the announcement window can reach.
+        int seasonsAhead = (ModSettings.GrandTournamentAnnounceDays + CampaignTime.DaysInSeason - 1) / CampaignTime.DaysInSeason;
+        for (int seasonOffset = 0; seasonOffset <= seasonsAhead; seasonOffset++)
         {
             int roundIndex = GetRoundIndex(seasonOffset);
             bool isGrandSeason = roundIndex % CampaignTime.SeasonsInYear == (int) ModSettings.GrandTournamentSeason;
@@ -38,7 +46,7 @@ internal static class GrandTournamentScheduler
                 if (ModSettings.GrandTournamentEnabled)
                     TickRound(GetEventStart(seasonOffset, ModSettings.GrandTournamentDayOfSeason), roundIndex, isGrand: true);
             }
-            else if (ModSettings.KingdomTournamentsEnabled && roundIndex % ModSettings.KingdomTournamentIntervalSeasons == 0)
+            else if (ModSettings.KingdomTournamentsEnabled && IsKingdomRound(roundIndex))
             {
                 TickRound(GetEventStart(seasonOffset, ModSettings.KingdomTournamentDayOfSeason), roundIndex, isGrand: false);
             }
@@ -193,7 +201,7 @@ internal static class GrandTournamentScheduler
 
         TextObject message = new(kingdom is null
             ? Texts.Ids.GrandTournamentAnnounced
-            : Texts.Ids.KingdomTournamentAnnounced);
+            : IsKingdomTournamentYearly ? Texts.Ids.YearlyKingdomTournamentAnnounced : Texts.Ids.KingdomTournamentAnnounced);
         message.SetTextVariable("TOWN", town.Name);
         if (kingdom != null)
             message.SetTextVariable("KINGDOM", kingdom.Name);
@@ -207,11 +215,25 @@ internal static class GrandTournamentScheduler
     private static int GetRoundIndex(int seasonOffset) =>
         CampaignTime.Now.GetYear * CampaignTime.SeasonsInYear + (int) CampaignTime.Now.GetSeasonOfYear + seasonOffset;
 
-    //Start of the current season is Now minus elapsed days and hours of the season; dayOfSeason is 1-based (MCM slider).
+    //Yearly: half a year apart from the Grand Tournament, an interval of more than a year still skips years.
+    private static bool IsKingdomRound(int roundIndex)
+    {
+        int interval = ModSettings.KingdomTournamentIntervalSeasons;
+        if (!IsKingdomTournamentYearly)
+            return roundIndex % interval == 0;
+
+        int season = ((int) ModSettings.GrandTournamentSeason + CampaignTime.SeasonsInYear / 2) % CampaignTime.SeasonsInYear;
+        int intervalYears = (interval + CampaignTime.SeasonsInYear - 1) / CampaignTime.SeasonsInYear;
+        return roundIndex % CampaignTime.SeasonsInYear == season && roundIndex / CampaignTime.SeasonsInYear % intervalYears == 0;
+    }
+
+    //Start of the current season is Now minus elapsed days and hours of the season; dayOfSeason is 1-based (MCM slider)
+    //and moves to the same part of a season that is shorter or longer than normal.
     private static CampaignTime GetEventStart(int seasonOffset, int dayOfSeason)
     {
         CampaignTime now = CampaignTime.Now;
         CampaignTime seasonStart = now - CampaignTime.Days(now.GetDayOfSeason) - CampaignTime.Hours(now.CurrentHourInDay);
-        return seasonStart + CampaignTime.Days(seasonOffset * CampaignTime.DaysInSeason + dayOfSeason - 1);
+        int daysIntoSeason = (dayOfSeason - 1) * CampaignTime.DaysInSeason / NormalDaysInSeason;
+        return seasonStart + CampaignTime.Days(seasonOffset * CampaignTime.DaysInSeason + daysIntoSeason);
     }
 }

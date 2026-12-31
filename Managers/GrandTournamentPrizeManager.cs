@@ -94,7 +94,7 @@ internal static class GrandTournamentPrizeManager
     private static void AnnounceWinner(GrandTournamentGame game, Hero winner)
     {
         TextObject message = new(game.IsKingdomTournament
-            ? Texts.Ids.KingdomTournamentWon
+            ? (GrandTournamentScheduler.IsKingdomTournamentYearly ? Texts.Ids.YearlyKingdomTournamentWon : Texts.Ids.KingdomTournamentWon)
             : Texts.Ids.GrandTournamentWon);
         message.SetTextVariable("WINNER", winner.Name);
         message.SetTextVariable("TOWN", game.Town.Name);

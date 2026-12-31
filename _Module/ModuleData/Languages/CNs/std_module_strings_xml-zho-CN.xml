@@ -401,13 +401,13 @@
 		<string id="AOgtEnab01" text="启用年度竞技大赛" />
 		<string id="AOgtEnab02" text="每年一次，来自卡拉迪亚各地、名列竞技场排行榜前茅的最强领主会受召参加一场一对一的年度竞技大赛，地点在排行榜榜首领主所属王国的首都。领主无论身在地图何处都会出席。[ 默认：启用 ]" />
 		<string id="AOgtKEna01" text="启用季节性王国竞技大赛" />
-		<string id="AOgtKEna02" text="每个季节，各王国都会在首都为自己的封臣领主举办一场一对一竞技大赛。所有王国都在同一天举办；玩家只能参加自己所属王国的竞技大赛。年度竞技大赛会取代其所在季节的王国竞技大赛。[ 默认：启用 ]" />
+		<string id="AOgtKEna02" text="每隔几个季节，各王国都会在首都为自己的封臣领主举办一场一对一竞技大赛。所有王国都在同一天举办；玩家只能参加自己所属王国的竞技大赛。年度竞技大赛会取代其所在季节的王国竞技大赛。[ 默认：启用 ]" />
 		<string id="AOgtSeas01" text="年度竞技大赛季节" />
 		<string id="AOgtSeas02" text="一年之中举办年度竞技大赛的季节。[ 默认：春季 ]" />
 		<string id="AOgtGDay01" text="年度竞技大赛在季节中的日期" />
-		<string id="AOgtGDay02" text="年度竞技大赛在该季节的第几天开幕。[ 默认：11 ]" />
+		<string id="AOgtGDay02" text="年度竞技大赛在该季节的第几天开幕。快速模式的季节较短，日期会随之换算：第 11 天会变成 6 天中的第 3 天。[ 默认：11 ]" />
 		<string id="AOgtKDay01" text="王国竞技大赛在季节中的日期" />
-		<string id="AOgtKDay02" text="王国竞技大赛在该季节的第几天开幕。[ 默认：11 ]" />
+		<string id="AOgtKDay02" text="王国竞技大赛在该季节的第几天开幕。快速模式的季节较短，日期会随之换算：第 11 天会变成 6 天中的第 3 天。[ 默认：11 ]" />
 		<string id="AOgtAnnD01" text="提前公告天数" />
 		<string id="AOgtAnnD02" text="竞技大赛在开幕前几天公告并出现在主办城镇。开幕之前无法参加或观赛。[ 默认：7 ]" />
 		<string id="AOgtDura01" text="持续天数" />
@@ -428,19 +428,22 @@
 		<string id="AOgtKPct02" text="王国竞技大赛的第纳尔、声望与影响力奖励，以年度竞技大赛数值的百分比计算。[ 默认：40 ]" />
 		<string id="AOgtMenuG1" text="来自卡拉迪亚各地的竞技场排行榜冠军已齐聚{TOWN}，参加年度竞技大赛。优胜者将获得“{TOURNAMENT_PRIZE}”，以及与这场盛事相称的第纳尔、声望与影响力。" />
 		<string id="AOgtMenuK1" text="{KINGDOM}最出色的斗士已齐聚{TOWN}，参加王国的季节竞技大赛。优胜者将获得“{TOURNAMENT_PRIZE}”，以及与这场盛事相称的第纳尔、声望与影响力。" />
+		<string id="AOR_q7TzM3k" text="{KINGDOM}最出色的斗士已齐聚{TOWN}，参加王国的每年例行竞技大赛。优胜者将获得“{TOURNAMENT_PRIZE}”，以及与这场盛事相称的第纳尔、声望与影响力。" />
 		<string id="AOgtAnn001" text="卡拉迪亚年度竞技大赛将在{TOWN}举行{?DAYS}，{DAYS} {?DAYS.PLURAL_FORM}天{?}天{\?}后开幕{?}{\?}。竞技场排行榜上最出色的斗士已受到召集。" />
 		<string id="AOgtAnn002" text="{KINGDOM}将在{TOWN}举办季节竞技大赛{?DAYS}，{DAYS} {?DAYS.PLURAL_FORM}天{?}天{\?}后开幕{?}{\?}。" />
+		<string id="AOR_Vb2xR9f" text="{KINGDOM}将在{TOWN}举办每年例行竞技大赛{?DAYS}，{DAYS} {?DAYS.PLURAL_FORM}天{?}天{\?}后开幕{?}{\?}。" />
 		<string id="AOgtLock01" text="年度竞技大赛将在 {DAYS} {?DAYS.PLURAL_FORM}天{?}天{\?}后开始。各路冠军仍在陆续抵达。" />
 		<string id="AOgtLock02" text="王国竞技大赛将在 {DAYS} {?DAYS.PLURAL_FORM}天{?}天{\?}后开始。参赛者仍在陆续抵达。" />
 		<string id="AOgtLock03" text="只有{KINGDOM}的封臣领主才能参加这场竞技大赛。" />
 		<string id="AOgtWin001" text="{WINNER}在{TOWN}赢得了{KINGDOM}的季节竞技大赛。" />
+		<string id="AOR_h5LdW8c" text="{WINNER}在{TOWN}赢得了{KINGDOM}的每年例行竞技大赛。" />
 		<string id="AOgtWin002" text="{WINNER}在{TOWN}赢得了卡拉迪亚年度竞技大赛！" />
 		<string id="AOgtPopA01" text="公告时显示地图通知" />
 		<string id="AOgtPopA02" text="当年度竞技大赛或玩家可参加的王国竞技大赛公告时，显示地图通知。点击可查看详情并跳转至主办城镇。[ 默认：启用 ]" />
 		<string id="AOgtPopR01" text="结果揭晓时显示地图通知" />
 		<string id="AOgtPopR02" text="当年度竞技大赛或玩家可参加的王国竞技大赛结束时，显示公布优胜者的地图通知。[ 默认：启用 ]" />
 		<string id="AOgtKInt01" text="王国竞技大赛间隔（季）" />
-		<string id="AOgtKInt02" text="王国竞技大赛之间相隔几个季节。无法整除 4 的数值会让竞技大赛在各季节间轮替。当王国竞技大赛恰逢年度竞技大赛的季节时，由年度竞技大赛取代。[ 默认：3 ]" />
+		<string id="AOgtKInt02" text="王国竞技大赛之间相隔几个季节。设为 4 或 8 时，分别为每年或每两年举办一次，与年度竞技大赛相隔半年。设为 3、5、6 或 7 时，举办的季节每次都会改变。当王国竞技大赛恰逢年度竞技大赛的季节时，由年度竞技大赛取代。在一年只有 24 天的快速模式中，则改为每个王国每年举办一次竞技大赛，与年度竞技大赛相隔半年；数值大于 4 时，每两年才举办一次。[ 默认：3 ]" />
 		<string id="sotK7sewA" text="就在附近" />
 		<string id="J5jTiUvt8" text="离这里不算远" />
 		<string id="ULKHRKsSV" text="离这里有点远" />
@@ -450,18 +453,23 @@
 		<string id="AOgtNtf002" text="{KINGDOM}竞技大赛" />
 		<string id="AOgtNtf001" text="卡拉迪亚年度竞技大赛" />
 		<string id="AOgtNtf013" text="{CLAN}家族的{WINNER}赢得了在{TOWN}举行的{KINGDOM}季节竞技大赛，获得“{PRIZE}”以及 {GOLD}{GOLD_ICON}、{RENOWN} 点声望和 {INFLUENCE} 点影响力。" />
+		<string id="AOR_Y4nPj6s" text="{CLAN}家族的{WINNER}赢得了在{TOWN}举行的{KINGDOM}每年例行竞技大赛，获得“{PRIZE}”以及 {GOLD}{GOLD_ICON}、{RENOWN} 点声望和 {INFLUENCE} 点影响力。" />
 		<string id="AOgtNtf012" text="{CLAN}家族的{WINNER}力压卡拉迪亚最出色的斗士，赢得了在{TOWN}举行的年度竞技大赛，获得“{PRIZE}”以及 {GOLD}{GOLD_ICON}、{RENOWN} 点声望和 {INFLUENCE} 点影响力。" />
 		<string id="AOgtNtf009" text="{KINGDOM}的封臣领主已受召前往{TOWN}，参加王国的季节竞技大赛。竞技大赛将在 {DAYS} {?DAYS.PLURAL_FORM}天{?}天{\?}后开幕，并持续开放 {DURATION} {?DURATION.PLURAL_FORM}天{?}天{\?}。优胜者将获得“{PRIZE}”。" />
+		<string id="AOR_c9GkX2t" text="{KINGDOM}的封臣领主已受召前往{TOWN}，参加王国的每年例行竞技大赛。竞技大赛将在 {DAYS} {?DAYS.PLURAL_FORM}天{?}天{\?}后开幕，并持续开放 {DURATION} {?DURATION.PLURAL_FORM}天{?}天{\?}。优胜者将获得“{PRIZE}”。" />
 		<string id="AOgtNtf007" text="来自卡拉迪亚各地的竞技场排行榜冠军已受召前往{TOWN}。年度竞技大赛将在 {DAYS} {?DAYS.PLURAL_FORM}天{?}天{\?}后开幕，并持续开放 {DURATION} {?DURATION.PLURAL_FORM}天{?}天{\?}。优胜者将获得“{PRIZE}”。" />
 		<string id="AOgtNtf010" text="{KINGDOM}的季节竞技大赛正在{TOWN}举行，还会开放 {DAYS} {?DAYS.PLURAL_FORM}天{?}天{\?}。优胜者将获得“{PRIZE}”。" />
+		<string id="AOR_m3QwB7z" text="{KINGDOM}的每年例行竞技大赛正在{TOWN}举行，还会开放 {DAYS} {?DAYS.PLURAL_FORM}天{?}天{\?}。优胜者将获得“{PRIZE}”。" />
 		<string id="AOgtNtf008" text="年度竞技大赛正在{TOWN}举行，还会开放 {DAYS} {?DAYS.PLURAL_FORM}天{?}天{\?}。优胜者将获得“{PRIZE}”。" />
 		<string id="AOgtNtf011" text="在{TOWN}举行的竞技大赛已经落幕。" />
 		<string id="AOgtNtf005" text="于{TOWN}公告" />
 		<string id="AOgtNtf006" text="{WINNER}在{TOWN}夺冠" />
 		<string id="AOR_m3XpR8d" text="这位英雄尚未上场，排在第 {QUEUE_NUMBER} 位等候进入竞技场。" />
 		<string id="AOgtWon002" text="你在决赛中击败{TOURNAMENT_FINAL_OPPONENT}，赢得了{KINGDOM}的季节竞技大赛。" />
+		<string id="AOR_T8vHs4n" text="你在决赛中击败{TOURNAMENT_FINAL_OPPONENT}，赢得了{KINGDOM}的每年例行竞技大赛。" />
 		<string id="AOgtWon001" text="你在决赛中击败{TOURNAMENT_FINAL_OPPONENT}，赢得了卡拉迪亚年度竞技大赛。" />
 		<string id="AOgtTitle002" text="{KINGDOM}季节竞技大赛" />
+		<string id="AOR_J6rCe5y" text="{KINGDOM}每年例行竞技大赛" />
 		<string id="AOgtTitle001" text="卡拉迪亚年度竞技大赛" />
 		<string id="AOgtNtf015" text="关闭" />
 		<string id="AOgtNtf014" text="显示在地图上" />

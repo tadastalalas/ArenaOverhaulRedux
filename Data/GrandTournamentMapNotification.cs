@@ -87,19 +87,19 @@ public class GrandTournamentMapNotification : InformationData
         if (IsResolved)
         {
             return IsKingdomTournament
-                ? Texts.Ids.NotificationKingdomWinner
+                ? (GrandTournamentScheduler.IsKingdomTournamentYearly ? Texts.Ids.NotificationYearlyKingdomWinner : Texts.Ids.NotificationKingdomWinner)
                 : Texts.Ids.NotificationGrandWinner;
         }
         if (_startTime.IsFuture)
         {
             return IsKingdomTournament
-                ? Texts.Ids.NotificationKingdomAnnounced
+                ? (GrandTournamentScheduler.IsKingdomTournamentYearly ? Texts.Ids.NotificationYearlyKingdomAnnounced : Texts.Ids.NotificationKingdomAnnounced)
                 : Texts.Ids.NotificationGrandAnnounced;
         }
         if (_endTime.IsFuture)
         {
             return IsKingdomTournament
-                ? Texts.Ids.NotificationKingdomUnderway
+                ? (GrandTournamentScheduler.IsKingdomTournamentYearly ? Texts.Ids.NotificationYearlyKingdomUnderway : Texts.Ids.NotificationKingdomUnderway)
                 : Texts.Ids.NotificationGrandUnderway;
         }
         return Texts.Ids.NotificationConcluded;

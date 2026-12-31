@@ -401,13 +401,13 @@
 		<string id="AOgtEnab01" text="啟用年度競技大賽" />
 		<string id="AOgtEnab02" text="每年一次，來自卡拉迪亞各地、名列競技場排行榜前茅的最強領主會受召參加一場一對一的年度競技大賽，地點在排行榜榜首領主所屬王國的首都。領主無論身在地圖何處都會出席。[ 預設：啟用 ]" />
 		<string id="AOgtKEna01" text="啟用季節性王國競技大賽" />
-		<string id="AOgtKEna02" text="每個季節，各王國都會在首都為自己的封臣領主舉辦一場一對一競技大賽。所有王國都在同一天舉辦；玩家只能參加自己所屬王國的競技大賽。年度競技大賽會取代其所在季節的王國競技大賽。[ 預設：啟用 ]" />
+		<string id="AOgtKEna02" text="每隔幾個季節，各王國都會在首都為自己的封臣領主舉辦一場一對一競技大賽。所有王國都在同一天舉辦；玩家只能參加自己所屬王國的競技大賽。年度競技大賽會取代其所在季節的王國競技大賽。[ 預設：啟用 ]" />
 		<string id="AOgtSeas01" text="年度競技大賽季節" />
 		<string id="AOgtSeas02" text="一年之中舉辦年度競技大賽的季節。[ 預設：春季 ]" />
 		<string id="AOgtGDay01" text="年度競技大賽在季節中的日期" />
-		<string id="AOgtGDay02" text="年度競技大賽在該季節的第幾天開幕。[ 預設：11 ]" />
+		<string id="AOgtGDay02" text="年度競技大賽在該季節的第幾天開幕。快速模式的季節較短，日期會隨之換算：第 11 天會變成 6 天中的第 3 天。[ 預設：11 ]" />
 		<string id="AOgtKDay01" text="王國競技大賽在季節中的日期" />
-		<string id="AOgtKDay02" text="王國競技大賽在該季節的第幾天開幕。[ 預設：11 ]" />
+		<string id="AOgtKDay02" text="王國競技大賽在該季節的第幾天開幕。快速模式的季節較短，日期會隨之換算：第 11 天會變成 6 天中的第 3 天。[ 預設：11 ]" />
 		<string id="AOgtAnnD01" text="提前公告天數" />
 		<string id="AOgtAnnD02" text="競技大賽在開幕前幾天公告並出現在主辦城鎮。開幕之前無法參加或觀賽。[ 預設：7 ]" />
 		<string id="AOgtDura01" text="持續天數" />
@@ -428,19 +428,22 @@
 		<string id="AOgtKPct02" text="王國競技大賽的金幣、聲望與影響力獎勵，以年度競技大賽數值的百分比計算。[ 預設：40 ]" />
 		<string id="AOgtMenuG1" text="來自卡拉迪亞各地的競技場排行榜冠軍已齊聚{TOWN}，參加年度競技大賽。優勝者將獲頒「{TOURNAMENT_PRIZE}」，以及與這場盛事相稱的金幣、聲望與影響力。" />
 		<string id="AOgtMenuK1" text="{KINGDOM}最出色的鬥士已齊聚{TOWN}，參加王國的季節競技大賽。優勝者將獲頒「{TOURNAMENT_PRIZE}」，以及與這場盛事相稱的金幣、聲望與影響力。" />
+		<string id="AOR_q7TzM3k" text="{KINGDOM}最出色的鬥士已齊聚{TOWN}，參加王國的每年例行競技大賽。優勝者將獲頒「{TOURNAMENT_PRIZE}」，以及與這場盛事相稱的金幣、聲望與影響力。" />
 		<string id="AOgtAnn001" text="卡拉迪亞年度競技大賽將在{TOWN}舉行{?DAYS}，{DAYS} {?DAYS.PLURAL_FORM}天{?}天{\?}後開幕{?}{\?}。競技場排行榜上最出色的鬥士已受到召集。" />
 		<string id="AOgtAnn002" text="{KINGDOM}將在{TOWN}舉辦季節競技大賽{?DAYS}，{DAYS} {?DAYS.PLURAL_FORM}天{?}天{\?}後開幕{?}{\?}。" />
+		<string id="AOR_Vb2xR9f" text="{KINGDOM}將在{TOWN}舉辦每年例行競技大賽{?DAYS}，{DAYS} {?DAYS.PLURAL_FORM}天{?}天{\?}後開幕{?}{\?}。" />
 		<string id="AOgtLock01" text="年度競技大賽將在 {DAYS} {?DAYS.PLURAL_FORM}天{?}天{\?}後開始。各路冠軍仍在陸續抵達。" />
 		<string id="AOgtLock02" text="王國競技大賽將在 {DAYS} {?DAYS.PLURAL_FORM}天{?}天{\?}後開始。參賽者仍在陸續抵達。" />
 		<string id="AOgtLock03" text="只有{KINGDOM}的封臣領主才能參加這場競技大賽。" />
 		<string id="AOgtWin001" text="{WINNER}在{TOWN}贏得了{KINGDOM}的季節競技大賽。" />
+		<string id="AOR_h5LdW8c" text="{WINNER}在{TOWN}贏得了{KINGDOM}的每年例行競技大賽。" />
 		<string id="AOgtWin002" text="{WINNER}在{TOWN}贏得了卡拉迪亞年度競技大賽！" />
 		<string id="AOgtPopA01" text="公告時顯示地圖通知" />
 		<string id="AOgtPopA02" text="當年度競技大賽或玩家可參加的王國競技大賽公告時，顯示地圖通知。點擊可查看詳情並跳轉至主辦城鎮。[ 預設：啟用 ]" />
 		<string id="AOgtPopR01" text="結果揭曉時顯示地圖通知" />
 		<string id="AOgtPopR02" text="當年度競技大賽或玩家可參加的王國競技大賽結束時，顯示公布優勝者的地圖通知。[ 預設：啟用 ]" />
 		<string id="AOgtKInt01" text="王國競技大賽間隔（季）" />
-		<string id="AOgtKInt02" text="王國競技大賽之間相隔幾個季節。無法整除 4 的數值會讓競技大賽在各季節間輪替。當王國競技大賽恰逢年度競技大賽的季節時，由年度競技大賽取代。[ 預設：3 ]" />
+		<string id="AOgtKInt02" text="王國競技大賽之間相隔幾個季節。設為 4 或 8 時，分別為每年或每兩年舉辦一次，與年度競技大賽相隔半年。設為 3、5、6 或 7 時，舉辦的季節每次都會改變。當王國競技大賽恰逢年度競技大賽的季節時，由年度競技大賽取代。在一年只有 24 天的快速模式中，則改為每個王國每年舉辦一次競技大賽，與年度競技大賽相隔半年；數值大於 4 時，每兩年才舉辦一次。[ 預設：3 ]" />
 		<string id="sotK7sewA" text="就在附近" />
 		<string id="J5jTiUvt8" text="離這裡不算遠" />
 		<string id="ULKHRKsSV" text="離這裡有點遠" />
@@ -450,18 +453,23 @@
 		<string id="AOgtNtf002" text="{KINGDOM}競技大賽" />
 		<string id="AOgtNtf001" text="卡拉迪亞年度競技大賽" />
 		<string id="AOgtNtf013" text="{CLAN}家族的{WINNER}贏得了在{TOWN}舉行的{KINGDOM}季節競技大賽，獲得「{PRIZE}」以及 {GOLD}{GOLD_ICON}、{RENOWN} 點聲望和 {INFLUENCE} 點影響力。" />
+		<string id="AOR_Y4nPj6s" text="{CLAN}家族的{WINNER}贏得了在{TOWN}舉行的{KINGDOM}每年例行競技大賽，獲得「{PRIZE}」以及 {GOLD}{GOLD_ICON}、{RENOWN} 點聲望和 {INFLUENCE} 點影響力。" />
 		<string id="AOgtNtf012" text="{CLAN}家族的{WINNER}力壓卡拉迪亞最出色的鬥士，贏得了在{TOWN}舉行的年度競技大賽，獲得「{PRIZE}」以及 {GOLD}{GOLD_ICON}、{RENOWN} 點聲望和 {INFLUENCE} 點影響力。" />
 		<string id="AOgtNtf009" text="{KINGDOM}的封臣領主已受召前往{TOWN}，參加王國的季節競技大賽。競技大賽將在 {DAYS} {?DAYS.PLURAL_FORM}天{?}天{\?}後開幕，並持續開放 {DURATION} {?DURATION.PLURAL_FORM}天{?}天{\?}。優勝者將獲頒「{PRIZE}」。" />
+		<string id="AOR_c9GkX2t" text="{KINGDOM}的封臣領主已受召前往{TOWN}，參加王國的每年例行競技大賽。競技大賽將在 {DAYS} {?DAYS.PLURAL_FORM}天{?}天{\?}後開幕，並持續開放 {DURATION} {?DURATION.PLURAL_FORM}天{?}天{\?}。優勝者將獲頒「{PRIZE}」。" />
 		<string id="AOgtNtf007" text="來自卡拉迪亞各地的競技場排行榜冠軍已受召前往{TOWN}。年度競技大賽將在 {DAYS} {?DAYS.PLURAL_FORM}天{?}天{\?}後開幕，並持續開放 {DURATION} {?DURATION.PLURAL_FORM}天{?}天{\?}。優勝者將獲頒「{PRIZE}」。" />
 		<string id="AOgtNtf010" text="{KINGDOM}的季節競技大賽正在{TOWN}舉行，還會開放 {DAYS} {?DAYS.PLURAL_FORM}天{?}天{\?}。優勝者將獲頒「{PRIZE}」。" />
+		<string id="AOR_m3QwB7z" text="{KINGDOM}的每年例行競技大賽正在{TOWN}舉行，還會開放 {DAYS} {?DAYS.PLURAL_FORM}天{?}天{\?}。優勝者將獲頒「{PRIZE}」。" />
 		<string id="AOgtNtf008" text="年度競技大賽正在{TOWN}舉行，還會開放 {DAYS} {?DAYS.PLURAL_FORM}天{?}天{\?}。優勝者將獲頒「{PRIZE}」。" />
 		<string id="AOgtNtf011" text="在{TOWN}舉行的競技大賽已經落幕。" />
 		<string id="AOgtNtf005" text="於{TOWN}公告" />
 		<string id="AOgtNtf006" text="{WINNER}在{TOWN}奪冠" />
 		<string id="AOR_m3XpR8d" text="這位英雄尚未上場，排在第 {QUEUE_NUMBER} 位等候進入競技場。" />
 		<string id="AOgtWon002" text="你在決賽中擊敗{TOURNAMENT_FINAL_OPPONENT}，贏得了{KINGDOM}的季節競技大賽。" />
+		<string id="AOR_T8vHs4n" text="你在決賽中擊敗{TOURNAMENT_FINAL_OPPONENT}，贏得了{KINGDOM}的每年例行競技大賽。" />
 		<string id="AOgtWon001" text="你在決賽中擊敗{TOURNAMENT_FINAL_OPPONENT}，贏得了卡拉迪亞年度競技大賽。" />
 		<string id="AOgtTitle002" text="{KINGDOM}季節競技大賽" />
+		<string id="AOR_J6rCe5y" text="{KINGDOM}每年例行競技大賽" />
 		<string id="AOgtTitle001" text="卡拉迪亞年度競技大賽" />
 		<string id="AOgtNtf015" text="關閉" />
 		<string id="AOgtNtf014" text="顯示於地圖上" />

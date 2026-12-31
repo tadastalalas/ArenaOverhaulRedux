@@ -43,7 +43,7 @@
 		<string id="WRO1rFtQm" text="Vou lutar com o equipamento padrão." />
 		<string id="uLNYivCXl" text="Claro. Mas gostaria de pegar um novo conjunto de armas." />
 		<string id="zvb5PZ5OA" text="No momento, há torneios acontecendo em {TOURNAMENTS} {?TOURNAMENTS.PLURAL_FORM}cidades{?}cidade{\?}.{?SHOW_PAGES} Página {PAGE} de {PAGES}.{?}{\?}{NEW_LINE}{NEW_LINE}{TORNAMENT_LIST.START}{?TORNAMENT_LIST.IS_PLURAL}{NEW_LINE}{NEW_LINE}{?}{\?}{TORNAMENT_LIST.END}" />
-		<string id="UOpsoG57t" text="{NAME}{NEW_LINE}    [{TYPE} de nível {TIER}, no valor de {GOLD} {GOLD_ICON}]" />
+		<string id="UOpsoG57t" text="{NAME}{NEW_LINE}    [{TYPE} de categoria {TIER}, no valor de {GOLD} {GOLD_ICON}]" />
 		<string id="AOtlEntry1" text="{INDEX}. {TOWN_LINK} [{DISTANCE_ESTIMATE}, {TAG}]{NEW_LINE}    Começou há {TOURNAMENT_AGE} {?TOURNAMENT_AGE.PLURAL_FORM}dias{?}dia{\?}.{NEW_LINE}    Prêmio: {ITEM_PRIZE}{?GOLD_PRIZES_ENABLED}{NEW_LINE}    Ouro: {GOLD_PRIZE}{GOLD_ICON}{?}{\?}" />
 		<string id="AOtlTag000" text="recém-iniciado" />
 		<string id="AOtlTag001" text="ainda dá tempo" />
@@ -183,7 +183,7 @@
 		<string id="aBVrVSioz" text="Aditivo" />
 		<string id="TY9SqFLBs" text="Multiplicativo" />
 		<string id="Hf3fpLNlh" text="Nunca" />
-		<string id="JHsRs730T" text="Quando o nível do prêmio puder ser melhorado" />
+		<string id="JHsRs730T" text="Quando a categoria do prêmio puder ser melhorada" />
 		<string id="oVADnv9sb" text="Quando as chances de um prêmio melhor aumentarem" />
 		<string id="MwOn3n7yC" text="Quando a situação mudar" />
 		<string id="z6lpZ65aK" text="Roupas de treino" />
@@ -247,7 +247,7 @@
 		<string id="aPjrww0Yz" text="Prêmio por derrotar pelo menos 35 lutadores no Treino da Arena Ampliado. Padrão = 300." />
 		<string id="aUEgf6bh5" text="Define como o último lutador de pé no Treino da Arena Ampliado deve ser recompensado. Normal - com um prêmio especial. Aditivo - com um prêmio especial mais qualquer recompensa por bravura conquistada. Multiplicativo - com um prêmio especial para cada classe de bravura conquistada acima da classe I. Padrão: [Aditivo]." />
 		<string id="FP34ZZ1b0" text="Prêmio base por ser o último lutador de pé no Treino da Arena Ampliado. Padrão = 500." />
-		<string id="YyniNTgz5" text="Somente heróis e tropas de nível 3 ou superior podem entrar no Treino da Arena Ampliado. Quando esta opção está ativada, as tropas de nível inferior ganham alguma experiência quando seus camaradas acertam golpes e derrubam oponentes na arena." />
+		<string id="YyniNTgz5" text="Somente heróis e tropas de categoria 3 ou superior podem entrar no Treino da Arena Ampliado. Quando esta opção está ativada, as tropas de categoria inferior ganham alguma experiência quando seus camaradas acertam golpes e derrubam oponentes na arena." />
 		<string id="hTHzr3Q9U" text="Taxa de ganho de experiência nas lutas do Treino da Arena Ampliado. Nativo = 6%. Padrão = 33.3%." />
 		<string id="8wUeKx5yg" text="Ativar treino de aparar" />
 		<string id="a7I7iKCIg" text="Quando esta opção está ativada, o modo Treino de Aparar fica disponível na arena. Nativo: desativado. Padrão: ativado." />
@@ -283,7 +283,7 @@
 		<string id="Nhslz7s3n" text="Prêmio para a sua equipe por derrotar pelo menos 135 lutadores no Treino da Arena em Equipe. Padrão = 800." />
 		<string id="Hmb8Ldjuq" text="Define como a última equipe de pé no Treino da Arena em Equipe deve ser recompensada. Normal - com um prêmio especial. Aditivo - com um prêmio especial mais qualquer recompensa por bravura conquistada. Multiplicativo - com um prêmio especial para cada classe de bravura conquistada acima da classe I. Padrão: [Aditivo]." />
 		<string id="QItzcF4LK" text="Prêmio base por ser a última equipe de pé no Treino da Arena em Equipe. Padrão = 1000." />
-		<string id="Qcap6qw2T" text="Somente heróis e tropas de nível 3 ou superior podem entrar no Treino da Arena em Equipe. Quando esta opção está ativada, as tropas de nível inferior ganham alguma experiência quando seus camaradas acertam golpes e derrubam oponentes na arena." />
+		<string id="Qcap6qw2T" text="Somente heróis e tropas de categoria 3 ou superior podem entrar no Treino da Arena em Equipe. Quando esta opção está ativada, as tropas de categoria inferior ganham alguma experiência quando seus camaradas acertam golpes e derrubam oponentes na arena." />
 		<string id="J0Okfl8Ey" text="Taxa de ganho de experiência nas lutas do Treino da Arena em Equipe. Nativo = 6%. Padrão = 33.3%." />
 		<string id="qLyrVIJoy" text="Índice de cor da equipe 1 da IA" />
 		<string id="KSjkzF8uD" text="Índice de cor da equipe 2 da IA" />
@@ -304,7 +304,7 @@
 		<string id="fH4Ev0UoC" text="Ativar escalonamento dos prêmios" />
 		<string id="1THMacQwa" text="Quando esta opção está ativada, os prêmios dos torneios aumentam de acordo com o renome do jogador. Um pouco fora do convencional, mas ajuda a manter os torneios úteis no meio e no fim do jogo. Nativo: desativado. Padrão: ativado." />
 		<string id="lu9G6m85v" text="Ativar prêmios de alta qualidade" />
-		<string id="EQs8Z1eOO" text="Quando esta opção está ativada, versões de alta qualidade dos itens (obra-prima, nobre etc.) podem ser concedidas como prêmios de torneio. Nativo: desativado. Padrão: ativado." />
+		<string id="EQs8Z1eOO" text="Quando esta opção está ativada, versões de alta qualidade dos itens (magistrais, nobres etc.) podem ser concedidas como prêmios de torneio. Nativo: desativado. Padrão: ativado." />
 		<string id="ZFv8WXbGE" text="Prêmios de elite restritos à cultura" />
 		<string id="ffwi4bAIs" text="Define se e quando os prêmios de elite dos torneios devem ser limitados à cultura do assentamento anfitrião, da mesma forma que os prêmios básicos. Nativo: [Nunca]. Padrão: [Sempre, exceto montarias únicas]." />
 		<string id="DyNe9qH4v" text="Recompensa por rodada vencida" />
@@ -314,7 +314,7 @@
 		<string id="1AR1Jq493" text="Recompensa de renome por heróis derrotados" />
 		<string id="Fbt8Iewl4" text="Sempre que um participante do torneio derruba um herói com renome comparável ou superior, ou com um histórico geral de vitórias em torneios melhor, ele recebe a quantidade de renome especificada. Não pode ultrapassar o dobro da recompensa de renome do campeão ao longo do torneio. Nativo = 0. Padrão = 1." />
 		<string id="eLKi8Ptgm" text="Recompensa de influência para o campeão" />
-		<string id="uYmFPwO8z" text="Quantidade de influência que o campeão do torneio recebe, caso seja um lorde nobre de algum reino. Nativo = 1. Padrão = 10." />
+		<string id="uYmFPwO8z" text="Quantidade de influência que o campeão do torneio recebe, caso seja um senhor nobre de algum reino. Nativo = 1. Padrão = 10." />
 		<string id="C5fcetmfG" text="Taxa de ganho de experiência nas lutas dos torneios. Nativo = 33%. Padrão = 66.6%." />
 		<string id="PSnYupZhT" text="Ativar torneios em equipe" />
 		<string id="qHyqXp9tK" text="Adiciona a opção de entrar e participar dos torneios como uma equipe." />
@@ -335,11 +335,11 @@
 		<string id="xRkr497KP" text="Entrar como equipe" />
 		<string id="AOthHead01" text="Organização" />
 		<string id="AOthEnabl1" text="Ativar organização de torneios" />
-		<string id="AOthEnabl2" text="Adiciona ao menu da arena a opção de organizar um torneio em uma cidade que não tenha nenhum no momento. Custa ouro e influência, proporcionais à prosperidade da cidade e ao nível e renome do clã do jogador. Padrão: ativado." />
+		<string id="AOthEnabl2" text="Adiciona ao menu da arena a opção de organizar um torneio em uma cidade que não tenha nenhum no momento. Custa ouro e influência, proporcionais à prosperidade da cidade e à categoria e ao renome do clã do jogador. Padrão: ativado." />
 		<string id="AOthGold01" text="Custo base em ouro" />
 		<string id="AOthGold02" text="Quantidade base de ouro necessária para organizar um torneio, antes do ajuste. Padrão = 2000." />
 		<string id="AOthInfl01" text="Custo base em influência" />
-		<string id="AOthInfl02" text="Quantidade base de influência necessária para organizar um torneio, antes do ajuste pelo nível do clã. Padrão = 20." />
+		<string id="AOthInfl02" text="Quantidade base de influência necessária para organizar um torneio, antes do ajuste pela categoria do clã. Padrão = 20." />
 		<string id="AOthCool01" text="Tempo de espera em dias" />
 		<string id="AOthCool02" text="Dias que devem se passar antes que o jogador possa organizar outro torneio na mesma cidade. Padrão = 7." />
 		<string id="AOthAffi01" text="Exigir vínculo com a cidade" />
@@ -355,7 +355,7 @@
 		<string id="AOthConf02" text="Organizar um torneio" />
 		<string id="AOtiHead01" text="Ferimentos" />
 		<string id="AOtiEnabl1" text="Ativar ferimentos em torneios" />
-		<string id="AOtiEnabl2" text="Quando esta opção está ativada, todo herói nocauteado em uma luta de torneio - seja o jogador, um companheiro ou um lorde - perde pontos de vida e leva esse ferimento de volta para o mapa da campanha. Nativo: desativado. Padrão: ativado." />
+		<string id="AOtiEnabl2" text="Quando esta opção está ativada, todo herói nocauteado em uma luta de torneio - seja o jogador, um companheiro ou um senhor - perde pontos de vida e leva esse ferimento de volta para o mapa da campanha. Nativo: desativado. Padrão: ativado." />
 		<string id="AOtiLoss01" text="Pontos de vida perdidos por nocaute" />
 		<string id="AOtiLoss02" text="Porcentagem dos pontos de vida máximos que um herói perde ao ser nocauteado em uma luta de torneio. Os pontos de vida nunca caem abaixo de 1. Padrão = 30%." />
 		<string id="AOtiMsg001" text="Você sofreu um nocaute e perdeu {HP_LOSS} pontos de vida." />
@@ -399,15 +399,15 @@
 		<string id="AOgtAutm01" text="Outono" />
 		<string id="AOgtWntr01" text="Inverno" />
 		<string id="AOgtEnab01" text="Ativar o Grande Torneio anual" />
-		<string id="AOgtEnab02" text="Uma vez por ano, os lordes mais fortes da tabela de classificação da arena, de toda a Calradia, são convocados para um Grande Torneio 1 contra 1, realizado na capital do reino do lorde que lidera a classificação. Os lordes comparecem independentemente de onde estejam no mapa. Padrão: ativado." />
+		<string id="AOgtEnab02" text="Uma vez por ano, os senhores mais fortes da tabela de classificação da arena, de toda a Calradia, são convocados para um Grande Torneio 1 contra 1, realizado na capital do reino do senhor que lidera a classificação. Os senhores comparecem independentemente de onde estejam no mapa. Padrão: ativado." />
 		<string id="AOgtKEna01" text="Ativar torneios sazonais dos reinos" />
-		<string id="AOgtKEna02" text="A cada estação, cada reino realiza em sua capital um torneio 1 contra 1 para seus próprios lordes juramentados. Todos os reinos os realizam no mesmo dia; o jogador só pode competir no torneio do seu próprio reino. O Grande Torneio substitui os torneios dos reinos na estação em que ocorre. Padrão: ativado." />
+		<string id="AOgtKEna02" text="A cada poucas estações, cada reino realiza em sua capital um torneio 1 contra 1 para seus próprios senhores juramentados. Todos os reinos os realizam no mesmo dia; o jogador só pode competir no torneio do seu próprio reino. O Grande Torneio substitui os torneios dos reinos na estação em que ocorre. Padrão: ativado." />
 		<string id="AOgtSeas01" text="Estação do Grande Torneio" />
 		<string id="AOgtSeas02" text="Estação do ano em que o Grande Torneio é realizado. Padrão: Primavera." />
 		<string id="AOgtGDay01" text="Dia da estação do Grande Torneio" />
-		<string id="AOgtGDay02" text="Dia da estação em que o Grande Torneio começa. Padrão = 11." />
+		<string id="AOgtGDay02" text="Dia da estação em que o Grande Torneio começa. No Modo Rápido, as estações são mais curtas e o dia é ajustado a elas: o dia 11 vira o dia 3 de 6. Padrão = 11." />
 		<string id="AOgtKDay01" text="Dia da estação dos torneios dos reinos" />
-		<string id="AOgtKDay02" text="Dia da estação em que os torneios dos reinos começam. Padrão = 11." />
+		<string id="AOgtKDay02" text="Dia da estação em que os torneios dos reinos começam. No Modo Rápido, as estações são mais curtas e o dia é ajustado a elas: o dia 11 vira o dia 3 de 6. Padrão = 11." />
 		<string id="AOgtAnnD01" text="Antecedência do anúncio em dias" />
 		<string id="AOgtAnnD02" text="Com quantos dias de antecedência o torneio é anunciado e aparece na cidade anfitriã. Participar e assistir ficam bloqueados até a abertura. Padrão = 7." />
 		<string id="AOgtDura01" text="Duração em dias" />
@@ -428,19 +428,22 @@
 		<string id="AOgtKPct02" text="Ouro, renome e influência de um torneio do reino, como porcentagem dos valores do Grande Torneio. Padrão = 40." />
 		<string id="AOgtMenuG1" text="Os campeões da tabela de classificação da arena, vindos de toda a Calradia, reuniram-se em {TOWN} para o Grande Torneio. O vencedor receberá &quot;{TOURNAMENT_PRIZE}&quot;, além de ouro, renome e influência à altura da ocasião." />
 		<string id="AOgtMenuK1" text="Os melhores lutadores de {KINGDOM} reuniram-se em {TOWN} para o torneio sazonal do reino. O vencedor receberá &quot;{TOURNAMENT_PRIZE}&quot;, além de ouro, renome e influência à altura da ocasião." />
+		<string id="AOR_q7TzM3k" text="Os melhores lutadores de {KINGDOM} reuniram-se em {TOWN} para o torneio anual do reino. O vencedor receberá &quot;{TOURNAMENT_PRIZE}&quot;, além de ouro, renome e influência à altura da ocasião." />
 		<string id="AOgtAnn001" text="O Grande Torneio de Calradia será realizado em {TOWN}{?DAYS}, com início em {DAYS} {?DAYS.PLURAL_FORM}dias{?}dia{\?}{?}{\?}. Os melhores lutadores da tabela de classificação da arena foram convocados." />
 		<string id="AOgtAnn002" text="{KINGDOM} realizará seu torneio sazonal em {TOWN}{?DAYS}, com início em {DAYS} {?DAYS.PLURAL_FORM}dias{?}dia{\?}{?}{\?}." />
+		<string id="AOR_Vb2xR9f" text="{KINGDOM} realizará seu torneio anual em {TOWN}{?DAYS}, com início em {DAYS} {?DAYS.PLURAL_FORM}dias{?}dia{\?}{?}{\?}." />
 		<string id="AOgtLock01" text="O Grande Torneio começa em {DAYS} {?DAYS.PLURAL_FORM}dias{?}dia{\?}. Os campeões ainda estão chegando." />
 		<string id="AOgtLock02" text="O torneio do reino começa em {DAYS} {?DAYS.PLURAL_FORM}dias{?}dia{\?}. Os competidores ainda estão chegando." />
-		<string id="AOgtLock03" text="Somente lordes juramentados de {KINGDOM} podem competir neste torneio." />
+		<string id="AOgtLock03" text="Somente senhores juramentados de {KINGDOM} podem competir neste torneio." />
 		<string id="AOgtWin001" text="{WINNER} venceu o torneio sazonal de {KINGDOM} em {TOWN}." />
+		<string id="AOR_h5LdW8c" text="{WINNER} venceu o torneio anual de {KINGDOM} em {TOWN}." />
 		<string id="AOgtWin002" text="{WINNER} venceu o Grande Torneio de Calradia em {TOWN}!" />
 		<string id="AOgtPopA01" text="Aviso no mapa ao anunciar" />
 		<string id="AOgtPopA02" text="Mostra uma notificação no mapa quando o Grande Torneio, ou um torneio do reino em que o jogador possa competir, é anunciado. Clique nela para ver os detalhes e ir até a cidade anfitriã. Padrão: ativado." />
 		<string id="AOgtPopR01" text="Aviso no mapa com o resultado" />
 		<string id="AOgtPopR02" text="Mostra uma notificação no mapa com o nome do vencedor quando o Grande Torneio, ou um torneio do reino em que o jogador possa competir, termina. Padrão: ativado." />
 		<string id="AOgtKInt01" text="Intervalo dos torneios dos reinos em estações" />
-		<string id="AOgtKInt02" text="Quantas estações se passam entre os torneios dos reinos. Valores que não dividem 4 fazem os torneios percorrerem as estações em rodízio. Quando um torneio do reino cai na estação do Grande Torneio, o Grande Torneio o substitui. Padrão = 3." />
+		<string id="AOgtKInt02" text="Quantas estações se passam entre os torneios dos reinos. Com 4 ou 8, eles são realizados uma vez por ano ou a cada dois anos, a meio ano de distância do Grande Torneio. Com 3, 5, 6 ou 7, a estação muda de um torneio para o outro. Quando um torneio do reino cai na estação do Grande Torneio, o Grande Torneio o substitui. No Modo Rápido, em que um ano tem apenas 24 dias, cada reino realiza, em vez disso, um torneio por ano, a meio ano de distância do Grande Torneio; com um valor acima de 4, apenas a cada dois anos. Padrão = 3." />
 		<string id="sotK7sewA" text="perto" />
 		<string id="J5jTiUvt8" text="razoavelmente perto daqui" />
 		<string id="ULKHRKsSV" text="razoavelmente longe daqui" />
@@ -450,18 +453,23 @@
 		<string id="AOgtNtf002" text="Torneio de {KINGDOM}" />
 		<string id="AOgtNtf001" text="O Grande Torneio de Calradia" />
 		<string id="AOgtNtf013" text="{WINNER}, do clã {CLAN}, venceu o torneio sazonal de {KINGDOM} realizado em {TOWN} e levou &quot;{PRIZE}&quot;, além de {GOLD}{GOLD_ICON}, {RENOWN} de renome e {INFLUENCE} de influência." />
+		<string id="AOR_Y4nPj6s" text="{WINNER}, do clã {CLAN}, venceu o torneio anual de {KINGDOM} realizado em {TOWN} e levou &quot;{PRIZE}&quot;, além de {GOLD}{GOLD_ICON}, {RENOWN} de renome e {INFLUENCE} de influência." />
 		<string id="AOgtNtf012" text="{WINNER}, do clã {CLAN}, triunfou sobre os melhores lutadores de Calradia e venceu o Grande Torneio realizado em {TOWN}, levando &quot;{PRIZE}&quot;, além de {GOLD}{GOLD_ICON}, {RENOWN} de renome e {INFLUENCE} de influência." />
-		<string id="AOgtNtf009" text="Os lordes juramentados de {KINGDOM} foram convocados a {TOWN} para o torneio sazonal do reino. Ele começa em {DAYS} {?DAYS.PLURAL_FORM}dias{?}dia{\?} e ficará aberto por {DURATION} {?DURATION.PLURAL_FORM}dias{?}dia{\?}. O vencedor receberá &quot;{PRIZE}&quot;." />
+		<string id="AOgtNtf009" text="Os senhores juramentados de {KINGDOM} foram convocados a {TOWN} para o torneio sazonal do reino. Ele começa em {DAYS} {?DAYS.PLURAL_FORM}dias{?}dia{\?} e ficará aberto por {DURATION} {?DURATION.PLURAL_FORM}dias{?}dia{\?}. O vencedor receberá &quot;{PRIZE}&quot;." />
+		<string id="AOR_c9GkX2t" text="Os senhores juramentados de {KINGDOM} foram convocados a {TOWN} para o torneio anual do reino. Ele começa em {DAYS} {?DAYS.PLURAL_FORM}dias{?}dia{\?} e ficará aberto por {DURATION} {?DURATION.PLURAL_FORM}dias{?}dia{\?}. O vencedor receberá &quot;{PRIZE}&quot;." />
 		<string id="AOgtNtf007" text="Os campeões da tabela de classificação da arena, de toda a Calradia, foram convocados a {TOWN}. O Grande Torneio começa em {DAYS} {?DAYS.PLURAL_FORM}dias{?}dia{\?} e ficará aberto por {DURATION} {?DURATION.PLURAL_FORM}dias{?}dia{\?}. O vencedor receberá &quot;{PRIZE}&quot;." />
 		<string id="AOgtNtf010" text="O torneio sazonal de {KINGDOM} está em andamento em {TOWN} e ficará aberto por mais {DAYS} {?DAYS.PLURAL_FORM}dias{?}dia{\?}. O vencedor receberá &quot;{PRIZE}&quot;." />
+		<string id="AOR_m3QwB7z" text="O torneio anual de {KINGDOM} está em andamento em {TOWN} e ficará aberto por mais {DAYS} {?DAYS.PLURAL_FORM}dias{?}dia{\?}. O vencedor receberá &quot;{PRIZE}&quot;." />
 		<string id="AOgtNtf008" text="O Grande Torneio está em andamento em {TOWN} e ficará aberto por mais {DAYS} {?DAYS.PLURAL_FORM}dias{?}dia{\?}. O vencedor receberá &quot;{PRIZE}&quot;." />
 		<string id="AOgtNtf011" text="O torneio realizado em {TOWN} foi encerrado." />
 		<string id="AOgtNtf005" text="Anunciado em {TOWN}" />
 		<string id="AOgtNtf006" text="{WINNER} triunfou em {TOWN}" />
 		<string id="AOR_m3XpR8d" text="Este herói ainda não entrou na luta e ocupa a posição {QUEUE_NUMBER} na fila para entrar na arena." />
 		<string id="AOgtWon002" text="Você vence o torneio sazonal de {KINGDOM} ao derrotar {TOURNAMENT_FINAL_OPPONENT} na rodada final." />
+		<string id="AOR_T8vHs4n" text="Você vence o torneio anual de {KINGDOM} ao derrotar {TOURNAMENT_FINAL_OPPONENT} na rodada final." />
 		<string id="AOgtWon001" text="Você vence o Grande Torneio de Calradia ao derrotar {TOURNAMENT_FINAL_OPPONENT} na rodada final." />
 		<string id="AOgtTitle002" text="Torneio sazonal de {KINGDOM}" />
+		<string id="AOR_J6rCe5y" text="Torneio anual de {KINGDOM}" />
 		<string id="AOgtTitle001" text="Grande Torneio de Calradia" />
 		<string id="AOgtNtf015" text="Fechar" />
 		<string id="AOgtNtf014" text="Mostrar no mapa" />

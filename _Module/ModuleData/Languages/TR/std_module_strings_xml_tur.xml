@@ -72,7 +72,7 @@
 		<string id="ZMHaMWEhM" text="at" />
 		<string id="8G7OMyMbp" text="tek elli silah" />
 		<string id="XuZG0Aoio" text="çift elli silah" />
-		<string id="CqFjTkLpa" text="sırıklı silah" />
+		<string id="CqFjTkLpa" text="gönderli silah" />
 		<string id="a0BgoRSGt" text="ok" />
 		<string id="cGVcwzcts" text="arbalet oku" />
 		<string id="1w2htuOn2" text="kalkan" />
@@ -295,8 +295,8 @@
 		<string id="gQvJ8Vvsk" text="Bir turnuvanın her turunda genellikle bahse yatırılmasına izin verilen azami altın miktarı. Orijinal oyun = 150. Varsayılan = 500." />
 		<string id="qPAga7DLd" text="Rastgele bahis oranlarını etkinleştir" />
 		<string id="kGyR7NsKh" text="Bu seçenek etkinleştirildiğinde bahis oranları bir miktar rastgele belirlenir, ancak yine de büyük ölçüde oyuncunun başarı tahminine dayanır. Orijinal oyun: devre dışı. Varsayılan: etkin." />
-		<string id="hARcKe6Jt" text="İleri gelenlerin katılımına izin ver" />
-		<string id="YqIOYTV0P" text="Yerleşimlerin ileri gelenlerinin turnuvalara katılmasına izin verir. Turnuva zırhı modlarıyla birlikte kullanılması önerilir. Orijinal oyun: devre dışı. Varsayılan: etkin." />
+		<string id="hARcKe6Jt" text="Eşrafın katılımına izin ver" />
+		<string id="YqIOYTV0P" text="Yerleşim eşrafının turnuvalara katılmasına izin verir. Turnuva zırhı modlarıyla birlikte kullanılması önerilir. Orijinal oyun: devre dışı. Varsayılan: etkin." />
 		<string id="cCAOeRdmt" text="Ödülü yeniden belirleme koşulu" />
 		<string id="CDGmDeYii" text="Turnuva ödüllerinin yeniden belirlenip belirlenmeyeceğini ve ne zaman belirleneceğini ayarlar. Normalde ödüller, oyuncu turnuvaya katıldığında, turnuva oluşturulduğundan beri katılan soylu sayısı değişmişse yeniden belirlenir (ödül kalitesini etkiler). Orijinal oyun: [Durum değiştiğinde]. Varsayılan: [Asla]." />
 		<string id="IfsaDqygk" text="Altın ödüllerini etkinleştir" />
@@ -304,7 +304,7 @@
 		<string id="fH4Ev0UoC" text="Ödül ölçeklendirmesini etkinleştir" />
 		<string id="1THMacQwa" text="Bu seçenek etkinleştirildiğinde turnuva ödülleri oyuncunun namına göre ölçeklenir. Biraz alışılmadık bir yöntem, ama turnuvaların oyunun ortasında ve sonlarında da işe yarar kalmasını sağlar. Orijinal oyun: devre dışı. Varsayılan: etkin." />
 		<string id="lu9G6m85v" text="Yüksek kaliteli ödülleri etkinleştir" />
-		<string id="EQs8Z1eOO" text="Bu seçenek etkinleştirildiğinde eşyaların yüksek kaliteli sürümleri (usta işi, lordlara layık vb.) turnuva ödülü olarak verilebilir. Orijinal oyun: devre dışı. Varsayılan: etkin." />
+		<string id="EQs8Z1eOO" text="Bu seçenek etkinleştirildiğinde eşyaların yüksek kaliteli sürümleri (usta işi, asil vb.) turnuva ödülü olarak verilebilir. Orijinal oyun: devre dışı. Varsayılan: etkin." />
 		<string id="ZFv8WXbGE" text="Kültüre göre kısıtlı seçkin ödüller" />
 		<string id="ffwi4bAIs" text="Seçkin turnuva ödüllerinin, temel ödüllerde olduğu gibi, ev sahibi yerleşimin kültürüne uyacak şekilde sınırlandırılıp sınırlandırılmayacağını ve ne zaman sınırlandırılacağını belirler. Orijinal oyun: [Asla]. Varsayılan: [Her zaman, eşsiz binekler hariç]." />
 		<string id="DyNe9qH4v" text="Kazanılan tur ödülü" />
@@ -389,7 +389,7 @@
 		<string id="6SD77Zo1C" text="Yok" />
 		<string id="7OL4eTdan" text="Tek elli silahlar" />
 		<string id="rvCVOGi0s" text="Çift elli silahlar" />
-		<string id="bDnJRrfRH" text="Sırıklı silahlar" />
+		<string id="bDnJRrfRH" text="Gönderli silahlar" />
 		<string id="KZt7cDhKn" text="Yaylar" />
 		<string id="s0JLnYAxx" text="Arbaletler" />
 		<string id="CvVDmEhou" text="Fırlatma silahları" />
@@ -401,13 +401,13 @@
 		<string id="AOgtEnab01" text="Yıllık Büyük Turnuva'yı etkinleştir" />
 		<string id="AOgtEnab02" text="Yılda bir kez, Calradia'nın dört bir yanından arena lider tablosunun en güçlü lordları, tablonun zirvesindeki lordun krallığının başkentinde düzenlenen 1'e 1 Büyük Turnuva'ya çağrılır. Lordlar haritada nerede olurlarsa olsunlar katılır. Varsayılan: etkin." />
 		<string id="AOgtKEna01" text="Mevsimlik krallık turnuvalarını etkinleştir" />
-		<string id="AOgtKEna02" text="Her mevsim her krallık, kendi yeminli lordları için başkentinde 1'e 1 bir turnuva düzenler. Bütün krallıklar turnuvalarını aynı gün düzenler; oyuncu yalnızca kendi krallığının turnuvasında yarışabilir. Büyük Turnuva, düzenlendiği mevsimin krallık turnuvalarının yerini alır. Varsayılan: etkin." />
+		<string id="AOgtKEna02" text="Birkaç mevsimde bir her krallık, kendi yeminli lordları için başkentinde 1'e 1 bir turnuva düzenler. Bütün krallıklar turnuvalarını aynı gün düzenler; oyuncu yalnızca kendi krallığının turnuvasında yarışabilir. Büyük Turnuva, düzenlendiği mevsimin krallık turnuvalarının yerini alır. Varsayılan: etkin." />
 		<string id="AOgtSeas01" text="Büyük Turnuva mevsimi" />
 		<string id="AOgtSeas02" text="Büyük Turnuva'nın düzenlendiği mevsim. Varsayılan: İlkbahar." />
 		<string id="AOgtGDay01" text="Büyük Turnuva'nın mevsim içindeki günü" />
-		<string id="AOgtGDay02" text="Büyük Turnuva'nın açıldığı mevsim günü. Varsayılan = 11." />
+		<string id="AOgtGDay02" text="Büyük Turnuva'nın açıldığı mevsim günü. Hızlı Mod'da mevsim daha kısadır ve gün buna göre ayarlanır: 11. gün, 6 günün 3. günü olur. Varsayılan = 11." />
 		<string id="AOgtKDay01" text="Krallık turnuvalarının mevsim içindeki günü" />
-		<string id="AOgtKDay02" text="Krallık turnuvalarının açıldığı mevsim günü. Varsayılan = 11." />
+		<string id="AOgtKDay02" text="Krallık turnuvalarının açıldığı mevsim günü. Hızlı Mod'da mevsim daha kısadır ve gün buna göre ayarlanır: 11. gün, 6 günün 3. günü olur. Varsayılan = 11." />
 		<string id="AOgtAnnD01" text="Ön duyuru süresi (gün)" />
 		<string id="AOgtAnnD02" text="Turnuvanın açılıştan kaç gün önce duyurulacağını ve ev sahibi şehirde görüneceğini belirler. Açılana kadar turnuvaya katılmak ve onu izlemek mümkün değildir. Varsayılan = 7." />
 		<string id="AOgtDura01" text="Süre (gün)" />
@@ -428,19 +428,22 @@
 		<string id="AOgtKPct02" text="Bir krallık turnuvasının altın, nam ve nüfuz ödüllerinin Büyük Turnuva değerlerine göre yüzdesi. Varsayılan = 40." />
 		<string id="AOgtMenuG1" text="Calradia'nın dört bir yanından arena lider tablosunun şampiyonları Büyük Turnuva için {TOWN} şehrinde toplandı. Galibe &quot;{TOURNAMENT_PRIZE}&quot; ile birlikte bu büyük güne yaraşır altın, nam ve nüfuz verilecek." />
 		<string id="AOgtMenuK1" text="En seçkin {KINGDOM} dövüşçüleri, krallığın mevsimlik turnuvası için {TOWN} şehrinde toplandı. Galibe &quot;{TOURNAMENT_PRIZE}&quot; ile birlikte bu büyük güne yaraşır altın, nam ve nüfuz verilecek." />
+		<string id="AOR_q7TzM3k" text="En seçkin {KINGDOM} dövüşçüleri, krallığın yıllık turnuvası için {TOWN} şehrinde toplandı. Galibe &quot;{TOURNAMENT_PRIZE}&quot; ile birlikte bu büyük güne yaraşır altın, nam ve nüfuz verilecek." />
 		<string id="AOgtAnn001" text="Calradia Büyük Turnuvası{?DAYS} {DAYS} {?DAYS.PLURAL_FORM}gün{?}gün{\?} sonra başlamak üzere{?}{\?} {TOWN} şehrinde düzenlenecek. Arena lider tablosunun en iyi dövüşçüleri çağrıldı." />
 		<string id="AOgtAnn002" text="{KINGDOM}, mevsimlik turnuvasını{?DAYS} {DAYS} {?DAYS.PLURAL_FORM}gün{?}gün{\?} sonra başlamak üzere{?}{\?} {TOWN} şehrinde düzenleyecek." />
+		<string id="AOR_Vb2xR9f" text="{KINGDOM}, yıllık turnuvasını{?DAYS} {DAYS} {?DAYS.PLURAL_FORM}gün{?}gün{\?} sonra başlamak üzere{?}{\?} {TOWN} şehrinde düzenleyecek." />
 		<string id="AOgtLock01" text="Büyük Turnuva {DAYS} {?DAYS.PLURAL_FORM}gün{?}gün{\?} sonra başlıyor. Şampiyonlar hâlâ gelmekte." />
 		<string id="AOgtLock02" text="Krallık turnuvası {DAYS} {?DAYS.PLURAL_FORM}gün{?}gün{\?} sonra başlıyor. Yarışmacılar hâlâ gelmekte." />
 		<string id="AOgtLock03" text="Bu turnuvada yalnızca {KINGDOM} yeminli lordları yarışabilir." />
 		<string id="AOgtWin001" text="{WINNER}, {TOWN} şehrindeki {KINGDOM} mevsimlik turnuvasını kazandı." />
+		<string id="AOR_h5LdW8c" text="{WINNER}, {TOWN} şehrindeki {KINGDOM} yıllık turnuvasını kazandı." />
 		<string id="AOgtWin002" text="{WINNER}, {TOWN} şehrindeki Calradia Büyük Turnuvası'nı kazandı!" />
 		<string id="AOgtPopA01" text="Duyuruda harita bildirimi" />
 		<string id="AOgtPopA02" text="Büyük Turnuva veya oyuncunun yarışabileceği bir krallık turnuvası duyurulduğunda haritada bildirim gösterir. Ayrıntıları görmek ve ev sahibi şehre gitmek için bildirime tıkla. Varsayılan: etkin." />
 		<string id="AOgtPopR01" text="Sonuçlarda harita bildirimi" />
 		<string id="AOgtPopR02" text="Büyük Turnuva veya oyuncunun yarışabileceği bir krallık turnuvası sona erdiğinde kazananı bildiren bir harita bildirimi gösterir. Varsayılan: etkin." />
 		<string id="AOgtKInt01" text="Krallık turnuvası aralığı (mevsim)" />
-		<string id="AOgtKInt02" text="Krallık turnuvaları arasında kaç mevsim geçeceğini belirler. 4'ü tam bölmeyen değerlerde turnuva mevsimler arasında sırayla döner. Bir krallık turnuvası Büyük Turnuva'nın mevsimine denk gelirse Büyük Turnuva onun yerini alır. Varsayılan = 3." />
+		<string id="AOgtKInt02" text="Krallık turnuvaları arasında kaç mevsim geçeceğini belirler. 4 veya 8 değerinde turnuvalar Büyük Turnuva'dan yarım yıl arayla, yılda bir ya da iki yılda bir düzenlenir. 3, 5, 6 veya 7 değerinde mevsim bir turnuvadan diğerine değişir. Bir krallık turnuvası Büyük Turnuva'nın mevsimine denk gelirse Büyük Turnuva onun yerini alır. Bir yılın yalnızca 24 gün olduğu Hızlı Mod'da ise her krallık bunun yerine Büyük Turnuva'dan yarım yıl arayla yılda bir turnuva düzenler; 4'ten büyük değerlerde yalnızca iki yılda bir düzenler. Varsayılan = 3." />
 		<string id="sotK7sewA" text="yakında" />
 		<string id="J5jTiUvt8" text="buraya epey yakın" />
 		<string id="ULKHRKsSV" text="buradan epey uzak" />
@@ -450,18 +453,23 @@
 		<string id="AOgtNtf002" text="{KINGDOM} Turnuvası" />
 		<string id="AOgtNtf001" text="Calradia Büyük Turnuvası" />
 		<string id="AOgtNtf013" text="{CLAN} klanından {WINNER}, {TOWN} şehrinde düzenlenen {KINGDOM} mevsimlik turnuvasını kazandı ve &quot;{PRIZE}&quot; ile birlikte {GOLD}{GOLD_ICON}, {RENOWN} nam ve {INFLUENCE} nüfuz elde etti." />
+		<string id="AOR_Y4nPj6s" text="{CLAN} klanından {WINNER}, {TOWN} şehrinde düzenlenen {KINGDOM} yıllık turnuvasını kazandı ve &quot;{PRIZE}&quot; ile birlikte {GOLD}{GOLD_ICON}, {RENOWN} nam ve {INFLUENCE} nüfuz elde etti." />
 		<string id="AOgtNtf012" text="{CLAN} klanından {WINNER}, Calradia'nın en iyi dövüşçülerini alt ederek {TOWN} şehrinde düzenlenen Büyük Turnuva'yı kazandı ve &quot;{PRIZE}&quot; ile birlikte {GOLD}{GOLD_ICON}, {RENOWN} nam ve {INFLUENCE} nüfuz elde etti." />
 		<string id="AOgtNtf009" text="{KINGDOM} yeminli lordları, krallığın mevsimlik turnuvası için {TOWN} şehrine çağrıldı. Turnuva {DAYS} {?DAYS.PLURAL_FORM}gün{?}gün{\?} sonra açılacak ve {DURATION} {?DURATION.PLURAL_FORM}gün{?}gün{\?} boyunca açık kalacak. Galibe &quot;{PRIZE}&quot; verilecek." />
+		<string id="AOR_c9GkX2t" text="{KINGDOM} yeminli lordları, krallığın yıllık turnuvası için {TOWN} şehrine çağrıldı. Turnuva {DAYS} {?DAYS.PLURAL_FORM}gün{?}gün{\?} sonra açılacak ve {DURATION} {?DURATION.PLURAL_FORM}gün{?}gün{\?} boyunca açık kalacak. Galibe &quot;{PRIZE}&quot; verilecek." />
 		<string id="AOgtNtf007" text="Calradia'nın dört bir yanından arena lider tablosunun şampiyonları {TOWN} şehrine çağrıldı. Büyük Turnuva {DAYS} {?DAYS.PLURAL_FORM}gün{?}gün{\?} sonra açılacak ve {DURATION} {?DURATION.PLURAL_FORM}gün{?}gün{\?} boyunca açık kalacak. Galibe &quot;{PRIZE}&quot; verilecek." />
 		<string id="AOgtNtf010" text="{KINGDOM} mevsimlik turnuvası {TOWN} şehrinde sürüyor ve {DAYS} {?DAYS.PLURAL_FORM}gün{?}gün{\?} daha açık kalacak. Galibe &quot;{PRIZE}&quot; verilecek." />
+		<string id="AOR_m3QwB7z" text="{KINGDOM} yıllık turnuvası {TOWN} şehrinde sürüyor ve {DAYS} {?DAYS.PLURAL_FORM}gün{?}gün{\?} daha açık kalacak. Galibe &quot;{PRIZE}&quot; verilecek." />
 		<string id="AOgtNtf008" text="Büyük Turnuva {TOWN} şehrinde sürüyor ve {DAYS} {?DAYS.PLURAL_FORM}gün{?}gün{\?} daha açık kalacak. Galibe &quot;{PRIZE}&quot; verilecek." />
 		<string id="AOgtNtf011" text="{TOWN} şehrinde düzenlenen turnuva sona erdi." />
 		<string id="AOgtNtf005" text="{TOWN} şehrinde duyuruldu" />
 		<string id="AOgtNtf006" text="{WINNER}, {TOWN} şehrinde zafer kazandı" />
 		<string id="AOR_m3XpR8d" text="Bu kahraman henüz dövüşe girmedi; arenaya girmek için {QUEUE_NUMBER}. sırada bekliyor." />
 		<string id="AOgtWon002" text="Final turunda {TOURNAMENT_FINAL_OPPONENT} adlı rakibini yenerek {KINGDOM} mevsimlik turnuvasını kazandın." />
+		<string id="AOR_T8vHs4n" text="Final turunda {TOURNAMENT_FINAL_OPPONENT} adlı rakibini yenerek {KINGDOM} yıllık turnuvasını kazandın." />
 		<string id="AOgtWon001" text="Final turunda {TOURNAMENT_FINAL_OPPONENT} adlı rakibini yenerek Calradia Büyük Turnuvası'nı kazandın." />
 		<string id="AOgtTitle002" text="{KINGDOM} Mevsimlik Turnuvası" />
+		<string id="AOR_J6rCe5y" text="{KINGDOM} Yıllık Turnuvası" />
 		<string id="AOgtTitle001" text="Calradia Büyük Turnuvası" />
 		<string id="AOgtNtf015" text="Kapat" />
 		<string id="AOgtNtf014" text="Haritada göster" />

@@ -155,7 +155,7 @@
 		<string id="83tebCrzc" text="Et vous recevez une récompense pour les manches remportées : {PER_ROUND_REWARD}" />
 		<string id="aV0PTEzbW" text="Votre récompense pour les manches remportées : {PER_ROUND_REWARD}" />
 		<string id="16t7gwMmW" text="Votre récompense en or pour votre titre de champion : {TOTAL_GOLD_REWARD}" />
-		<string id="gVZq43GDI" text="Équipe {LEADER_NAME} {TEAM_CALL_SIGN}" />
+		<string id="gVZq43GDI" text="Équipe {TEAM_CALL_SIGN} de {LEADER_NAME}" />
 		<string id="WA82hgPoO" text="Alpha" />
 		<string id="bpGxcmlP6" text="Bêta" />
 		<string id="bmOsWMVsk" text="Gamma" />
@@ -247,7 +247,7 @@
 		<string id="aPjrww0Yz" text="Prix pour avoir vaincu au moins 35 combattants dans le grand entraînement d'arène. Par défaut : 300." />
 		<string id="aUEgf6bh5" text="Définit la récompense du dernier combattant debout dans le grand entraînement d'arène. Standard - un prix spécial. Additif - un prix spécial plus toute récompense de bravoure gagnée. Multiplicatif - un prix spécial pour chaque classe de bravoure atteinte au-dessus de la classe I. Par défaut : [Additif]." />
 		<string id="FP34ZZ1b0" text="Prix de base du dernier combattant debout dans le grand entraînement d'arène. Par défaut : 500." />
-		<string id="YyniNTgz5" text="Seuls les héros et les troupes de rang 3 ou plus sont admis au grand entraînement d'arène. Si cette option est activée, les troupes de rang inférieur gagneront un peu d'expérience lorsque leurs camarades portent des coups et mettent des adversaires à terre dans l'arène." />
+		<string id="YyniNTgz5" text="Seuls les héros et les troupes de niveau 3 ou plus sont admis au grand entraînement d'arène. Si cette option est activée, les troupes de niveau inférieur gagneront un peu d'expérience lorsque leurs camarades portent des coups et mettent des adversaires à terre dans l'arène." />
 		<string id="hTHzr3Q9U" text="Taux de gain d'expérience dans les combats du grand entraînement d'arène. Jeu de base : 6%. Par défaut : 33.3%." />
 		<string id="8wUeKx5yg" text="Activer l'entraînement à la parade" />
 		<string id="a7I7iKCIg" text="Si cette option est activée, le mode Entraînement à la parade est disponible dans l'arène. Jeu de base : désactivé. Par défaut : activé." />
@@ -283,7 +283,7 @@
 		<string id="Nhslz7s3n" text="Prix si votre équipe vainc au moins 135 combattants dans l'entraînement d'arène en équipe. Par défaut : 800." />
 		<string id="Hmb8Ldjuq" text="Définit la récompense de la dernière équipe debout dans l'entraînement d'arène en équipe. Standard - un prix spécial. Additif - un prix spécial plus toute récompense de bravoure gagnée. Multiplicatif - un prix spécial pour chaque classe de bravoure atteinte au-dessus de la classe I. Par défaut : [Additif]." />
 		<string id="QItzcF4LK" text="Prix de base de la dernière équipe debout dans l'entraînement d'arène en équipe. Par défaut : 1000." />
-		<string id="Qcap6qw2T" text="Seuls les héros et les troupes de rang 3 ou plus sont admis à l'entraînement d'arène en équipe. Si cette option est activée, les troupes de rang inférieur gagneront un peu d'expérience lorsque leurs camarades portent des coups et mettent des adversaires à terre dans l'arène." />
+		<string id="Qcap6qw2T" text="Seuls les héros et les troupes de niveau 3 ou plus sont admis à l'entraînement d'arène en équipe. Si cette option est activée, les troupes de niveau inférieur gagneront un peu d'expérience lorsque leurs camarades portent des coups et mettent des adversaires à terre dans l'arène." />
 		<string id="J0Okfl8Ey" text="Taux de gain d'expérience dans les combats de l'entraînement d'arène en équipe. Jeu de base : 6%. Par défaut : 33.3%." />
 		<string id="qLyrVIJoy" text="Indice de couleur de l'équipe 1 de l'IA" />
 		<string id="KSjkzF8uD" text="Indice de couleur de l'équipe 2 de l'IA" />
@@ -304,7 +304,7 @@
 		<string id="fH4Ev0UoC" text="Activer l'ajustement des prix" />
 		<string id="1THMacQwa" text="Si cette option est activée, les prix des tournois augmentent avec la renommée du joueur. Un peu inhabituel, mais cela aide les tournois à rester utiles en milieu et en fin de partie. Jeu de base : désactivé. Par défaut : activé." />
 		<string id="lu9G6m85v" text="Activer les prix de haute qualité" />
-		<string id="EQs8Z1eOO" text="Si cette option est activée, des versions de haute qualité des objets (de maître, seigneuriales, etc.) peuvent être offertes comme prix de tournoi. Jeu de base : désactivé. Par défaut : activé." />
+		<string id="EQs8Z1eOO" text="Si cette option est activée, des versions de haute qualité des objets (de main de maître, nobles, etc.) peuvent être offertes comme prix de tournoi. Jeu de base : désactivé. Par défaut : activé." />
 		<string id="ZFv8WXbGE" text="Prix d'élite limités à la culture" />
 		<string id="ffwi4bAIs" text="Définit si et quand les prix d'élite des tournois doivent être limités à la culture de la colonie hôte, comme le sont les prix de base. Jeu de base : [Jamais]. Par défaut : [Toujours, sauf pour les montures uniques]." />
 		<string id="DyNe9qH4v" text="Récompense par manche remportée" />
@@ -335,11 +335,11 @@
 		<string id="xRkr497KP" text="Participer en équipe" />
 		<string id="AOthHead01" text="Organisation de tournois" />
 		<string id="AOthEnabl1" text="Activer l'organisation de tournois" />
-		<string id="AOthEnabl2" text="Ajoute au menu de l'arène une option pour organiser un tournoi dans une ville qui n'en accueille aucun actuellement. Coûte de l'or et de l'influence, selon la prospérité de la ville ainsi que le rang et la renommée du clan du joueur. Par défaut : activé." />
+		<string id="AOthEnabl2" text="Ajoute au menu de l'arène une option pour organiser un tournoi dans une ville qui n'en accueille aucun actuellement. Coûte de l'or et de l'influence, selon la prospérité de la ville ainsi que le niveau de clan et la renommée du joueur. Par défaut : activé." />
 		<string id="AOthGold01" text="Coût de base en or" />
 		<string id="AOthGold02" text="Montant d'or de base requis pour organiser un tournoi, avant ajustement. Par défaut : 2000." />
 		<string id="AOthInfl01" text="Coût de base en influence" />
-		<string id="AOthInfl02" text="Influence de base requise pour organiser un tournoi, avant ajustement selon le rang du clan. Par défaut : 20." />
+		<string id="AOthInfl02" text="Influence de base requise pour organiser un tournoi, avant ajustement selon le niveau de clan. Par défaut : 20." />
 		<string id="AOthCool01" text="Délai d'attente en jours" />
 		<string id="AOthCool02" text="Nombre de jours qui doivent s'écouler avant que le joueur puisse organiser un autre tournoi dans la même ville. Par défaut : 7." />
 		<string id="AOthAffi01" text="Exiger un lien avec la ville" />
@@ -401,13 +401,13 @@
 		<string id="AOgtEnab01" text="Activer le Grand Tournoi annuel" />
 		<string id="AOgtEnab02" text="Une fois par an, les seigneurs les mieux placés au classement de l'arène, venus de toute Calradia, sont convoqués à un Grand Tournoi en 1 contre 1, tenu dans la capitale du royaume du seigneur en tête du classement. Les seigneurs y participent quel que soit l'endroit où ils se trouvent sur la carte. Par défaut : activé." />
 		<string id="AOgtKEna01" text="Activer les tournois saisonniers de royaume" />
-		<string id="AOgtKEna02" text="Chaque saison, chaque royaume organise dans sa capitale un tournoi en 1 contre 1 pour ses propres seigneurs vassaux. Tous les royaumes les tiennent le même jour ; le joueur ne peut concourir que dans celui de son propre royaume. Le Grand Tournoi remplace les tournois de royaume de sa saison. Par défaut : activé." />
+		<string id="AOgtKEna02" text="À quelques saisons d'intervalle, chaque royaume organise dans sa capitale un tournoi en 1 contre 1 pour ses propres seigneurs vassaux. Tous les royaumes les tiennent le même jour ; le joueur ne peut concourir que dans celui de son propre royaume. Le Grand Tournoi remplace les tournois de royaume de sa saison. Par défaut : activé." />
 		<string id="AOgtSeas01" text="Saison du Grand Tournoi" />
 		<string id="AOgtSeas02" text="Saison de l'année durant laquelle se tient le Grand Tournoi. Par défaut : Printemps." />
 		<string id="AOgtGDay01" text="Jour de la saison du Grand Tournoi" />
-		<string id="AOgtGDay02" text="Jour de la saison auquel s'ouvre le Grand Tournoi. Par défaut : 11." />
+		<string id="AOgtGDay02" text="Jour de la saison auquel s'ouvre le Grand Tournoi. En Mode rapide, les saisons sont plus courtes et le jour est ajusté en conséquence : le jour 11 devient le jour 3 sur 6. Par défaut : 11." />
 		<string id="AOgtKDay01" text="Jour de la saison des tournois de royaume" />
-		<string id="AOgtKDay02" text="Jour de la saison auquel s'ouvrent les tournois de royaume. Par défaut : 11." />
+		<string id="AOgtKDay02" text="Jour de la saison auquel s'ouvrent les tournois de royaume. En Mode rapide, les saisons sont plus courtes et le jour est ajusté en conséquence : le jour 11 devient le jour 3 sur 6. Par défaut : 11." />
 		<string id="AOgtAnnD01" text="Préavis de l'annonce en jours" />
 		<string id="AOgtAnnD02" text="Nombre de jours avant l'ouverture auquel le tournoi est annoncé et apparaît dans sa ville hôte. Il est impossible d'y participer ou d'y assister avant son ouverture. Par défaut : 7." />
 		<string id="AOgtDura01" text="Durée en jours" />
@@ -428,19 +428,22 @@
 		<string id="AOgtKPct02" text="Or, renommée et influence d'un tournoi de royaume, en pourcentage des valeurs du Grand Tournoi. Par défaut : 40." />
 		<string id="AOgtMenuG1" text="Les champions du classement de l'arène, venus de toute Calradia, se sont rassemblés à {TOWN} pour le Grand Tournoi. Le vainqueur recevra le prix &quot;{TOURNAMENT_PRIZE}&quot;, ainsi que de l'or, de la renommée et de l'influence dignes de l'occasion." />
 		<string id="AOgtMenuK1" text="{KINGDOM} : les meilleurs combattants du royaume se sont rassemblés à {TOWN} pour son tournoi saisonnier. Le vainqueur recevra le prix &quot;{TOURNAMENT_PRIZE}&quot;, ainsi que de l'or, de la renommée et de l'influence dignes de l'occasion." />
+		<string id="AOR_q7TzM3k" text="{KINGDOM} : les meilleurs combattants du royaume se sont rassemblés à {TOWN} pour son tournoi annuel. Le vainqueur recevra le prix &quot;{TOURNAMENT_PRIZE}&quot;, ainsi que de l'or, de la renommée et de l'influence dignes de l'occasion." />
 		<string id="AOgtAnn001" text="Le Grand Tournoi de Calradia se tiendra à {TOWN}{?DAYS} et commencera dans {DAYS} {?DAYS.PLURAL_FORM}jours{?}jour{\?}{?}{\?}. Les meilleurs combattants du classement de l'arène ont été convoqués." />
 		<string id="AOgtAnn002" text="{KINGDOM} : le tournoi saisonnier du royaume se tiendra à {TOWN}{?DAYS} et commencera dans {DAYS} {?DAYS.PLURAL_FORM}jours{?}jour{\?}{?}{\?}." />
+		<string id="AOR_Vb2xR9f" text="{KINGDOM} : le tournoi annuel du royaume se tiendra à {TOWN}{?DAYS} et commencera dans {DAYS} {?DAYS.PLURAL_FORM}jours{?}jour{\?}{?}{\?}." />
 		<string id="AOgtLock01" text="Le Grand Tournoi commence dans {DAYS} {?DAYS.PLURAL_FORM}jours{?}jour{\?}. Les champions sont encore en route." />
 		<string id="AOgtLock02" text="Le tournoi du royaume commence dans {DAYS} {?DAYS.PLURAL_FORM}jours{?}jour{\?}. Les concurrents sont encore en route." />
 		<string id="AOgtLock03" text="{KINGDOM} : seuls les seigneurs vassaux de ce royaume peuvent concourir dans ce tournoi." />
 		<string id="AOgtWin001" text="{KINGDOM} : {WINNER} a remporté le tournoi saisonnier du royaume à {TOWN}." />
+		<string id="AOR_h5LdW8c" text="{KINGDOM} : {WINNER} a remporté le tournoi annuel du royaume à {TOWN}." />
 		<string id="AOgtWin002" text="{WINNER} a remporté le Grand Tournoi de Calradia à {TOWN} !" />
 		<string id="AOgtPopA01" text="Notification sur la carte à l'annonce" />
 		<string id="AOgtPopA02" text="Affiche une notification sur la carte lorsque le Grand Tournoi, ou un tournoi de royaume auquel le joueur peut participer, est annoncé. Cliquez dessus pour voir les détails et centrer la carte sur la ville hôte. Par défaut : activé." />
 		<string id="AOgtPopR01" text="Notification sur la carte aux résultats" />
 		<string id="AOgtPopR02" text="Affiche une notification sur la carte indiquant le vainqueur lorsque le Grand Tournoi, ou un tournoi de royaume auquel le joueur peut participer, s'achève. Par défaut : activé." />
 		<string id="AOgtKInt01" text="Intervalle des tournois de royaume en saisons" />
-		<string id="AOgtKInt02" text="Nombre de saisons qui s'écoulent entre deux tournois de royaume. Avec une valeur qui ne divise pas 4, les tournois changent de saison d'une fois sur l'autre. Lorsqu'un tournoi de royaume tombe pendant la saison du Grand Tournoi, celui-ci le remplace. Par défaut : 3." />
+		<string id="AOgtKInt02" text="Nombre de saisons qui s'écoulent entre deux tournois de royaume. Avec 4 ou 8, ils ont lieu une fois par an ou un an sur deux, à une demi-année d'écart du Grand Tournoi. Avec 3, 5, 6 ou 7, la saison change d'un tournoi à l'autre. Lorsqu'un tournoi de royaume tombe pendant la saison du Grand Tournoi, celui-ci le remplace. En Mode rapide, où une année ne compte que 24 jours, chaque royaume organise à la place un tournoi par an, à une demi-année d'écart du Grand Tournoi ; avec une valeur supérieure à 4, seulement un an sur deux. Par défaut : 3." />
 		<string id="sotK7sewA" text="tout près" />
 		<string id="J5jTiUvt8" text="assez près d'ici" />
 		<string id="ULKHRKsSV" text="assez loin d'ici" />
@@ -450,18 +453,23 @@
 		<string id="AOgtNtf002" text="Tournoi : {KINGDOM}" />
 		<string id="AOgtNtf001" text="Le Grand Tournoi de Calradia" />
 		<string id="AOgtNtf013" text="{KINGDOM} : {WINNER}, du clan {CLAN}, a remporté le tournoi saisonnier du royaume tenu à {TOWN} et obtient le prix &quot;{PRIZE}&quot;, ainsi que {GOLD}{GOLD_ICON}, {RENOWN} de renommée et {INFLUENCE} d'influence." />
+		<string id="AOR_Y4nPj6s" text="{KINGDOM} : {WINNER}, du clan {CLAN}, a remporté le tournoi annuel du royaume tenu à {TOWN} et obtient le prix &quot;{PRIZE}&quot;, ainsi que {GOLD}{GOLD_ICON}, {RENOWN} de renommée et {INFLUENCE} d'influence." />
 		<string id="AOgtNtf012" text="{WINNER}, du clan {CLAN}, a triomphé des meilleurs combattants de Calradia et remporté le Grand Tournoi tenu à {TOWN}. À la clé : le prix &quot;{PRIZE}&quot;, ainsi que {GOLD}{GOLD_ICON}, {RENOWN} de renommée et {INFLUENCE} d'influence." />
 		<string id="AOgtNtf009" text="{KINGDOM} : les seigneurs vassaux du royaume ont été convoqués à {TOWN} pour son tournoi saisonnier. Il s'ouvre dans {DAYS} {?DAYS.PLURAL_FORM}jours{?}jour{\?} et restera ouvert pendant {DURATION} {?DURATION.PLURAL_FORM}jours{?}jour{\?}. Le vainqueur recevra le prix &quot;{PRIZE}&quot;." />
+		<string id="AOR_c9GkX2t" text="{KINGDOM} : les seigneurs vassaux du royaume ont été convoqués à {TOWN} pour son tournoi annuel. Il s'ouvre dans {DAYS} {?DAYS.PLURAL_FORM}jours{?}jour{\?} et restera ouvert pendant {DURATION} {?DURATION.PLURAL_FORM}jours{?}jour{\?}. Le vainqueur recevra le prix &quot;{PRIZE}&quot;." />
 		<string id="AOgtNtf007" text="Les champions du classement de l'arène, venus de toute Calradia, ont été convoqués à {TOWN}. Le Grand Tournoi s'ouvre dans {DAYS} {?DAYS.PLURAL_FORM}jours{?}jour{\?} et restera ouvert pendant {DURATION} {?DURATION.PLURAL_FORM}jours{?}jour{\?}. Le vainqueur recevra le prix &quot;{PRIZE}&quot;." />
 		<string id="AOgtNtf010" text="{KINGDOM} : le tournoi saisonnier du royaume bat son plein à {TOWN} et reste ouvert pendant encore {DAYS} {?DAYS.PLURAL_FORM}jours{?}jour{\?}. Le vainqueur recevra le prix &quot;{PRIZE}&quot;." />
+		<string id="AOR_m3QwB7z" text="{KINGDOM} : le tournoi annuel du royaume bat son plein à {TOWN} et reste ouvert pendant encore {DAYS} {?DAYS.PLURAL_FORM}jours{?}jour{\?}. Le vainqueur recevra le prix &quot;{PRIZE}&quot;." />
 		<string id="AOgtNtf008" text="Le Grand Tournoi bat son plein à {TOWN} et reste ouvert pendant encore {DAYS} {?DAYS.PLURAL_FORM}jours{?}jour{\?}. Le vainqueur recevra le prix &quot;{PRIZE}&quot;." />
 		<string id="AOgtNtf011" text="Le tournoi tenu à {TOWN} est terminé." />
 		<string id="AOgtNtf005" text="Annoncé à {TOWN}" />
 		<string id="AOgtNtf006" text="{WINNER} a triomphé à {TOWN}" />
 		<string id="AOR_m3XpR8d" text="Ce héros n'est pas encore entré dans le combat ; il occupe la position {QUEUE_NUMBER} dans la file d'attente pour entrer dans l'arène." />
 		<string id="AOgtWon002" text="{KINGDOM} : vous remportez le tournoi saisonnier du royaume en battant {TOURNAMENT_FINAL_OPPONENT} lors de la manche finale." />
+		<string id="AOR_T8vHs4n" text="{KINGDOM} : vous remportez le tournoi annuel du royaume en battant {TOURNAMENT_FINAL_OPPONENT} lors de la manche finale." />
 		<string id="AOgtWon001" text="Vous remportez le Grand Tournoi de Calradia en battant {TOURNAMENT_FINAL_OPPONENT} lors de la manche finale." />
 		<string id="AOgtTitle002" text="Tournoi saisonnier : {KINGDOM}" />
+		<string id="AOR_J6rCe5y" text="Tournoi annuel : {KINGDOM}" />
 		<string id="AOgtTitle001" text="Grand Tournoi de Calradia" />
 		<string id="AOgtNtf015" text="Fermer" />
 		<string id="AOgtNtf014" text="Afficher sur la carte" />

@@ -27,7 +27,7 @@ public class GrandTournamentGame : FightTournamentGame
     [SaveableField(102)]
     private ItemObject? _playerPrize;
 
-    //Null = yearly grand tournament, set = seasonal kingdom tournament.
+    //Null = yearly grand tournament, set = kingdom tournament (seasonal, in fast mode yearly).
     public Kingdom? HostKingdom => _hostKingdom;
 
     public bool IsKingdomTournament => _hostKingdom != null;
@@ -82,7 +82,7 @@ public class GrandTournamentGame : FightTournamentGame
     {
         TextObject text = _hostKingdom is null
             ? new(Texts.Ids.GrandTournamentMenuText)
-            : new(Texts.Ids.KingdomTournamentMenuText);
+            : new(GrandTournamentScheduler.IsKingdomTournamentYearly ? Texts.Ids.YearlyKingdomTournamentMenuText : Texts.Ids.KingdomTournamentMenuText);
         text.SetTextVariable("TOWN", Town.Name);
         text.SetTextVariable("TOURNAMENT_PRIZE", TournamentRewardManager.GetPrizeItemName(this));
         if (_hostKingdom != null)

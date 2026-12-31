@@ -100,7 +100,7 @@ public static class TournamentVMPatch
         {
             //TOURNAMENT_FINAL_OPPONENT is still set from vanilla's str_tournament_result_won.
             TextObject intro = new(grandGame.IsKingdomTournament
-                ? Texts.Ids.PlayerWonKingdomTournament
+                ? (GrandTournamentScheduler.IsKingdomTournamentYearly ? Texts.Ids.PlayerWonYearlyKingdomTournament : Texts.Ids.PlayerWonKingdomTournament)
                 : Texts.Ids.PlayerWonGrandTournament);
             intro.SetTextVariable("KINGDOM", grandGame.HostKingdom?.Name ?? TextObject.GetEmpty());
             __instance.WinnerIntro = intro.ToString();
@@ -206,7 +206,7 @@ public static class TournamentVMPatch
     private static TextObject GetGrandTitle(GrandTournamentGame grand)
     {
         TextObject title = new(grand.IsKingdomTournament
-            ? Texts.Ids.KingdomTournamentTitle
+            ? (GrandTournamentScheduler.IsKingdomTournamentYearly ? Texts.Ids.YearlyKingdomTournamentTitle : Texts.Ids.KingdomTournamentTitle)
             : Texts.Ids.GrandTournamentTitle);
         title.SetTextVariable("KINGDOM", grand.HostKingdom?.Name ?? TextObject.GetEmpty());
         return title;
