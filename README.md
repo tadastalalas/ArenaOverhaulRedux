@@ -21,7 +21,7 @@ A variety of tweaks and gameplay changes to make arena and tournament experience
 - **Optional:** [Mod Configuration Menu](https://www.nexusmods.com/mountandblade2bannerlord/mods/612), for changing the settings in game
 
 ### Features
-All features, with their settings and source files, are listed in [FEATURES.md](FEATURES.md).
+All features are described on the [Nexus page](https://www.nexusmods.com/mountandblade2bannerlord/mods/11459).
 
 ### Building
 Create a file named `supported-game-versions.txt` one folder above this one, with a single line: `v1.5.8`. Then run:
